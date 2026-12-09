@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kyu | Economics & Trade Policy</title>
+<title>Kyu Yub Lee | Economics & Trade Policy</title>
 
 <style>
     body {
@@ -57,12 +57,32 @@
         font-size: 18px;
     }
 
+    .cv-links a {
+        display: inline-block;
+        margin-right: 12px;
+        margin-bottom: 10px;
+        padding: 8px 18px;
+        border: 1px solid #245b91;
+        border-radius: 4px;
+        transition: background 0.2s, color 0.2s;
+    }
+
+    .cv-links a:hover {
+        background: #245b91;
+        color: #fff;
+        text-decoration: none;
+    }
+
     footer {
         margin-top: 60px;
         padding-top: 15px;
         border-top: 1px solid #ddd;
         font-size: 13px;
         color: #888;
+    }
+
+    html {
+        scroll-behavior: smooth;
     }
 </style>
 </head>
@@ -79,7 +99,7 @@
 <nav>
     <a href="#about">Home</a>
     <a href="#research">Research</a>
-    <a href="CV.pdf">CV</a>
+    <a href="#cv">CV</a>
     <a href="#contact">Contact</a>
 </nav>
 
@@ -87,16 +107,27 @@
     <h2>About Me</h2>
 
     <p>
-        Hi, I'm Kyu Yub Lee. Welcome to my website! 
-        I am an economist and Research Fellow at the Korea Institute for International Economic Policy (KIEP), where I lead the New Trade Strategy Team.
-        I am interested in how government policies shape the way countries trade, firms compete, and economies grow. 
-        My earlier research explored digital trade and cross-border data flows, and more recently, 
-        I have been working on tariffs, industrial subsidies, and the changing landscape of global trade.
-        I enjoy connecting economic theory and data to real-world policy questions, particularly those that do not have easy answers.
-        I received my Ph.D. in Economics from Michigan State University in 2015. 
-        On this website, I share my research, publications, and ongoing work. Feel free to explore and get in touch! 
+        Hi, I'm Kyu Yub Lee. Welcome to my website!
+        I am an economist and Research Fellow at the
+        Korea Institute for International Economic Policy (KIEP),
+        where I lead the New Trade Strategy Team.
     </p>
 
+    <p>
+        I am interested in how government policies shape
+        the way countries trade, firms compete, and economies grow.
+        My earlier research explored digital trade and cross-border
+        data flows, and more recently, I have been working on tariffs,
+        industrial subsidies, and the changing landscape of global trade.
+        I enjoy connecting economic theory and data to real-world
+        policy questions, particularly those that do not have easy answers.
+    </p>
+
+    <p>
+        I received my Ph.D. in Economics from Michigan State University
+        in 2015. On this website, I share my research, publications,
+        and ongoing work. Feel free to explore and get in touch!
+    </p>
 </section>
 
 <section id="research">
@@ -114,10 +145,22 @@
     <h2>Curriculum Vitae</h2>
 
     <p>
-        <a href="CV_EN.pdf" target="_blank">
-            View my Curriculum Vitae (PDF)
-        </a>
+        My CV is available in both English and Korean.
     </p>
+
+    <div class="cv-links">
+        <a href="./CV_EN.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+            English CV (PDF)
+        </a>
+
+        <a href="./CV_KR.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+            Korean CV (PDF)
+        </a>
+    </div>
 </section>
 
 <section id="contact">
@@ -126,7 +169,9 @@
     <p>
         Affiliation: Korea Institute for International Economic Policy
         <br>
-        Email: kylee@kiep.go.kr, leekyuyub@gmail.com
+        Email:
+        <a href="mailto:kylee@kiep.go.kr">kylee@kiep.go.kr</a>,
+        <a href="mailto:leekyuyub@gmail.com">leekyuyub@gmail.com</a>
     </p>
 </section>
 
