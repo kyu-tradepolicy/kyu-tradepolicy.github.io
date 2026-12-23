@@ -4,336 +4,1507 @@
     "year": 2017,
     "language": "Korean",
     "topic": "Trade Policy",
-    "file": "2017_ 산업연관 관계를 고려한 무역구제조치의 경제적 영향.pdf"
+    "file": "2017_ 산업연관 관계를 고려한 무역구제조치의 경제적 영향.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 중장기통상전략연구 17-05",
+    "originalTitle": "산업연관 관계를 고려한 무역구제조치의 경제적 영향 분석",
+    "external": false,
+    "id": "lee-2017-001",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "강준구",
+      "박혜리",
+      "엄준현"
+    ],
+    "englishTitle": "Trade Remedy and its Economic Impact in the Model with World Input-Output Linkage",
+    "summary": {
+      "en": {
+        "question": "How would tighter US trade remedies on Korean steel affect Korea through supply chains?",
+        "findings": "The model projects a welfare loss for Korea, driven mainly by less favorable terms of trade."
+      },
+      "ko": {
+        "question": "미국이 한국산 철강에 무역구제조치를 강화하면 산업연관 관계를 통해 한국에 어떤 영향이 나타나는가?",
+        "findings": "모형에서는 한국의 후생이 감소하며 교역조건 악화가 주된 원인으로 나타났다."
+      },
+      "pages": "7"
+    }
   },
   {
     "title": "Ecommerce and Firm Performance: Evidence from Korea",
     "year": 2017,
     "language": "English",
     "topic": "Digital Trade",
-    "file": "2017_Ecommerce and Firm_evidence_working_paper.pdf"
+    "file": "2017_Ecommerce and Firm_evidence_working_paper.pdf",
+    "type": "Working Papers",
+    "publication": "KIEP Working Paper 17-06",
+    "external": false,
+    "id": "lee-2017-002",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "question": "Do Korean establishments that sell online perform differently from comparable businesses?",
+        "findings": "In matched 2010 census data, manufacturing establishments using e-commerce had higher sales per worker and paid higher wages on average."
+      },
+      "pages": "4"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "Korea-China FTA in Its First Year and Implications",
     "year": 2017,
     "language": "English",
     "topic": "Trade Agreements",
-    "file": "2017_Korea-China FTA first year.pdf"
+    "file": "2017_Korea-China FTA first year.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 7, No. 4",
+    "originalTitle": "Korea-China FTA in Its First Year and Effectuation",
+    "external": false,
+    "id": "lee-2017-003",
+    "authors": [
+      "Kyu Yub Lee",
+      "Joun Won Lee",
+      "Min-Chirl Chung"
+    ],
+    "summary": {
+      "en": {
+        "message": "The authors urge Korea and China to work together on implementation problems so that more firms can use the agreement."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "한중 자유무역협정"
+    ]
   },
   {
     "title": "디지털 상거래가 무역과 고용에 미치는 영향",
     "year": 2017,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2017_디지털 상거래가 무역과 고용에 미치는 영향.pdf"
+    "file": "2017_디지털 상거래가 무역과 고용에 미치는 영향.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 17-19",
+    "originalTitle": "디지털상거래가 무역과 고용에 미치는 영향",
+    "external": false,
+    "id": "lee-2017-004",
+    "authors": [
+      "이규엽",
+      "배찬권",
+      "이수영",
+      "박지현",
+      "유새별"
+    ],
+    "related": [
+      "lee-2017-032"
+    ],
+    "englishTitle": "The Impact of E-commerce on International Trade and Employment in Korea",
+    "summary": {
+      "en": {
+        "question": "How does the link between digital commerce and jobs vary by industry?",
+        "findings": "Digital intensity was positively associated with net employment growth in services. The study found no statistically significant average relationship in manufacturing."
+      },
+      "ko": {
+        "question": "디지털상거래와 고용의 관계는 산업에 따라 어떻게 다른가?",
+        "findings": "서비스업에서는 디지털집중도와 순고용증가율 사이에 양의 상관관계가 있었지만 제조업에서는 평균적으로 유의한 관계가 없었다."
+      },
+      "pages": "11"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "Trade, Jobs, and E-commerce: Evidence from Korea",
     "year": 2018,
     "language": "English",
     "topic": "Digital Trade",
-    "file": "2018_Trade_Jobs_and_Ecommerce.pdf"
+    "file": "2018_Trade_Jobs_and_Ecommerce.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 8, No. 6",
+    "external": false,
+    "id": "lee-2018-005",
+    "authors": [
+      "Kyu Yub Lee",
+      "Chankwon Bae",
+      "Sooyoung Lee",
+      "Ji Hyun Park",
+      "Saebyul Yoo"
+    ],
+    "summary": {
+      "en": {
+        "message": "Korean firms using e-commerce employed more workers than comparison firms in manufacturing and services. The authors recommend retraining to help workers move between jobs."
+      },
+      "pages": "4"
+    },
+    "keywords": [
+      "전자상거래 e-commerce",
+      "무역 고용"
+    ]
   },
   {
     "title": "국경 간 데이터 이동에 관한 국제적 논의 동향과 대응 방안",
     "year": 2018,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2018_국경 간 데이터 이동에 관한 국제적 논의 동향과 대응 방안.pdf"
+    "file": "2018_국경 간 데이터 이동에 관한 국제적 논의 동향과 대응 방안.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 18-18",
+    "external": false,
+    "id": "lee-2018-006",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "강준구",
+      "강민지"
+    ],
+    "englishTitle": "Cross-Border Data Flows: Discussions and Countermeasures",
+    "summary": {
+      "en": {
+        "question": "How should Korea respond to changing rules on cross-border data flows?",
+        "findings": "The analysis links the quality of domestic data rules to welfare in Korea. The authors recommend tracking regulations outside Europe as well as helping firms comply with the GDPR."
+      },
+      "ko": {
+        "question": "국경 간 데이터 이동 규제 변화에 한국은 어떻게 대응해야 하는가?",
+        "findings": "분석에서는 국내 데이터 규제의 질이 한국의 후생에 영향을 미쳤다. 저자들은 GDPR 대응과 함께 유럽 밖의 규제 동향도 살필 것을 제안한다."
+      },
+      "pages": "10"
+    },
+    "keywords": [
+      "개인정보보호 privacy",
+      "데이터 현지화 data localization",
+      "데이터 이동 cross-border data flows"
+    ]
   },
   {
     "title": "디지털 혁신의 국제비교와 시나리오별 무역 영향 분석",
     "year": 2018,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2018_디지털 혁신의 국제비교와 시나리오별 무역 영향 분석.pdf"
+    "file": "2018_디지털 혁신의 국제비교와 시나리오별 무역 영향 분석.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 18-03",
+    "external": false,
+    "id": "lee-2018-007",
+    "authors": [
+      "최낙균",
+      "이규엽",
+      "김혁황",
+      "장윤종"
+    ],
+    "related": [
+      "lee-2018-033"
+    ],
+    "englishTitle": "International Comparison and Trade Effects of Digital Innovation According to Various Scenarios",
+    "summary": {
+      "en": {
+        "question": "How might digital innovation change trade between countries?",
+        "findings": "In the industry scenarios, trade grew particularly strongly between economies leading digital innovation, including Korea, Japan, the US and European economies."
+      },
+      "ko": {
+        "question": "디지털 혁신은 국가 간 무역을 어떻게 바꿀 수 있는가?",
+        "findings": "산업별 시나리오에서는 한국과 일본, 미국, 유럽 등 혁신이 활발한 경제권 사이에서 교역 증가가 상대적으로 컸다."
+      },
+      "pages": "9"
+    }
   },
   {
     "title": "A Quantitative Trade Model with Unemployment",
     "year": 2019,
     "language": "English",
     "topic": "Applied Economics",
-    "file": "2019_A Quantitative Trade Model with Unemployment.pdf"
+    "file": "2019_A Quantitative Trade Model with Unemployment.pdf",
+    "type": "Journal Articles",
+    "publication": "East Asian Economic Review 23(1), 27–53",
+    "doi": "10.11644/KIEP.EAER.2019.23.1.355",
+    "homeOrder": 4,
+    "publisherUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002448079",
+    "kciId": "ART002448079",
+    "external": true,
+    "id": "art002448079",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "question": "How does unemployment change the estimated welfare gains from tariff cuts?",
+        "findings": "In the model, labor market frictions affect production costs and export competitiveness. Assuming full employment can bias welfare estimates because tariff cuts also change unemployment."
+      },
+      "pages": "1"
+    },
+    "keywords": [
+      "관세 tariffs",
+      "실업 unemployment"
+    ]
   },
   {
     "title": "Welfare Effects of the EU GDPR and Data Localization Measures",
     "year": 2019,
     "language": "English",
     "topic": "Data & AI",
-    "file": "2019_Welfare effects of EU GDPR.pdf"
+    "file": "2019_Welfare effects of EU GDPR.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 9, No. 7",
+    "homeOrder": 3,
+    "external": false,
+    "id": "lee-2019-009",
+    "authors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "Jungu Kang",
+      "Minji Kang"
+    ],
+    "summary": {
+      "en": {
+        "message": "In the model, moderate GDPR fines can raise EU real consumption through fine revenue. Data localization can lower real consumption abroad by raising exporters’ fixed costs."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "개인정보보호 privacy",
+      "데이터 현지화 data localization",
+      "데이터 이동 cross-border data flows"
+    ]
   },
   {
     "title": "데이터 경제의 성장과 무역에 관한 연구",
     "year": 2019,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2019_데이터 경제의 성장과 무역에 관한 연구.pdf"
+    "file": "2019_데이터 경제의 성장과 무역에 관한 연구.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 19-08",
+    "external": false,
+    "id": "lee-2019-010",
+    "authors": [
+      "이규엽",
+      "강준구",
+      "박지현",
+      "박현"
+    ],
+    "related": [
+      "lee-2019-036"
+    ],
+    "englishTitle": "Economic Growth and International Trade in Data Economy",
+    "summary": {
+      "en": {
+        "question": "How does the accumulation of data shape economic growth?",
+        "findings": "In the model, how quickly raw data accumulate and become obsolete affects the stock available for production and research. A larger stock supports faster growth."
+      },
+      "ko": {
+        "question": "데이터 축적은 경제성장에 어떤 영향을 미치는가?",
+        "findings": "모형에서 원시데이터의 축적과 소멸 속도는 이용 가능한 데이터의 양을 결정하며, 데이터가 많을수록 성장에 유리하다."
+      },
+      "pages": "7"
+    },
+    "keywords": [
+      "인공지능 artificial intelligence"
+    ]
   },
   {
     "title": "디지털 무역규범의 국제 논의 동향",
     "year": 2019,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2019_디지털 무역규범의 국제 논의 동향.pdf"
+    "file": "2019_디지털 무역규범의 국제 논의 동향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 19, No. 12",
+    "originalTitle": "디지털 무역규범의 국제 논의 동향: WTO 전자상거래 협상과 미 개인정보보호법 입법안을 중심으로",
+    "external": false,
+    "id": "lee-2019-011",
+    "authors": [
+      "이규엽",
+      "강민지"
+    ],
+    "searchTranslation": "International discussions on digital trade rules and WTO e-commerce negotiations",
+    "summary": {
+      "en": {
+        "message": "The authors recommend that Korea consider WTO e-commerce talks and US privacy proposals when revising domestic data laws."
+      },
+      "ko": {
+        "message": "국내 데이터 관련법을 개정할 때 WTO 전자상거래 협상과 미국 연방 차원의 개인정보보호 입법 논의를 함께 검토할 것을 제안한다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "전자상거래 e-commerce",
+      "개인정보보호 privacy"
+    ],
+    "aliases": [
+      "오늘의 세계경제 19-12"
+    ]
   },
   {
     "title": "Data- and AI-driven Economic Growth",
     "year": 2020,
     "language": "English",
     "topic": "Data & AI",
-    "file": "2020_Data-and AI-driven Economic Growth.pdf"
+    "file": "2020_Data-and AI-driven Economic Growth.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 10, No. 4",
+    "originalTitle": "Data- and AI-driven Economic Growth in a General Equilibrium Model",
+    "external": false,
+    "id": "lee-2020-012",
+    "authors": [
+      "Kyu Yub Lee",
+      "Hyun Park"
+    ],
+    "summary": {
+      "en": {
+        "message": "In this model, AI raises long-run growth only when firms across industries can use it as a general-purpose technology."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "인공지능 artificial intelligence",
+      "데이터 경제성장"
+    ]
   },
   {
     "title": "EU GDPR 위반사례의 분석과 시사점",
     "year": 2020,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2020_EU GDPR 위반사례의 분석과 시사점.pdf"
+    "file": "2020_EU GDPR 위반사례의 분석과 시사점.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구자료 20-05",
+    "external": false,
+    "id": "lee-2020-013",
+    "authors": [
+      "이규엽",
+      "엄준현"
+    ],
+    "englishTitle": "A Study on CJEU Cases on GDPR and Their Implications for Korea",
+    "summary": {
+      "en": {
+        "question": "What counts as valid consent under the EU’s privacy rules?",
+        "findings": "The EU court decisions reviewed here rule out passive consent through preselected checkboxes. They also identify gaps in legal remedies under the former EU–US Privacy Shield."
+      },
+      "ko": {
+        "question": "EU 개인정보보호법에서 어떤 동의가 유효한가?",
+        "findings": "검토한 EU 판례에서는 미리 선택된 체크박스와 같은 수동적 동의를 인정하지 않았다. 기존 미·EU 프라이버시 실드의 권리구제 장치에도 한계가 있었다."
+      },
+      "pages": "4"
+    },
+    "keywords": [
+      "개인정보보호 privacy"
+    ]
   },
   {
     "title": "New Rules for the Digital Economy",
     "year": 2020,
     "language": "English",
     "topic": "Digital Trade",
-    "file": "2020_New Rules for the Digital Economy.pdf"
+    "file": "2020_New Rules for the Digital Economy.pdf",
+    "type": "Commentary",
+    "publication": "KIEP Opinions",
+    "originalTitle": "New rules for the digital economy and multilateral cooperation",
+    "external": false,
+    "id": "lee-2020-014",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "message": "The author makes the case for coordinating digital trade and tax rules internationally so that developing countries can share in the gains from digital technology."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "디지털세 digital tax"
+    ]
   },
   {
     "title": "디지털세 논의에 관한 경제학적 고찰",
     "year": 2020,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2020_디지털세 논의에 관한 경제학적 고찰.pdf"
+    "file": "2020_디지털세 논의에 관한 경제학적 고찰.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구자료 20-04",
+    "external": false,
+    "id": "lee-2020-015",
+    "authors": [
+      "이규엽",
+      "김현수"
+    ],
+    "englishTitle": "A Survey of Digital Tax",
+    "summary": {
+      "en": {
+        "question": "Who bears a tax on a digital platform?",
+        "findings": "The studies reviewed show that when users on one side attract users on the other, a taxed platform may even cut prices for one group."
+      },
+      "ko": {
+        "question": "디지털 플랫폼에 부과한 세금은 누가 부담하는가?",
+        "findings": "검토한 연구에 따르면 한쪽 이용자가 늘수록 다른 쪽도 혜택을 보는 효과가 클 때 플랫폼이 과세 후 한 집단의 가격을 오히려 낮출 수 있다."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "디지털세 digital tax"
+    ]
   },
   {
     "title": "미국 개인정보보호법 입법 동향",
     "year": 2020,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2020_미국 개인정보보호법 입법 동향.pdf"
+    "file": "2020_미국 개인정보보호법 입법 동향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 20, No. 3",
+    "originalTitle": "미국 개인정보보호법 입법 동향: 국내 개정법과의 비교 및 시사점",
+    "external": false,
+    "id": "lee-2020-016",
+    "authors": [
+      "이규엽",
+      "엄준현"
+    ],
+    "searchTranslation": "US privacy legislation and Korean reforms",
+    "summary": {
+      "en": {
+        "message": "US federal proposals extended some data rights beyond credit information. The authors recommend reviewing gaps in Korea’s amended laws as US proposals evolve."
+      },
+      "ko": {
+        "message": "미국 연방법안은 일부 데이터 관련 권리를 신용정보 이외 분야에도 적용했다. 저자들은 미국의 입법 동향을 살피며 국내 개정법의 보완점을 검토할 것을 제안한다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "개인정보보호 privacy"
+    ]
   },
   {
     "title": "일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구",
     "year": 2020,
     "language": "Korean",
     "topic": "Trade Policy",
-    "file": "2020_일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구.pdf"
+    "file": "2020_일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 20-26",
+    "external": false,
+    "id": "lee-2020-017",
+    "authors": [
+      "조문희",
+      "배찬권",
+      "이규엽",
+      "강준구",
+      "김지현"
+    ],
+    "related": [
+      "lee-2020-038"
+    ],
+    "englishTitle": "A Study on Unilateral Trade Policy and International Trade Structure",
+    "summary": {
+      "en": {
+        "question": "Did US tariffs on Chinese goods divert imports to other suppliers?",
+        "findings": "The analysis finds statistically significant trade diversion in the US market, particularly for intermediate goods."
+      },
+      "ko": {
+        "question": "미국의 대중 관세로 수입선이 다른 나라로 바뀌었는가?",
+        "findings": "미국 수입시장에서 무역전환 효과가 통계적으로 유의했으며 특히 중간재에서 두드러졌다."
+      },
+      "pages": "5–6"
+    },
+    "keywords": [
+      "관세 tariffs",
+      "무역전환 trade diversion",
+      "글로벌 가치사슬 global value chains"
+    ]
   },
   {
     "title": "The Impact of Unilateral Trade Policy",
     "year": 2021,
     "language": "English",
     "topic": "Trade Policy",
-    "file": "2021_The Impact of Unilateral Trade Policy.pdf"
+    "file": "2021_The Impact of Unilateral Trade Policy.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 11, No. 41",
+    "homeOrder": 2,
+    "originalTitle": "The Impact of Unilateral Trade Policy on International Trade Structure",
+    "external": false,
+    "id": "lee-2021-018",
+    "authors": [
+      "Moonhee Cho",
+      "Chankwon Bae",
+      "Kyu Yub Lee",
+      "Jungu Kang",
+      "Ji Hyeon Kim"
+    ],
+    "summary": {
+      "en": {
+        "message": "The simulations suggest that wider use of unilateral trade policies reduces global participation in value chains. The authors recommend diversifying trade partnerships."
+      },
+      "pages": "6–7"
+    },
+    "keywords": [
+      "관세 tariffs",
+      "글로벌 가치사슬 global value chains",
+      "일방적 통상정책"
+    ]
   },
   {
     "title": "WTO 전자상거래 협상 전망과 한국의 과제",
     "year": 2021,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2021_WTO 전자상거래 협상 전망과 한국의 과제.pdf"
+    "file": "2021_WTO 전자상거래 협상 전망과 한국의 과제.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 21, No. 3",
+    "external": false,
+    "id": "lee-2021-019",
+    "authors": [
+      "이규엽",
+      "강민지"
+    ],
+    "searchTranslation": "WTO e-commerce negotiations and priorities for Korea",
+    "summary": {
+      "en": {
+        "message": "Korea should assess the compliance costs of proposed WTO e-commerce rules, especially for finance, before setting its negotiating priorities."
+      },
+      "ko": {
+        "message": "금융 등 일부 분야에서 WTO 전자상거래 규범이 초래할 수 있는 준수 비용을 점검하고 중장기 협상 전략을 마련할 것을 제안한다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "디지털 무역장벽에 관한 미국의 시각과 정책 시사점",
     "year": 2021,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2021_디지털 무역장벽에 관한 미국의 시각과 정책 시사점.pdf"
+    "file": "2021_디지털 무역장벽에 관한 미국의 시각과 정책 시사점.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 21, No. 5",
+    "external": false,
+    "id": "lee-2021-020",
+    "authors": [
+      "이규엽",
+      "예상준"
+    ],
+    "searchTranslation": "US views on digital trade barriers",
+    "summary": {
+      "en": {
+        "message": "The authors recommend tracking barriers that Korean firms encounter abroad and preparing responses to recurring US objections to Korean rules."
+      },
+      "ko": {
+        "message": "한국 기업이 해외에서 겪는 디지털 무역장벽을 체계적으로 파악하고 미국이 반복해서 제기하는 쟁점에 대비할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "디지털 무역장벽의 실태와 시사점: 설문조사 결과를 중심으로",
     "year": 2021,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2021_디지털 무역장벽의 실태와 시사점_설문조사 결과를 중심으로.pdf"
+    "file": "2021_디지털 무역장벽의 실태와 시사점_설문조사 결과를 중심으로.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 21, No. 11",
+    "external": false,
+    "id": "lee-2021-021",
+    "authors": [
+      "이규엽",
+      "황운중"
+    ],
+    "searchTranslation": "Digital trade barriers in a survey of firms",
+    "summary": {
+      "en": {
+        "message": "Surveyed firms identified data regulation as an area for reform. The authors recommend regular statistics on digital barriers and interviews with online exporters."
+      },
+      "ko": {
+        "message": "설문 참여 기업들은 데이터 규제 개선을 공통 과제로 꼽았다. 저자들은 디지털 무역장벽 통계 구축과 전자상거래 수출기업 심층 면담을 제안한다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "디지털 전환 시대의 디지털 통상정책 연구",
     "year": 2021,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2021_디지털 전환 시대의 디지털 통상정책 연구.pdf"
+    "file": "2021_디지털 전환 시대의 디지털 통상정책 연구.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 21-01",
+    "external": false,
+    "id": "lee-2021-022",
+    "authors": [
+      "이규엽",
+      "최원석",
+      "박지현",
+      "엄준현",
+      "강민지",
+      "황운중"
+    ],
+    "related": [
+      "lee-2022-039"
+    ],
+    "englishTitle": "Digital Trade Policy in the Era of Digital Transformation",
+    "summary": {
+      "en": {
+        "question": "How large are Korea’s online service exports?",
+        "findings": "Using tax records, the authors estimate that online service exports exceeded KRW 3 trillion in both 2018 and 2019 and grew about 6.9% in 2019."
+      },
+      "ko": {
+        "question": "한국의 온라인 서비스 수출 규모는 얼마나 되는가?",
+        "findings": "부가가치세 자료에 따르면 온라인 서비스 수출은 2018년과 2019년 각각 3조 원을 넘었으며, 2019년에는 전년 대비 약 6.9% 증가한 것으로 추정된다."
+      },
+      "pages": "4"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "지역별 중장기 통상전략 및 대외경제 협력 방안",
     "year": 2021,
     "language": "Korean",
     "topic": "Trade Agreements",
-    "file": "2021_지역별 중장기 통상전략 및 대외경제 협력 방안.pdf"
+    "file": "2021_지역별 중장기 통상전략 및 대외경제 협력 방안.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 중장기통상전략연구 21-03",
+    "external": false,
+    "id": "lee-2021-023",
+    "authors": [
+      "김준동",
+      "연원호",
+      "이규엽",
+      "문진영",
+      "장영욱",
+      "정지원",
+      "강구상",
+      "곽성일",
+      "한형민",
+      "최원석",
+      "김정곤",
+      "정민현",
+      "강문수",
+      "이주관",
+      "권혁주",
+      "김은미",
+      "이예림",
+      "윤형준",
+      "윤여준"
+    ],
+    "englishTitle": "Korea’s Medium- and Long-Term Trade Strategies by Region and International Economic Cooperation Plans",
+    "summary": {
+      "en": {
+        "question": "How can Korea tailor supply chain cooperation to different partners?",
+        "findings": "The report identifies telecommunications infrastructure as an area for joint production with Europe. It recommends upgrading the agreement with India to facilitate trade in intermediate goods."
+      },
+      "ko": {
+        "question": "한국은 지역별로 공급망 협력을 어떻게 설계할 수 있는가?",
+        "findings": "유럽과는 통신 인프라 분야에서 생산 협력의 가능성을 확인했다. 인도와는 중간재 이동을 원활하게 하기 위해 포괄적경제동반자협정 개선을 제안한다."
+      },
+      "pages": "4–5"
+    },
+    "aliases": [
+      "June Dong Kim",
+      "Wonho Yeon",
+      "Kyu Yub Lee",
+      "Jin-Young Moon",
+      "Youngook Jang",
+      "Jione Jung",
+      "Gusang Kang",
+      "Sungil Kwak",
+      "Hyoungmin Han",
+      "Wonseok Choi",
+      "Jeong Gon Kim",
+      "Minhyeon Jeong",
+      "Munsu Kang",
+      "Jukwan Lee",
+      "Hyuk Ju Kwon",
+      "Eunmi Kim",
+      "Yerim Lee",
+      "Hyung Jun Yoon",
+      "Yeo Joon Yoon"
+    ]
   },
   {
     "title": "Illegal Immigration, Labour Supply, and Fiscal Policies",
     "year": 2022,
     "language": "English",
     "topic": "Applied Economics",
-    "file": "2022_Illegal Immigration Labour Supply and Fiscal Policies.pdf"
+    "file": "2022_Illegal Immigration Labour Supply and Fiscal Policies.pdf",
+    "type": "Journal Articles",
+    "publication": "Global Economic Review 51(2), 75–113",
+    "doi": "10.1080/1226508X.2022.2040378",
+    "external": true,
+    "id": "lee-2022-024",
+    "authors": [
+      "Kyu Y. Lee",
+      "Hyun Park"
+    ],
+    "summary": {
+      "en": {
+        "question": "How does undocumented immigration affect domestic households when they can adjust their hours of work?",
+        "findings": "In the authors’ dynamic model, domestic households gain in welfare. A wage gap can raise individual welfare while reducing aggregate output."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "이민 노동공급 재정정책"
+    ]
   },
   {
     "title": "The Challenges of Adapting Trade Policies to the Digital Era",
     "year": 2022,
     "language": "English",
     "topic": "Digital Trade",
-    "file": "2022_The Challenges of Adapting trade policies.pdf"
+    "file": "2022_The Challenges of Adapting trade policies.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 12, No. 01",
+    "external": false,
+    "id": "lee-2022-025",
+    "authors": [
+      "Kyu Yub Lee",
+      "Won Seok Choi",
+      "Ji Hyun Park",
+      "Jun-Hyun Eom",
+      "Min Ji Kang",
+      "Unjung Whang"
+    ],
+    "summary": {
+      "en": {
+        "message": "The authors recommend open, rules-based digital trade policies that account for the effects on consumers, firms and long-run growth."
+      },
+      "pages": "6"
+    },
+    "keywords": [
+      "디지털 무역 digital trade"
+    ]
   },
   {
     "title": "디지털 무역협정 전략 로드맵 연구",
     "year": 2022,
     "language": "Korean",
     "topic": "Trade Agreements",
-    "file": "2022_디지털 무역협정 전략 로드맵 연구.pdf"
+    "file": "2022_디지털 무역협정 전략 로드맵 연구.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 22-02",
+    "external": false,
+    "id": "lee-2022-026",
+    "authors": [
+      "이규엽",
+      "이천기",
+      "최원석",
+      "엄준현",
+      "황운중"
+    ],
+    "related": [
+      "lee-2023-043"
+    ],
+    "englishTitle": "A Roadmap for Korea’s Digital Trade Agreements",
+    "summary": {
+      "en": {
+        "question": "Where does Korea stand in the global network of digital trade agreements?",
+        "findings": "Network position, treaty language and economic size put Korea in the middle tier. The report recommends building stronger links before trying to lead global rulemaking."
+      },
+      "ko": {
+        "question": "한국은 디지털 무역협정 네트워크에서 어떤 위치에 있는가?",
+        "findings": "네트워크 중심성, 협정문 유사도와 경제 규모를 종합하면 한국은 중위권이다. 저자들은 단기와 중기에는 중추국으로 도약하는 것을 목표로 제안한다."
+      },
+      "pages": "4–5"
+    },
+    "keywords": [
+      "디지털 무역협정 digital trade agreements"
+    ]
   },
   {
     "title": "클라우드 서비스 해외투자 동향과 국내 규제 분석",
     "year": 2023,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2023 클라우드 서비스 해외투자 동향과 국내 규제 분석.pdf"
+    "file": "2023 클라우드 서비스 해외투자 동향과 국내 규제 분석.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구자료 23-02",
+    "external": false,
+    "id": "lee-2023-027",
+    "authors": [
+      "이규엽",
+      "엄준현"
+    ],
+    "englishTitle": "Cloud Services FDI and Regulatory Trends",
+    "summary": {
+      "en": {
+        "question": "Where does cross-border investment in cloud services go?",
+        "findings": "In a sample of 2,442 cloud projects from 2016 to 2022, about 62% of investment by value flowed between high-income countries."
+      },
+      "ko": {
+        "question": "클라우드 서비스 해외투자는 어느 국가군에 집중되는가?",
+        "findings": "2016~22년 클라우드 서비스 해외직접투자 프로젝트 2,442건을 분석한 결과, 투자액의 약 62%가 고소득 국가 사이에서 이루어졌다."
+      },
+      "pages": "4"
+    }
   },
   {
     "title": "한국 수출의 장기 추세와 특징: 부가가치수출을 중심으로",
     "year": 2023,
     "language": "Korean",
     "topic": "Applied Economics",
-    "file": "2023 한국 수출의 장기 추세와 특징_부가가치수출을 중심으로.pdf"
+    "file": "2023 한국 수출의 장기 추세와 특징_부가가치수출을 중심으로.pdf",
+    "type": "Unclassified",
+    "publication": "KIEP 기초자료 23-12",
+    "external": false,
+    "id": "lee-2023-028",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "Long-term trends in Korean exports measured in value added",
+    "summary": {
+      "en": {
+        "message": "Measuring exports in domestic value added generally narrows Korea’s bilateral trade imbalances compared with gross trade figures."
+      },
+      "ko": {
+        "message": "부가가치수출을 기준으로 계산하면 총수출 기준에 비해 한국과 주요 교역국 간 무역수지의 절대 규모가 대체로 줄었다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "EU 개인정보보호법 제정 10년 차의 현안과 시사점",
     "year": 2025,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2025 EU 개인정보보호법 제정 10년 차의 현안과 시사점.pdf"
+    "file": "2025 EU 개인정보보호법 제정 10년 차의 현안과 시사점.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 25, No. 11",
+    "external": false,
+    "id": "lee-2025-029",
+    "authors": [
+      "이규엽",
+      "엄준현"
+    ],
+    "searchTranslation": "EU GDPR in its tenth year",
+    "summary": {
+      "en": {
+        "message": "The authors advise firms to identify which EU privacy authorities have jurisdiction and how those authorities coordinate when disputes cross borders."
+      },
+      "ko": {
+        "message": "기업은 EU 개인정보 감독기관별 관할권과 국가 간 협력 및 분쟁 절차를 미리 파악할 필요가 있다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "개인정보보호 privacy"
+    ]
   },
   {
     "title": "한미 디지털 통상 현안과 정책 시사점",
     "year": 2025,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2025 한미 디지털 통상 현안과 정책 시사점.pdf"
+    "file": "2025 한미 디지털 통상 현안과 정책 시사점.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 25, No. 7",
+    "external": false,
+    "id": "lee-2025-030",
+    "authors": [
+      "이규엽",
+      "김현수",
+      "이현진",
+      "박지현",
+      "엄준현",
+      "강민지"
+    ],
+    "searchTranslation": "Korea–US digital trade issues and policy implications",
+    "summary": {
+      "en": {
+        "message": "The authors recommend assessing who gains and loses from changes to Korea’s data and competition rules and considering assistance for affected firms."
+      },
+      "ko": {
+        "message": "국내 데이터 규제와 경쟁정책 변화에 따른 이해득실을 분석하고 피해 기업과 산업을 위한 구제책도 논의할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점",
     "year": 2026,
     "language": "Korean",
     "topic": "Trade Policy",
-    "file": "2026_글로벌 관세장벽 확산의 경제적 영향과 시사점.pdf"
+    "file": "2026_글로벌 관세장벽 확산의 경제적 영향과 시사점.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 25-20",
+    "external": false,
+    "id": "lee-2026-031",
+    "authors": [
+      "조문희",
+      "이규엽",
+      "김현수",
+      "금혜윤",
+      "강민지",
+      "정민철"
+    ],
+    "related": [
+      "lee-2026-047"
+    ],
+    "englishTitle": "The Economic Effects of Global Tariff War",
+    "summary": {
+      "en": {
+        "question": "How do higher tariffs and policy uncertainty affect trade and welfare?",
+        "findings": "The model generally predicts less trade, higher prices and lower consumer welfare. Escalation between the US and China reduces trade more than high duties on a few products in the scenarios studied."
+      },
+      "ko": {
+        "question": "관세장벽과 정책 불확실성이 높아지면 교역과 후생은 어떻게 변하는가?",
+        "findings": "모형 분석에서 교역은 대체로 줄고 가격은 오르며 소비자 후생은 낮아졌다. 일부 품목에 대한 고관세보다 미중 간 관세장벽 심화가 무역을 더 크게 위축시켰다."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "관세 tariffs"
+    ]
   },
   {
     "title": "디지털 상거래가 무역과 고용에 미치는 영향 (정책연구브리핑)",
     "year": 2017,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2017_정책연구브리핑 17-19 디지털상거래가 무역과 고용에 미치는 영향.pdf"
+    "file": "2017_정책연구브리핑 17-19 디지털상거래가 무역과 고용에 미치는 영향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "디지털상거래가 무역과 고용에 미치는 영향",
+    "external": false,
+    "id": "lee-2017-032",
+    "authors": [
+      "이규엽",
+      "배찬권",
+      "이수영",
+      "박지현",
+      "유새별"
+    ],
+    "related": [
+      "lee-2017-004"
+    ],
+    "searchTranslation": "The Impact of E-commerce on International Trade and Employment in Korea (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "The brief recommends expanding support for small firms selling online and publicizing existing programs so that more firms can reach overseas buyers."
+      },
+      "ko": {
+        "message": "중소기업이 해외 판로를 넓힐 수 있도록 디지털상거래 수출지원 예산을 늘리고 지원사업을 적극적으로 알릴 것을 제안한다."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
   },
   {
     "title": "디지털 혁신의 국제비교와 시나리오별 무역 영향 분석 (정책연구브리핑)",
     "year": 2018,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2018_정책연구브리핑 18-03 디지털혁신의 국제비교와 시나리오별 무역 영향 분석.pdf"
+    "file": "2018_정책연구브리핑 18-03 디지털혁신의 국제비교와 시나리오별 무역 영향 분석.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "디지털 혁신의 국제비교와 시나리오별 무역 영향 분석",
+    "external": false,
+    "id": "lee-2018-033",
+    "authors": [
+      "최낙균",
+      "이규엽",
+      "김혁황",
+      "장윤종"
+    ],
+    "related": [
+      "lee-2018-007"
+    ],
+    "searchTranslation": "International Comparison and Trade Effects of Digital Innovation According to Various Scenarios (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "The authors argue that investment in infrastructure should go hand in hand with reviewing rules that impede the movement of digital goods and services."
+      },
+      "ko": {
+        "message": "디지털 혁신의 교역 효과를 높이기 위해 인프라 확충과 함께 상품과 서비스의 디지털 이동을 가로막는 규제를 정비할 것을 제안한다."
+      },
+      "pages": "16"
+    }
   },
   {
     "title": "USMCA 개정의 함의",
     "year": 2019,
     "language": "Korean",
     "topic": "Trade Agreements",
-    "file": "2019_세계경제포커스 19-40 USMCA 개정의 함의.pdf"
+    "file": "2019_세계경제포커스 19-40 USMCA 개정의 함의.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 세계경제포커스, Vol. 2, No. 40",
+    "external": false,
+    "id": "lee-2019-034",
+    "authors": [
+      "이규엽",
+      "강민지"
+    ],
+    "searchTranslation": "Implications of changes to the USMCA",
+    "summary": {
+      "en": {
+        "message": "The authors urge Korea to check how stricter USMCA labor and environmental rules might affect domestic law and exporters as similar provisions spread."
+      },
+      "ko": {
+        "message": "USMCA의 강화된 노동·환경 규범이 다른 협정에 확산될 경우 국내법 및 수출기업에 미칠 영향을 미리 검토할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "디지털 무역규범의 국제 논의 동향 (오늘의 세계경제 19-12)",
     "year": 2019,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2019_오세경 19-12 디지털 무역규범의 국제논의 동향.pdf"
+    "file": "2019_오세경 19-12 디지털 무역규범의 국제논의 동향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 19, No. 12",
+    "originalTitle": "디지털 무역규범의 국제 논의 동향: WTO 전자상거래 협상과 미 개인정보보호법 입법안을 중심으로",
+    "external": false,
+    "id": "lee-2019-035",
+    "authors": [
+      "이규엽",
+      "강민지"
+    ],
+    "searchTranslation": "International discussions on digital trade rules and WTO e-commerce negotiations",
+    "summary": {
+      "en": {
+        "message": "The authors recommend that Korea consider WTO e-commerce talks and US privacy proposals when revising domestic data laws."
+      },
+      "ko": {
+        "message": "국내 데이터 관련법을 개정할 때 WTO 전자상거래 협상과 미국 연방 차원의 개인정보보호 입법 논의를 함께 검토할 것을 제안한다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "전자상거래 e-commerce",
+      "개인정보보호 privacy"
+    ],
+    "aliases": [
+      "오늘의 세계경제 19-12"
+    ]
   },
   {
     "title": "데이터 경제의 성장 (정책연구브리핑)",
     "year": 2019,
     "language": "Korean",
     "topic": "Data & AI",
-    "file": "2019_정책연구브리핑 19-05 데이터 경제의 성장.pdf"
+    "file": "2019_정책연구브리핑 19-05 데이터 경제의 성장.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "데이터 경제의 성장과 무역에 관한 연구",
+    "external": false,
+    "id": "lee-2019-036",
+    "authors": [
+      "이규엽",
+      "강준구",
+      "박지현",
+      "박현"
+    ],
+    "related": [
+      "lee-2019-010"
+    ],
+    "searchTranslation": "Economic Growth and International Trade in Data Economy (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "The simulations distinguish raw data from data used in production and research. How quickly raw data accumulate and disappear matters for growth."
+      },
+      "ko": {
+        "message": "원시데이터와 생산·기술 데이터를 구분한 모의실험에서 원시데이터가 생성되고 소멸하는 속도가 성장에 중요한 요인으로 나타났다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "인공지능 artificial intelligence"
+    ]
   },
   {
     "title": "코로나바이러스감염증(COVID)-19의 국제적 확산이 경제에 미치는 영향",
     "year": 2020,
     "language": "Korean",
     "topic": "Applied Economics",
-    "file": "2020_오세경 20-10 코로나바이러스감염증(COVID)-19의 국제적 확산이 경제에 미치는 영향.pdf"
+    "file": "2020_오세경 20-10 코로나바이러스감염증(COVID)-19의 국제적 확산이 경제에 미치는 영향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 20, No. 10",
+    "external": false,
+    "id": "lee-2020-037",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "오수현",
+      "구경현",
+      "김현수",
+      "예상준",
+      "이주관",
+      "강준구",
+      "김혁황",
+      "박혜리",
+      "금혜윤",
+      "정민철"
+    ],
+    "searchTranslation": "The economic impact of the global spread of COVID-19",
+    "summary": {
+      "en": {
+        "message": "The authors call for targeted support for vulnerable households and firms if weak foreign demand and shortages of imported inputs persist."
+      },
+      "ko": {
+        "message": "해외 수요 위축과 중간재 수입 차질이 길어질 경우에 대비해 취약 가계와 기업에 맞춘 지원책을 마련할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구 (정책연구브리핑)",
     "year": 2020,
     "language": "Korean",
     "topic": "Trade Policy",
-    "file": "2020_정책연구브리핑 20-11 일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구.pdf"
+    "file": "2020_정책연구브리핑 20-11 일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구",
+    "external": false,
+    "id": "lee-2020-038",
+    "authors": [
+      "조문희",
+      "배찬권",
+      "이규엽",
+      "강준구",
+      "김지현"
+    ],
+    "related": [
+      "lee-2020-017"
+    ],
+    "searchTranslation": "A Study on Unilateral Trade Policy and International Trade Structure (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "US tariffs on Chinese imports shifted some purchases to other suppliers. The model suggests that wider adoption of unilateral policies would reduce global value chain participation."
+      },
+      "ko": {
+        "message": "미국의 대중 관세 부과 이후 유의한 무역전환 효과가 나타났다. 모형에서는 일방적 통상정책이 확산되면 세계 가치사슬 참여도가 하락할 것으로 전망했다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "관세 tariffs",
+      "무역전환 trade diversion",
+      "글로벌 가치사슬 global value chains"
+    ]
   },
   {
     "title": "디지털 전환 시대의 디지털 통상정책 연구 (정책연구브리핑)",
     "year": 2022,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2022_정책연구브리핑 22-01 디지털 전환 시대의 디지털 통상정책 연구.pdf"
+    "file": "2022_정책연구브리핑 22-01 디지털 전환 시대의 디지털 통상정책 연구.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "디지털 전환 시대의 디지털 통상정책 연구",
+    "external": false,
+    "id": "lee-2022-039",
+    "authors": [
+      "이규엽",
+      "최원석",
+      "박지현",
+      "엄준현",
+      "강민지",
+      "황운중"
+    ],
+    "related": [
+      "lee-2021-022"
+    ],
+    "searchTranslation": "Digital Trade Policy in the Era of Digital Transformation (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "The authors place Korea in the middle of international digital trade rankings and recommend closer coordination between trade and domestic digital policy."
+      },
+      "ko": {
+        "message": "국제 지표상 한국의 디지털 통상환경을 중위권으로 평가하고 국내 디지털 경제정책과 통상정책의 연계를 강화할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "Network and Text Analysis on Digital Trade Agreements",
     "year": 2023,
     "language": "English",
     "topic": "Trade Agreements",
-    "file": "2023_WEB_20230202 Network and Text Analysis on Digital Trade Agreements.pdf"
+    "file": "2023_WEB_20230202 Network and Text Analysis on Digital Trade Agreements.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief",
+    "external": false,
+    "id": "lee-2023-040",
+    "authors": [
+      "Kyu Yub Lee",
+      "Cheon-Kee Lee",
+      "Won Seok Choi",
+      "Jun-Hyun Eom",
+      "Unjung Whang"
+    ],
+    "summary": {
+      "en": {
+        "message": "Before opening negotiations, the authors recommend examining how prospective partners connect to other countries through their existing digital agreements."
+      },
+      "pages": "5"
+    },
+    "keywords": [
+      "디지털 무역협정 digital trade agreements",
+      "디지털 무역 digital trade"
+    ]
   },
   {
     "title": "디지털 통상규범의 경제적 효과 추정에 관한 연구",
     "year": 2023,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2023_연구보고서 23-25_디지털 통상규범의 경제적 효과 추정에 관한 연구.pdf"
+    "file": "2023_연구보고서 23-25_디지털 통상규범의 경제적 효과 추정에 관한 연구.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 23-25",
+    "external": false,
+    "id": "lee-2023-041",
+    "authors": [
+      "김현수",
+      "김영귀",
+      "이규엽",
+      "강민지"
+    ],
+    "related": [
+      "lee-2024-044"
+    ],
+    "englishTitle": "A Study on Estimating the Economic Impact of Digital Trade Agreements",
+    "summary": {
+      "en": {
+        "question": "How might digital trade rules affect growth through access to data?",
+        "findings": "In the model, changes that expand the stock of data or improve access raise data use and accelerate economic and technological growth."
+      },
+      "ko": {
+        "question": "디지털 통상규범에 따른 데이터 접근성 변화는 성장에 어떤 영향을 미치는가?",
+        "findings": "모형에서는 규제 변화가 데이터 저량을 늘리거나 접근성을 높이면 데이터 활용이 증가하고 경제와 기술의 성장률이 높아졌다."
+      },
+      "pages": "7"
+    },
+    "keywords": [
+      "디지털 무역협정 digital trade agreements"
+    ]
   },
   {
     "title": "다보스 2023: 글로벌 무역과 투자 회복을 위한 과제",
     "year": 2023,
     "language": "Korean",
     "topic": "Trade Agreements",
-    "file": "2023_오세경 23-03 다보스 2023_글로벌 무역과 투자 회복을 위한 과제.pdf"
+    "file": "2023_오세경 23-03 다보스 2023_글로벌 무역과 투자 회복을 위한 과제.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 23, No. 3",
+    "external": false,
+    "id": "lee-2023-042",
+    "authors": [
+      "김종덕",
+      "이규엽",
+      "구경현",
+      "이천기",
+      "김현수",
+      "이주관"
+    ],
+    "searchTranslation": "Davos 2023 and the recovery of trade and investment",
+    "summary": {
+      "en": {
+        "message": "The authors recommend aligning development assistance with trade policy to address partners’ needs for technology, infrastructure and skills."
+      },
+      "ko": {
+        "message": "교역 상대국의 기술·인프라·인력 수요를 반영해 통상정책과 공적개발원조를 연계할 것을 제안한다."
+      },
+      "pages": "2"
+    }
   },
   {
     "title": "디지털 무역협정 전략 로드맵 연구 (정책연구브리핑)",
     "year": 2023,
     "language": "Korean",
     "topic": "Trade Agreements",
-    "file": "2023_정책연구브리핑 23-01 디지털 무역협정 전략 로드맵 연구.pdf"
+    "file": "2023_정책연구브리핑 23-01 디지털 무역협정 전략 로드맵 연구.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "디지털 무역협정 전략 로드맵 연구",
+    "external": false,
+    "id": "lee-2023-043",
+    "authors": [
+      "이규엽",
+      "이천기",
+      "최원석",
+      "엄준현",
+      "황운중"
+    ],
+    "related": [
+      "lee-2022-026"
+    ],
+    "searchTranslation": "A Roadmap for Korea’s Digital Trade Agreements (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "Sharing the terms of digital trade agreements during negotiations would give Korean firms time to prepare for new obligations."
+      },
+      "ko": {
+        "message": "디지털 무역협정 추진 과정에서 협정문의 내용과 의미를 알려 국내 기업이 새 의무에 대비할 시간을 확보하도록 제안한다."
+      },
+      "pages": "8"
+    },
+    "keywords": [
+      "디지털 무역협정 digital trade agreements"
+    ]
   },
   {
     "title": "디지털 통상규범의 경제적 효과 추정에 관한 연구 (정책연구브리핑)",
     "year": 2024,
     "language": "Korean",
     "topic": "Digital Trade",
-    "file": "2024_KIEP정책연구브리핑 24-22 디지털 통상규범의 경제적 효과 추정에 관한 연구.pdf"
+    "file": "2024_KIEP정책연구브리핑 24-22 디지털 통상규범의 경제적 효과 추정에 관한 연구.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "디지털 통상규범의 경제적 효과 추정에 관한 연구",
+    "external": false,
+    "id": "lee-2024-044",
+    "authors": [
+      "김현수",
+      "김영귀",
+      "이규엽",
+      "강민지"
+    ],
+    "related": [
+      "lee-2023-041"
+    ],
+    "searchTranslation": "A Study on Estimating the Economic Impact of Digital Trade Agreements (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "Estimated trade costs vary with the provision and industry. Clauses on data localization were associated with lower costs for intermediate inputs in manufacturing and other services."
+      },
+      "ko": {
+        "message": "규범에 따라 무역비용에 미치는 효과가 업종별로 달랐다. 데이터 지역화 관련 조항은 제조업과 기타 서비스업의 중간재 무역비용을 낮추는 것으로 추정됐다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "데이터 현지화 data localization",
+      "디지털 무역협정 digital trade agreements"
+    ]
   },
   {
     "title": "Tariffs and Truth",
     "year": 2025,
     "language": "English",
     "topic": "Trade Policy",
-    "file": "2025_KIEP Opinions_no_317 Tariffs and Truth.pdf"
+    "file": "2025_KIEP Opinions_no_317 Tariffs and Truth.pdf",
+    "type": "Commentary",
+    "publication": "KIEP Opinions No. 317",
+    "originalTitle": "Tariffs and Truth: Is Trump Telling the Full Story on Tariff Revenues?",
+    "external": false,
+    "id": "lee-2025-045",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "message": "The author argues that tariff revenue alone overstates the gains to the US because the duties also impose costs on its own economy."
+      },
+      "pages": "4"
+    },
+    "keywords": [
+      "관세 tariffs"
+    ]
   },
   {
     "title": "Trade and Growth with Digital Data",
     "year": 2025,
     "language": "English",
     "topic": "Data & AI",
-    "file": "2025_Working Papers 25-02_Trade and Growth with Digital Data.pdf"
+    "file": "2025_Working Papers 25-02_Trade and Growth with Digital Data.pdf",
+    "type": "Working Papers",
+    "publication": "KIEP Working Paper 25-02",
+    "homeOrder": 1,
+    "external": false,
+    "id": "lee-2025-046",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "question": "How do cross-border data flows affect growth and individual welfare?",
+        "findings": "In the model, freer data flows support growth but can reduce welfare through privacy losses, especially when knowledge spreads slowly."
+      },
+      "pages": "5–6"
+    },
+    "keywords": [
+      "개인정보보호 privacy",
+      "데이터 이동 cross-border data flows",
+      "데이터 경제성장"
+    ]
   },
   {
     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점 (정책연구브리핑)",
     "year": 2026,
     "language": "Korean",
     "topic": "Trade Policy",
-    "file": "2026_KIEP정책연구브리핑 26-18_글로벌 관세장벽 확산의 경제적 영향과 시사점.pdf"
+    "file": "2026_KIEP정책연구브리핑 26-18_글로벌 관세장벽 확산의 경제적 영향과 시사점.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "글로벌 관세장벽 확산의 경제적 영향과 시사점",
+    "external": false,
+    "id": "lee-2026-047",
+    "authors": [
+      "조문희",
+      "이규엽",
+      "김현수",
+      "금혜윤",
+      "강민지",
+      "정민철"
+    ],
+    "related": [
+      "lee-2026-031"
+    ],
+    "searchTranslation": "The Economic Effects of Global Tariff War (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "Tariffs interact with subsidies and technical regulations. The authors recommend coordinating Korea’s responses across trade and industrial policy."
+      },
+      "ko": {
+        "message": "관세와 보조금, 기술규제가 함께 작용하므로 한국의 통상정책과 산업정책을 종합적으로 설계할 것을 제안한다."
+      },
+      "pages": "10"
+    },
+    "keywords": [
+      "관세 tariffs"
+    ]
   },
   {
     "title": "첨단기술품목의 글로벌 산업정책 현황",
     "year": 2026,
     "language": "Korean",
     "topic": "Industrial Policy",
-    "file": "2026_오세경 26-05 첨단기술품목의 글로벌 산업정책 현황.pdf"
+    "file": "2026_오세경 26-05 첨단기술품목의 글로벌 산업정책 현황.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 오늘의 세계경제, Vol. 26, No. 5",
+    "external": false,
+    "id": "lee-2026-048",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "김현수",
+      "정민철"
+    ],
+    "searchTranslation": "Global industrial policy for high-tech products",
+    "summary": {
+      "en": {
+        "message": "Subsidies remain prominent in high-tech industries. Import restrictions also became more common in 2022–25 in the policy data examined."
+      },
+      "ko": {
+        "message": "첨단기술품목에 대한 산업정책에서 보조금의 비중이 여전히 컸고, 2022~25년에는 수입 제한 정책도 늘었다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "보조금 subsidies",
+      "industrial policy"
+    ]
   },
   {
     "title": "글로벌 산업정책 확산이 무역과 투자에 미치는 영향 (정책연구브리핑)",
@@ -341,7 +1512,35 @@
     "year": 2026,
     "language": "Korean",
     "topic": "Industrial Policy",
-    "file": "2026_KIEP정책연구브리핑 27-01 글로벌 산업정책 확산이 무역과 투자에 미치는 영향.pdf"
+    "file": "2026_KIEP정책연구브리핑 27-01 글로벌 산업정책 확산이 무역과 투자에 미치는 영향.pdf",
+    "type": "Policy Briefs",
+    "publication": "KIEP 정책연구브리핑",
+    "originalTitle": "글로벌 산업정책 확산이 무역과 투자에 미치는 영향",
+    "external": false,
+    "id": "lee-2026-049",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "김현수",
+      "정민철"
+    ],
+    "related": [
+      "lee-2026-050"
+    ],
+    "searchTranslation": "The Impact of Global Industrial Policies on Trade and Investment (Policy Brief)",
+    "summary": {
+      "en": {
+        "message": "The brief reports a positive association between exporter subsidies and exports. It finds no clear overall link between industrial policy and foreign direct investment."
+      },
+      "ko": {
+        "message": "수출국의 보조금 도입과 수출액 사이에 양의 관계가 나타났다. 전체 표본에서는 산업정책과 외국인직접투자 간 뚜렷한 관계를 찾지 못했다."
+      },
+      "pages": "2"
+    },
+    "keywords": [
+      "보조금 subsidies",
+      "industrial policy"
+    ]
   },
   {
     "title": "글로벌 산업정책 확산이 무역과 투자에 미치는 영향",
@@ -349,6 +1548,331 @@
     "year": 2026,
     "language": "Korean",
     "topic": "Industrial Policy",
-    "file": "2026_연구보고서 26-01 글로벌 산업정책 확산이 무역과 투자에 미치는 영향.pdf"
-  } 
+    "file": "2026_연구보고서 26-01 글로벌 산업정책 확산이 무역과 투자에 미치는 영향.pdf",
+    "type": "Research Reports",
+    "publication": "KIEP 연구보고서 26-01",
+    "external": false,
+    "id": "lee-2026-050",
+    "authors": [
+      "이규엽",
+      "조문희",
+      "김현수",
+      "정민철"
+    ],
+    "related": [
+      "lee-2026-049"
+    ],
+    "englishTitle": "The Impact of Global Industrial Policies on Trade and Investment",
+    "summary": {
+      "en": {
+        "question": "How is industrial policy related to exports and foreign direct investment?",
+        "findings": "After accounting for other factors, exporters’ industrial policies were associated with higher exports. Positive links with direct investment appeared only for some country groups and investment types."
+      },
+      "ko": {
+        "question": "산업정책은 수출 및 외국인직접투자와 어떤 관계가 있는가?",
+        "findings": "다른 요인을 통제했을 때 수출국의 산업정책 도입과 수출액은 양의 관계를 보였다. 직접투자와의 양의 관계는 일부 국가군과 투자 유형에서만 나타났다."
+      },
+      "pages": "9"
+    },
+    "keywords": [
+      "보조금 subsidies",
+      "industrial policy"
+    ]
+  },
+  {
+    "title": "전자상거래 시장 진입이 기업의 성과에 미치는 영향 분석",
+    "year": 2022,
+    "publication": "국제통상연구 27(2), 25–43",
+    "topic": "Digital Trade",
+    "type": "Journal Articles",
+    "language": "Korean",
+    "doi": "10.23030/katis.2022.27.2.002",
+    "publisherUrl": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002852182",
+    "kciId": "ART002852182",
+    "aliases": [
+      "Unjung Whang"
+    ],
+    "external": true,
+    "id": "art002852182",
+    "authors": [
+      "이규엽",
+      "황운중"
+    ],
+    "englishTitle": "The Effect of Ecommerce on Firm Performance",
+    "summary": {
+      "en": {
+        "question": "How does starting online sales affect sales per worker in Korean firms?",
+        "findings": "Comparing similar firms over time, the authors estimate faster growth in sales per worker after entry. The estimated gain was larger for exporters than for firms selling online only at home."
+      },
+      "ko": {
+        "question": "전자상거래 시장 진입은 기업의 일인당 매출액에 어떤 영향을 미치는가?",
+        "findings": "유사 기업을 매칭해 전후 변화를 비교한 결과 시장 진입 후 일인당 매출액 증가율이 더 높은 것으로 추정됐다. 내수 기업보다 수출 기업에서 효과가 더 컸다."
+      },
+      "source": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002852182"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
+  },
+  {
+    "title": "The Welfare Impact of Data Localization on the APEC Economies",
+    "year": 2019,
+    "publication": "Journal of APEC Studies 11(1), 1–7",
+    "topic": "Data & AI",
+    "type": "Journal Articles",
+    "language": "English",
+    "publisherUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002550977",
+    "kciId": "ART002550977",
+    "external": true,
+    "id": "art002550977",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "question": "How do data localization requirements affect real consumption across APEC economies?",
+        "findings": "The trade model suggests that both fixed and variable export costs matter. Real consumption can fall across trading partners, with losses varying substantially by economy."
+      },
+      "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002550977"
+    },
+    "keywords": [
+      "데이터 현지화 data localization",
+      "데이터 이동 cross-border data flows"
+    ]
+  },
+  {
+    "title": "Do Ecommerce Firms Perform Better than Non-Ecommerce Firms in Korea?",
+    "year": 2017,
+    "publication": "국제통상연구 22(4), 79–114",
+    "topic": "Digital Trade",
+    "type": "Journal Articles",
+    "language": "English",
+    "publisherUrl": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002293414",
+    "kciId": "ART002293414",
+    "aliases": [
+      "Journal of International Trade and Industry Studies"
+    ],
+    "originalTitle": "Do ecommerce firms perform better than non-ecommerce firms in Korea?",
+    "external": true,
+    "id": "art002293414",
+    "authors": [
+      "Kyu Yub Lee"
+    ],
+    "summary": {
+      "en": {
+        "question": "How do Korean establishments selling online compare with similar establishments that do not?",
+        "findings": "In the 2010 census, online sellers in manufacturing and services had higher sales per worker. Only in manufacturing did they also pay higher wages on average."
+      },
+      "source": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002293414"
+    },
+    "keywords": [
+      "전자상거래 e-commerce"
+    ]
+  },
+  {
+    "title": "디지털 무역환경의 변화와 주요국의 디지털 정책 대응",
+    "year": 2023,
+    "publication": "경제·인문사회연구회, Global Issue Brief 7, January, 81–89",
+    "topic": "Digital Trade",
+    "type": "Policy Briefs",
+    "language": "Korean",
+    "publisherUrl": "https://www.nrc.re.kr/board.es?act=view&bid=0008&list_no=176106&mid=a12201000000",
+    "aliases": [
+      "디지털 무역환경의 변화와 주요국의 정책 대응",
+      "글로벌 이슈 브리프"
+    ],
+    "external": true,
+    "id": "lee-2023-054",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "Digital trade and policy responses in major economies",
+    "summary": {
+      "en": {
+        "message": "Digital tools can reduce the cost of trading services, but differing national rules can raise compliance costs and create new barriers for exporters."
+      },
+      "ko": {
+        "message": "디지털 기술은 서비스 교역 비용을 낮추지만 각국의 규제가 달라지면서 기업의 준수 비용이 늘고 새로운 무역장벽이 생길 수 있다."
+      },
+      "pages": "83–91",
+      "source": "https://www.nrc.re.kr/boardDownload.es?bid=0008&list_no=176106&seq=1"
+    }
+  },
+  {
+    "title": "주요 국가별 맞춤형 디지털 무역협정 로드맵 수립해야",
+    "year": 2022,
+    "publication": "KDI 나라경제, March",
+    "topic": "Trade Agreements",
+    "type": "Commentary",
+    "language": "Korean",
+    "publisherUrl": "https://eiec.kdi.re.kr/publish/naraView.do?cidx=13727&fcode=00002000040000100001&pg=1&pp=20&sel_month=05&sel_year=2022",
+    "aliases": [
+      "글로벌 통상 이슈 점검: 주요 국가별 맞춤형 디지털 무역협정 로드맵 수립해야"
+    ],
+    "external": true,
+    "id": "lee-2022-055",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "A country-specific roadmap for digital trade agreements",
+    "summary": {
+      "en": {
+        "message": "The author recommends tailoring digital agreements to each trading partner and coordinating agencies responsible for sectors such as finance, health and communications."
+      },
+      "ko": {
+        "message": "상대국에 맞춘 디지털 무역협정 전략과 금융·의료·통신 등 관련 부처 간 협력 강화를 제안한다."
+      },
+      "source": "https://eiec.kdi.re.kr/publish/naraView.do?cidx=13727&fcode=00002000040000100001&pg=1&pp=20&sel_month=05&sel_year=2022"
+    },
+    "keywords": [
+      "디지털 무역협정 digital trade agreements",
+      "디지털 무역 digital trade"
+    ]
+  },
+  {
+    "title": "디지털 무역과 새로운 기회의 창",
+    "year": 2021,
+    "publication": "『디지털 기반 성장을 위한 디지털 전환 정책과제』, 제6장, KDI 연구보고서 2021-07",
+    "topic": "Digital Trade",
+    "type": "Book Chapters",
+    "language": "Korean",
+    "publisherUrl": "https://www.kdi.re.kr/research/reportView?pub_no=17620",
+    "external": true,
+    "id": "lee-2021-056",
+    "authors": [
+      "이규엽",
+      "한재필"
+    ],
+    "searchTranslation": "Digital trade and new opportunities",
+    "summary": {
+      "en": {
+        "question": "What would help Korean firms reach foreign markets through digital trade?",
+        "findings": "The chapter identifies regulatory barriers and gaps in information available to small firms. It recommends better trade statistics and support for resolving cross-border disputes."
+      },
+      "ko": {
+        "question": "한국 기업이 디지털 무역을 통해 해외시장에 진출하려면 무엇이 필요한가?",
+        "findings": "주요 과제로 해외 규제와 중소기업의 정보 접근 문제를 짚었다. 디지털 무역 통계를 개선하고 국제 분쟁 해결을 지원할 것을 제안한다."
+      },
+      "source": "https://www.kdi.re.kr/research/reportView?pub_no=17620"
+    },
+    "keywords": [
+      "디지털 무역 digital trade"
+    ]
+  },
+  {
+    "title": "디지털세 도입에 관한 국제 논의 동향",
+    "year": 2021,
+    "publication": "한국인터넷진흥원, 인터넷 법제동향 163, April",
+    "topic": "Digital Trade",
+    "type": "Commentary",
+    "language": "Korean",
+    "publisherUrl": "https://www.kisa.or.kr/20201/form?postSeq=182&lang_type=KO",
+    "sourceUrl": "https://www.kisa.or.kr/post/fileDownload?menuSeq=20201&postSeq=182&attachSeq=1&lang_type=KO",
+    "external": true,
+    "id": "lee-2021-057",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "International discussions on digital taxation",
+    "summary": {
+      "en": {
+        "message": "The author recommends preparing for a possible breakdown in OECD negotiations and weighing potential trade retaliation before adopting a domestic digital services tax."
+      },
+      "ko": {
+        "message": "OECD 합의가 무산될 경우에 대비하되 국내 디지털 서비스세 도입에 앞서 무역 보복 가능성을 고려할 것을 제안한다."
+      },
+      "pages": "51–57",
+      "source": "https://www.kisa.or.kr/post/fileDownload?menuSeq=20201&postSeq=182&attachSeq=1&lang_type=KO"
+    },
+    "keywords": [
+      "디지털세 digital tax"
+    ]
+  },
+  {
+    "title": "WTO 전자상거래 협상과 OECD 디지털세",
+    "year": 2021,
+    "publication": "전자신문, ET단상, March 16",
+    "topic": "Digital Trade",
+    "type": "Commentary",
+    "language": "Korean",
+    "publisherUrl": "https://www.etnews.com/20210316000124",
+    "external": true,
+    "id": "lee-2021-058",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "WTO e-commerce negotiations and the OECD digital tax",
+    "summary": {
+      "en": {
+        "message": "The author urges Korea to document digital barriers faced by exporters for WTO talks and coordinate with countries sharing its interests in OECD tax negotiations."
+      },
+      "ko": {
+        "message": "WTO 협상에 대비해 수출기업의 디지털 무역장벽을 조사하고 OECD 디지털세 논의에서 이해관계가 비슷한 국가와 공동 대응할 것을 제안한다."
+      },
+      "source": "https://www.etnews.com/20210316000124"
+    },
+    "keywords": [
+      "전자상거래 e-commerce",
+      "데이터 현지화 data localization",
+      "디지털세 digital tax"
+    ]
+  },
+  {
+    "title": "데이터 통상이슈의 부상과 정책 대응",
+    "year": 2019,
+    "publication": "경제·인문사회연구회 혁신성장연구단, Research Brief 34",
+    "topic": "Data & AI",
+    "type": "Policy Briefs",
+    "language": "Korean",
+    "publisherUrl": "https://www.nrc.re.kr/board.es?act=view&bid=0008&list_no=145658&mid=a12201000000",
+    "alternateUrl": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=doc&recommendIdx=56411",
+    "external": true,
+    "id": "lee-2019-059",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "Emerging data trade issues and policy responses",
+    "summary": {
+      "en": {
+        "message": "The brief calls for clear principles for cross-border data policy and more transparent rules that facilitate trade."
+      },
+      "ko": {
+        "message": "국경 간 데이터 이동에 관한 정책 원칙을 세우고 데이터 규제의 투명성과 무역 친화성을 높일 것을 제안한다."
+      },
+      "pages": "1",
+      "source": "https://www.nrc.re.kr/boardDownload.es?bid=0008&list_no=145658&seq=1"
+    },
+    "keywords": [
+      "데이터 이동 cross-border data flows"
+    ]
+  },
+  {
+    "title": "급변하는 데이터 통상 환경 변화, 한국은?",
+    "year": 2018,
+    "publication": "한겨레, 이코노미 인사이트, November",
+    "topic": "Data & AI",
+    "type": "Commentary",
+    "language": "Korean",
+    "publisherUrl": "https://www.hani.co.kr/arti/economy/economy_general/870506.html",
+    "external": true,
+    "id": "lee-2018-060",
+    "authors": [
+      "이규엽"
+    ],
+    "searchTranslation": "Korea in a changing data trade environment",
+    "summary": {
+      "en": {
+        "message": "The author recommends updating Korea’s data laws and articulating a national policy so that Korea can help shape international digital trade rules."
+      },
+      "ko": {
+        "message": "한국이 국제 디지털 통상규범 형성에 참여하려면 데이터 정책의 방향을 제시하고 관련 법제를 정비해야 한다고 제안한다."
+      },
+      "source": "https://www.hani.co.kr/arti/economy/economy_general/870506.html"
+    },
+    "keywords": [
+      "개인정보보호 privacy",
+      "데이터 현지화 data localization",
+      "데이터 이동 cross-border data flows"
+    ]
+  }
 ]
