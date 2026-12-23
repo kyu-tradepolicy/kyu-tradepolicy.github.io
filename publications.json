@@ -2311,5 +2311,20 @@
     "displayAuthors": [
       "Kyu Yub Lee"
     ]
+  },
+  {
+    "id": "lee-2026-061",
+    "title": "Beyond Subsidies: How Does Industrial Policy Reshape Trade and FDI?",
+    "englishTitle": "Beyond Subsidies: How Does Industrial Policy Reshape Trade and FDI?",
+    "englishTitleSource": "official",
+    "year": 2026,
+    "language": "English",
+    "topic": "Industrial Policy",
+    "type": "Policy Briefs",
+    "publication": "KIEP World Economy Brief, Vol. 17, No. 1",
+    "authors": ["Kyu Yub Lee", "Moonhee Cho", "Hyunsoo Kim", "Min-chirl Chung"],
+    "publisherUrl": "https://www.kiep.go.kr/galleryDownload.es?bid=0007&list_no=12731&seq=1",
+    "external": false,
+    "keywords": ["보조금 subsidies", "산업정책 industrial policy", "외국인직접투자 FDI"]
   }
 ]
