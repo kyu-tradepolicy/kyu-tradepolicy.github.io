@@ -70,11 +70,27 @@ h3, #selected li > a { font: 600 17px/1.3 var(--serif); }
 .profile {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 215px;
+  align-content: start;
+  grid-template-rows: auto auto 1fr;
   column-gap: 36px;
 }
-.portrait {
+.profile-side {
   grid-column: 2;
   grid-row: 1 / 4;
+}
+.profile-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+.profile-links a {
+  display: grid;
+  place-items: center;
+  min-width: 42px;
+  min-height: 42px;
+}
+.portrait {
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
@@ -137,7 +153,8 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
   nav { justify-content: space-between; gap: 4px; }
   h1 { font-size: 31px; }
   .profile { display: block; }
-  .portrait { display: block; width: 144px; margin: 0 auto 18px; }
+  .profile-side { margin-bottom: 12px; }
+  .portrait { width: 144px; margin: 0 auto; }
   footer, form { grid-template-columns: minmax(0,1fr); }
   .toolbar label { flex-basis: 100%; }
   .toolbar { align-items: center; }
