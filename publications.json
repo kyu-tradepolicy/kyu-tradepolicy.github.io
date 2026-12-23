@@ -260,7 +260,6 @@
     "type": "Journal Articles",
     "publication": "East Asian Economic Review 23(1), 27–53",
     "doi": "10.11644/KIEP.EAER.2019.23.1.355",
-    "homeOrder": 4,
     "publisherUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002448079",
     "kciId": "ART002448079",
     "external": true,
@@ -295,7 +294,6 @@
     "file": "2019_Welfare effects of EU GDPR.pdf",
     "type": "Policy Briefs",
     "publication": "KIEP World Economy Brief, Vol. 9, No. 7",
-    "homeOrder": 3,
     "external": false,
     "id": "lee-2019-009",
     "authors": [
@@ -617,7 +615,6 @@
     "file": "2021_The Impact of Unilateral Trade Policy.pdf",
     "type": "Policy Briefs",
     "publication": "KIEP World Economy Brief, Vol. 11, No. 41",
-    "homeOrder": 2,
     "originalTitle": "The Impact of Unilateral Trade Policy on International Trade Structure",
     "external": false,
     "id": "lee-2021-018",
@@ -1171,7 +1168,8 @@
       "Hyeyoon Keum",
       "Minji Kang",
       "Minchirl Chung"
-    ]
+    ],
+    "homeOrder": 2
   },
   {
     "title": "디지털 상거래가 무역과 고용에 미치는 영향 (정책연구브리핑)",
@@ -1745,7 +1743,6 @@
     "file": "2025_Working Papers 25-02_Trade and Growth with Digital Data.pdf",
     "type": "Working Papers",
     "publication": "KIEP Working Paper 25-02",
-    "homeOrder": 1,
     "external": false,
     "id": "lee-2025-046",
     "authors": [
@@ -1765,7 +1762,8 @@
     ],
     "originalTitle": "Trade and Growth with Digital Data",
     "englishTitleSource": "official",
-    "englishTitle": "Trade and Growth with Digital Data"
+    "englishTitle": "Trade and Growth with Digital Data",
+    "homeOrder": 1
   },
   {
     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점 (정책연구브리핑)",
@@ -1940,7 +1938,9 @@
       "Moonhee Cho",
       "Hyunsoo Kim",
       "Minchirl Chung"
-    ]
+    ],
+    "homeOrder": 3,
+    "homeTitle": "The Impact of Global Industrial Policies on Trade and Investment: New Stylized Facts, Theory and Evidence"
   },
   {
     "title": "전자상거래 시장 진입이 기업의 성과에 미치는 영향 분석",

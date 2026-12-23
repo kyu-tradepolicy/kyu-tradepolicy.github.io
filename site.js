@@ -52,7 +52,13 @@ function home(papers) {
   byId('selected').replaceChildren(...items.map(p => {
     const li = element('li');
     const url = pdf(p) || doi(p) || p.publisherUrl;
-    li.append(url ? paperLink(p, p.englishTitle, url) : p.englishTitle);
+    const heading = p.homeTitle || p.englishTitle;
+    li.append(url ? paperLink(p, heading, url) : heading);
+    if (p.language === 'Korean') {
+      const original = element('p', title(p), 'original');
+      original.lang = 'ko';
+      li.append(original);
+    }
     li.append(metadata(p, false));
     return li;
   }));
@@ -79,7 +85,7 @@ function normalize(value) {
 }
 
 function searchIndex(p) {
-  const fields = [p.title, p.originalTitle, p.englishTitle, p.searchTranslation,
+  const fields = [p.title, p.originalTitle, p.englishTitle, p.homeTitle, p.searchTranslation,
     p.file, p.year, p.type, p.topic, p.publication, p.doi, p.kciId,
     ...(p.authors || []), ...(p.displayAuthors || []), p.journalEnglish, ...(p.aliases || []), ...(p.keywords || []),
     ...Object.values(p.summary?.en || {}), ...Object.values(p.summary?.ko || {})];
