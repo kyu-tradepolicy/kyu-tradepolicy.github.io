@@ -67,6 +67,20 @@ header h2 { margin-top: 26px; }
 h3, #selected li > a { font: 600 17px/1.3 var(--serif); }
 #selected li > a { display: block; width: fit-content; }
 .affiliation { margin-bottom: 18px; }
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px;
+  column-gap: 36px;
+}
+.portrait {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
 .bio { max-width: 72ch; }
 .bio p + p { margin-top: 10px; }
 .status { display: block; font-size: 15px; color: var(--muted); margin-top: 3px; }
@@ -122,6 +136,8 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
   body { padding: 12px 0 36px; }
   nav { justify-content: space-between; gap: 4px; }
   h1 { font-size: 31px; }
+  .profile { display: block; }
+  .portrait { display: block; width: 144px; margin: 0 auto 18px; }
   footer, form { grid-template-columns: minmax(0,1fr); }
   .toolbar label { flex-basis: 100%; }
   .toolbar { align-items: center; }
