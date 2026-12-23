@@ -210,9 +210,6 @@ function citation(p) {
   text.append(/[.?!]$/.test(text.textContent) ? ' ' : '. ');
   venue(text, p);
   text.append('.');
-  // Keep Korean filenames out of citations. The permanent record links to the PDF.
-  const url = doi(p) || p.publisherUrl || (p.file && 'https://kyu-tradepolicy.github.io/research.html#' + p.id);
-  if (url) text.append(' ' + url);
 
   const tools = element('div', '', 'copy-tools');
   const copy = element('button', 'Copy citation');
