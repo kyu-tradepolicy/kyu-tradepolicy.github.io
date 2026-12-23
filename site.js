@@ -33,13 +33,17 @@ const doi = p => p.doi ? 'https://doi.org/' + p.doi : null;
 const title = p => p.originalTitle || p.title;
 const language = p => p.language === 'Korean' ? 'ko' : 'en';
 
+// Only this handler tracks paper clicks. GoatCounter binds the menu and CV links.
+function trackPaper(a, p) {
+  a.addEventListener('click', () => {
+    window.goatcounter?.count?.({path: 'paper-' + p.file, title: p.title, event: true});
+  });
+}
+
 function paperLink(p, label, url) {
   const a = link(label, url);
-  a.setAttribute('aria-label', label === 'PDF' ? 'PDF — ' + title(p) : label);
-  if (p.file && url === pdf(p)) {
-    a.dataset.goatcounterClick = 'paper-' + p.file;
-    a.dataset.goatcounterTitle = p.title;
-  }
+  if (label.startsWith('PDF')) a.setAttribute('aria-label', label + ' — ' + p.englishTitle);
+  if (p.file && url === pdf(p)) trackPaper(a, p);
   return a;
 }
 
@@ -48,8 +52,8 @@ function home(papers) {
   byId('selected').replaceChildren(...items.map(p => {
     const li = element('li');
     const url = pdf(p) || doi(p) || p.publisherUrl;
-    li.append(url ? paperLink(p, p.title, url) : p.title);
-    li.append(element('span', p.publication + ',\u00a0' + p.year, 'meta'));
+    li.append(url ? paperLink(p, p.englishTitle, url) : p.englishTitle);
+    li.append(metadata(p, false));
     return li;
   }));
 }
@@ -77,49 +81,168 @@ function normalize(value) {
 function searchIndex(p) {
   const fields = [p.title, p.originalTitle, p.englishTitle, p.searchTranslation,
     p.file, p.year, p.type, p.topic, p.publication, p.doi, p.kciId,
-    ...p.authors, ...(p.aliases || []), ...(p.keywords || []),
+    ...(p.authors || []), ...(p.displayAuthors || []), p.journalEnglish, ...(p.aliases || []), ...(p.keywords || []),
     ...Object.values(p.summary?.en || {}), ...Object.values(p.summary?.ko || {})];
   const content = fields.filter(Boolean).map(x => normalize(String(x))).join('|');
   const synonyms = equivalents.filter(group => group.some(term => content.includes(term)));
   return content + '|' + synonyms.flat().join('|');
 }
 
+function appendMixed(parent, text) {
+  for (const part of text.split(/([가-힣]+(?: [가-힣]+)*)/u)) {
+    if (!part) continue;
+    if (/[가-힣]/u.test(part)) {
+      const span = element('span', part);
+      span.lang = 'ko';
+      parent.append(span);
+    } else parent.append(part);
+  }
+}
+
+function venue(node, p, display = false) {
+  if (p.journal) {
+    const journal = element('i');
+    appendMixed(journal, display && p.journalEnglish || p.journal);
+    node.append(journal, ' ' + p.volume + '(' + p.issue + '), ' + p.pages);
+  } else if (p.bookTitle) {
+    const book = element('i', p.bookTitle);
+    book.lang = 'ko';
+    node.append('In ', book, ', Chapter ' + p.chapter + ', pp. ' + p.pages + ', KDI Research Report 2021-07');
+  } else {
+    appendMixed(node, p.publication);
+  }
+}
+
+function metadata(p, showAuthors = true) {
+  const row = element('div', '', 'meta');
+  const people = p.displayAuthors || p.authors;
+  const coauthors = people.filter(name => !['Kyu Yub Lee', 'Kyu Y. Lee', '이규엽'].includes(name));
+  if (showAuthors && coauthors.length) {
+    if (coauthors.length > 3) {
+      const toggle = element('button');
+      toggle.type = 'button';
+      toggle.setAttribute('aria-expanded', 'false');
+      const short = 'with ' + coauthors.slice(0, 2).join(', ') + ' et al.';
+      appendMixed(toggle, short);
+      toggle.addEventListener('click', () => {
+        const expand = toggle.getAttribute('aria-expanded') === 'false';
+        toggle.setAttribute('aria-expanded', String(expand));
+        toggle.replaceChildren();
+        appendMixed(toggle, expand ? people.join(', ') : short);
+      });
+      row.append(toggle, ' · ');
+    } else {
+      appendMixed(row, 'with ' + coauthors.join(', ') + ' · ');
+    }
+  }
+  venue(row, p, true);
+  row.append(' (' + p.year + ')');
+  return row;
+}
+
 function abstract(p) {
   const block = element('div', '', 'abstract');
   block.id = p.id + '-summary';
+  const tools = element('div', '', 'summary-tools');
+  tools.append(element('span', 'Editorial summary', 'note'));
+  block.append(tools);
   const labels = {
     en: {question: 'Research Question', findings: 'Key Findings', message: 'Key Message'},
     ko: {question: '연구 질문', findings: '주요 결과', message: '핵심 메시지'}
   };
-  for (const lang of ['en', 'ko']) {
-    for (const [key, text] of Object.entries(p.summary[lang] || {})) {
-      const row = element('p');
-      row.lang = lang;
-      row.append(element('strong', labels[lang][key]), ' ', text);
-      block.append(row);
+  const panels = [];
+  function selectLanguage(lang) {
+    for (const {panel, tab} of panels) {
+      panel.hidden = panel.lang !== lang;
+      tab.setAttribute('aria-pressed', String(!panel.hidden));
     }
   }
+  for (const lang of ['en', 'ko']) {
+    const content = p.summary[lang];
+    if (!content) continue;
+    const panel = element('div');
+    panel.lang = lang;
+    panel.id = block.id + '-' + lang;
+    for (const [key, value] of Object.entries(content)) {
+      const line = element('p');
+      line.append(element('strong', labels[lang][key]), ' ', value);
+      panel.append(line);
+    }
+    const tab = element('button', lang === 'en' ? 'English' : '한국어');
+    tab.lang = lang;
+    tab.type = 'button';
+    tab.setAttribute('aria-controls', panel.id);
+    tab.addEventListener('click', () => selectLanguage(lang));
+    if (p.summary.ko) tools.append(tab);
+    panels.push({tab, panel});
+    block.append(panel);
+  }
+  selectLanguage('en');
+  block.addEventListener('reveal', () => selectLanguage('en'));
   const source = p.summary.source || pdf(p);
   if (source) {
     const pages = p.summary.pages;
-    const row = element('p', '', 'source');
+    const row = element('div', '', 'source');
     const href = pages ? source + '#page=' + parseInt(pages, 10) : source;
-    row.append(link(pages ? 'Source · PDF ' + pages : 'Source · Publisher', href));
+    const a = link(pages ? 'Source · PDF ' + pages : 'Source · Publisher', href);
+    if (p.file && !p.summary.source) trackPaper(a, p);
+    row.append(a);
     block.append(row);
   }
+  return block;
+}
+
+function citation(p) {
+  const block = element('div', '', 'citation');
+  block.id = p.id + '-citation';
+  const text = element('p');
+  appendMixed(text, p.authors.join(', ') + ' (' + p.year + '). ');
+  const original = element('span', title(p));
+  original.lang = language(p);
+  text.append(original);
+  if (p.language === 'Korean') text.append(' [' + p.englishTitle + ']');
+  text.append(/[.?!]$/.test(text.textContent) ? ' ' : '. ');
+  venue(text, p);
+  text.append('.');
+  // Keep Korean filenames out of citations. The permanent record links to the PDF.
+  const url = doi(p) || p.publisherUrl || (p.file && 'https://kyu-tradepolicy.github.io/research.html#' + p.id);
+  if (url) text.append(' ' + url);
+
+  const tools = element('div', '', 'copy-tools');
+  const copy = element('button', 'Copy citation');
+  copy.type = 'button';
+  const status = element('span');
+  status.setAttribute('role', 'status');
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text.textContent);
+      status.textContent = 'Citation copied.';
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(text);
+      status.textContent = 'Citation selected. Use your device’s Copy command.';
+    }
+  });
+  tools.append(copy, status);
+  block.append(text, tools);
   return block;
 }
 
 function disclosure(label, p, block) {
   const button = element('button', label);
   button.type = 'button';
-  button.setAttribute('aria-label', label + ' — ' + title(p));
+  button.setAttribute('aria-label', label + ' — ' + p.englishTitle);
   button.setAttribute('aria-controls', block.id);
   button.setAttribute('aria-expanded', 'false');
   block.hidden = true;
   button.addEventListener('click', () => {
     block.hidden = !block.hidden;
     button.setAttribute('aria-expanded', String(!block.hidden));
+    if (!block.hidden) {
+      block.dispatchEvent(new Event('reveal'));
+      const status = block.querySelector('[role=status]');
+      if (status) status.textContent = '';
+    }
   });
   return button;
 }
@@ -128,44 +251,41 @@ function record(p, records) {
   const article = element('article');
   article.id = p.id;
   article.tabIndex = -1;
-  const heading = element('h3', title(p));
-  heading.lang = language(p);
-  article.append(heading);
-  if (p.englishTitle) article.append(element('p', p.englishTitle, 'translation'));
-  if (p.authors.length > 6) {
-    const list = element('details', '', 'authors');
-    list.append(element('summary', 'All authors (' + p.authors.length + ')'), p.authors.join(', '));
-    article.append(list);
-  } else {
-    article.append(element('p', p.authors.join(', '), 'authors'));
+  article.append(element('h3', p.englishTitle));
+  if (p.language === 'Korean') {
+    const original = element('p', title(p), 'original');
+    original.lang = 'ko';
+    if (p.englishTitleSource === 'translated') {
+      const note = element('span', 'English translation', 'note');
+      note.lang = 'en';
+      original.append(note);
+    }
+    article.append(original);
   }
-  article.append(element('p', p.publication + ', ' + p.year, 'meta'));
   const actions = element('div', '', 'actions');
-  article.append(actions);
-  if (p.file) actions.append(paperLink(p, 'PDF', pdf(p)));
+  article.append(metadata(p), actions);
+  if (p.file) actions.append(paperLink(p, p.language === 'Korean' ? 'PDF in Korean' : 'PDF', pdf(p)));
   if (p.doi) actions.append(link('DOI', doi(p)));
   if (p.publisherUrl) actions.append(link('Publisher', p.publisherUrl));
-  if (p.summary?.en || p.summary?.ko) {
+  if (p.summary?.en && Object.values(p.summary.en).some(Boolean)) {
     const block = abstract(p);
     actions.append(disclosure('Summary', p, block));
     article.append(block);
   }
-  const citation = element('p', '', 'citation');
-  citation.id = p.id + '-citation';
-  const reference = doi(p) || p.publisherUrl || (p.file ? new URL(pdf(p), 'https://kyu-tradepolicy.github.io/').href : '');
-  citation.textContent = p.authors.join(', ') + ' (' + p.year + '). ' + title(p) +
-    (/[.?!]$/.test(title(p)) ? ' ' : '. ') + p.publication + '. ' + reference;
-  actions.append(disclosure('Cite', p, citation));
-  article.append(citation);
+  if (p.authors.length && p.year && p.publication && title(p)) {
+    const block = citation(p);
+    actions.append(disclosure('Cite', p, block));
+    article.append(block);
+  }
   for (const id of p.related || []) {
     const other = records.get(id);
     if (!other) continue;
-    const row = element('div', 'Related versions', 'related');
+    const row = element('span', 'Related versions · ', 'related');
     const a = element('a', (other.type === 'Research Reports' ? 'Report' : 'Policy brief') + ' (' + other.year + ')');
     a.href = '#' + id;
-    a.setAttribute('aria-label', a.textContent + ' — ' + title(other));
+    a.setAttribute('aria-label', a.textContent + ' — ' + other.englishTitle);
     row.append(a);
-    article.append(row);
+    actions.append(row);
   }
   return article;
 }
@@ -201,9 +321,8 @@ function archive(papers) {
       }
       return (sort === 'asc' ? a.year - b.year : b.year - a.year) || a.title.localeCompare(b.title);
     });
-    byId('count').textContent = visible.length
-      ? 'Showing ' + visible.length + ' of ' + papers.length + ' publications'
-      : 'No matching publications.';
+    byId('count').textContent = 'Showing ' + visible.length + ' of ' + papers.length + ' publications';
+    byId('empty').hidden = visible.length !== 0;
     byId('results').replaceChildren(...visible.map(p => nodes.get(p.id)));
   }
   function update() {
@@ -222,9 +341,14 @@ function archive(papers) {
   }
   form.addEventListener('submit', event => event.preventDefault());
   form.addEventListener('input', update);
-  byId('clear-filters').addEventListener('click', () => {
+  function clearFilters() {
     form.reset();
     update();
+  }
+  byId('clear-filters').addEventListener('click', clearFilters);
+  byId('empty').querySelector('button').addEventListener('click', () => {
+    clearFilters();
+    byId('search').focus();
   });
   window.addEventListener('hashchange', followVersion);
   render();
@@ -238,7 +362,6 @@ async function init() {
     const papers = await response.json();
     if (byId('selected')) home(papers);
     else archive(papers);
-    window.goatcounter?.bind_events?.();
   } catch (error) {
     console.error(error);
     if (byId('count')) byId('count').textContent = 'Could not load publications. Please reload the page.';

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Kyu Yub Lee</title>
+  <link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
   <script defer src="site.js"></script>
 </head>
@@ -20,7 +21,7 @@
 
   <main>
     <header>
-      <h1>Kyu Yub Lee</h1>
+      <h1>Kyu Yub Lee <span lang="ko">(이규엽)</span></h1>
       <h2>Research</h2>
     </header>
     <form id="filters" role="search">
@@ -40,6 +41,7 @@
         <p id="count" role="status">Loading publications…</p>
       </div>
     </form>
+    <p id="empty" hidden>No publications match these filters. <button type="button">Clear filters</button></p>
     <div id="results"></div>
     <noscript>Please enable JavaScript to view publications.</noscript>
   </main>

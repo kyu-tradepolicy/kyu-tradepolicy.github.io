@@ -28,7 +28,15 @@
         "findings": "모형에서는 한국의 후생이 감소하며 교역조건 악화가 주된 원인으로 나타났다."
       },
       "pages": "7"
-    }
+    },
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moon Hee Cho",
+      "Jun Gu Kang",
+      "Hye Ri Park",
+      "Jun Hyun Eom"
+    ]
   },
   {
     "title": "Ecommerce and Firm Performance: Evidence from Korea",
@@ -52,7 +60,10 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
-    ]
+    ],
+    "originalTitle": "Ecommerce and Firm Performance: Evidence from Korea",
+    "englishTitleSource": "official",
+    "englishTitle": "Ecommerce and Firm Performance: Evidence from Korea"
   },
   {
     "title": "Korea-China FTA in Its First Year and Implications",
@@ -78,7 +89,9 @@
     },
     "keywords": [
       "한중 자유무역협정"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "Korea-China FTA in Its First Year and Effectuation"
   },
   {
     "title": "디지털 상거래가 무역과 고용에 미치는 영향",
@@ -105,7 +118,7 @@
     "summary": {
       "en": {
         "question": "How does the link between digital commerce and jobs vary by industry?",
-        "findings": "Digital intensity was positively associated with net employment growth in services. The study found no statistically significant average relationship in manufacturing."
+        "findings": "The authors find a positive association between digital intensity and net employment growth in services. They find no statistically significant average relationship in manufacturing."
       },
       "ko": {
         "question": "디지털상거래와 고용의 관계는 산업에 따라 어떻게 다른가?",
@@ -115,6 +128,14 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
+    ],
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Chankwon Bae",
+      "Sooyoung Lee",
+      "Ji Hyun Park",
+      "Saebyul Yoo"
     ]
   },
   {
@@ -143,7 +164,10 @@
     "keywords": [
       "전자상거래 e-commerce",
       "무역 고용"
-    ]
+    ],
+    "originalTitle": "Trade, Jobs, and E-commerce: Evidence from Korea",
+    "englishTitleSource": "official",
+    "englishTitle": "Trade, Jobs, and E-commerce: Evidence from Korea"
   },
   {
     "title": "국경 간 데이터 이동에 관한 국제적 논의 동향과 대응 방안",
@@ -177,6 +201,14 @@
       "개인정보보호 privacy",
       "데이터 현지화 data localization",
       "데이터 이동 cross-border data flows"
+    ],
+    "originalTitle": "국경 간 데이터 이동에 관한 국제적 논의 동향과 대응 방안",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "Jungu Kang",
+      "Minji Kang"
     ]
   },
   {
@@ -209,7 +241,15 @@
         "findings": "산업별 시나리오에서는 한국과 일본, 미국, 유럽 등 혁신이 활발한 경제권 사이에서 교역 증가가 상대적으로 컸다."
       },
       "pages": "9"
-    }
+    },
+    "originalTitle": "디지털 혁신의 국제비교와 시나리오별 무역 영향 분석",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Nakgyoon Choi",
+      "Kyu Yub Lee",
+      "Hyuk-Hwang Kim",
+      "Yoonjong Jang"
+    ]
   },
   {
     "title": "A Quantitative Trade Model with Unemployment",
@@ -238,7 +278,14 @@
     "keywords": [
       "관세 tariffs",
       "실업 unemployment"
-    ]
+    ],
+    "originalTitle": "A Quantitative Trade Model with Unemployment",
+    "englishTitleSource": "official",
+    "englishTitle": "A Quantitative Trade Model with Unemployment",
+    "journal": "East Asian Economic Review",
+    "volume": "23",
+    "issue": "1",
+    "pages": "27–53"
   },
   {
     "title": "Welfare Effects of the EU GDPR and Data Localization Measures",
@@ -267,7 +314,10 @@
       "개인정보보호 privacy",
       "데이터 현지화 data localization",
       "데이터 이동 cross-border data flows"
-    ]
+    ],
+    "originalTitle": "Welfare Effects of the EU GDPR and Data Localization Measures",
+    "englishTitleSource": "official",
+    "englishTitle": "Welfare Effects of the EU GDPR and Data Localization Measures"
   },
   {
     "title": "데이터 경제의 성장과 무역에 관한 연구",
@@ -302,6 +352,14 @@
     },
     "keywords": [
       "인공지능 artificial intelligence"
+    ],
+    "originalTitle": "데이터 경제의 성장과 무역에 관한 연구",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jungu Kang",
+      "Ji Hyun Park",
+      "Hyun Park"
     ]
   },
   {
@@ -335,6 +393,12 @@
     ],
     "aliases": [
       "오늘의 세계경제 19-12"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "International Developments in Digital Trade Rules: WTO E-Commerce Negotiations and US Privacy Bills",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Minji Kang"
     ]
   },
   {
@@ -361,7 +425,9 @@
     "keywords": [
       "인공지능 artificial intelligence",
       "데이터 경제성장"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "Data- and AI-driven Economic Growth in a General Equilibrium Model"
   },
   {
     "title": "EU GDPR 위반사례의 분석과 시사점",
@@ -391,6 +457,12 @@
     },
     "keywords": [
       "개인정보보호 privacy"
+    ],
+    "originalTitle": "EU GDPR 위반사례의 분석과 시사점",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jun Hyun Eom"
     ]
   },
   {
@@ -415,7 +487,9 @@
     },
     "keywords": [
       "디지털세 digital tax"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "New rules for the digital economy and multilateral cooperation"
   },
   {
     "title": "디지털세 논의에 관한 경제학적 고찰",
@@ -445,6 +519,12 @@
     },
     "keywords": [
       "디지털세 digital tax"
+    ],
+    "originalTitle": "디지털세 논의에 관한 경제학적 고찰",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Hyunsoo Kim"
     ]
   },
   {
@@ -474,6 +554,12 @@
     },
     "keywords": [
       "개인정보보호 privacy"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "US Privacy Legislation: A Comparison with Korea’s Amended Laws and Policy Implications",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jun Hyun Eom"
     ]
   },
   {
@@ -500,7 +586,7 @@
     "summary": {
       "en": {
         "question": "Did US tariffs on Chinese goods divert imports to other suppliers?",
-        "findings": "The analysis finds statistically significant trade diversion in the US market, particularly for intermediate goods."
+        "findings": "The authors find statistically significant trade diversion in the US market, particularly for intermediate goods."
       },
       "ko": {
         "question": "미국의 대중 관세로 수입선이 다른 나라로 바뀌었는가?",
@@ -512,6 +598,15 @@
       "관세 tariffs",
       "무역전환 trade diversion",
       "글로벌 가치사슬 global value chains"
+    ],
+    "originalTitle": "일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Moonhee Cho",
+      "Chankwon Bae",
+      "Kyu Yub Lee",
+      "Jungu Kang",
+      "Ji Hyeon Kim"
     ]
   },
   {
@@ -543,7 +638,9 @@
       "관세 tariffs",
       "글로벌 가치사슬 global value chains",
       "일방적 통상정책"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "The Impact of Unilateral Trade Policy on International Trade Structure"
   },
   {
     "title": "WTO 전자상거래 협상 전망과 한국의 과제",
@@ -571,6 +668,13 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
+    ],
+    "originalTitle": "WTO 전자상거래 협상 전망과 한국의 과제",
+    "englishTitleSource": "translated",
+    "englishTitle": "Prospects for WTO E-Commerce Negotiations and Challenges for Korea",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Minji Kang"
     ]
   },
   {
@@ -596,7 +700,14 @@
         "message": "한국 기업이 해외에서 겪는 디지털 무역장벽을 체계적으로 파악하고 미국이 반복해서 제기하는 쟁점에 대비할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "디지털 무역장벽에 관한 미국의 시각과 정책 시사점",
+    "englishTitleSource": "translated",
+    "englishTitle": "US Perspectives on Digital Trade Barriers and Policy Implications",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "예상준"
+    ]
   },
   {
     "title": "디지털 무역장벽의 실태와 시사점: 설문조사 결과를 중심으로",
@@ -624,6 +735,13 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
+    ],
+    "originalTitle": "디지털 무역장벽의 실태와 시사점: 설문조사 결과를 중심으로",
+    "englishTitleSource": "translated",
+    "englishTitle": "Digital Trade Barriers and Their Implications: Evidence from a Survey of Firms",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Unjung Whang"
     ]
   },
   {
@@ -661,6 +779,16 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
+    ],
+    "originalTitle": "디지털 전환 시대의 디지털 통상정책 연구",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Wonseok Choi",
+      "Ji Hyun Park",
+      "Jun Hyun Eom",
+      "Minji Kang",
+      "Unjung Whang"
     ]
   },
   {
@@ -726,6 +854,29 @@
       "Yerim Lee",
       "Hyung Jun Yoon",
       "Yeo Joon Yoon"
+    ],
+    "originalTitle": "지역별 중장기 통상전략 및 대외경제 협력 방안",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "June Dong Kim",
+      "Wonho Yeon",
+      "Kyu Yub Lee",
+      "Jin-Young Moon",
+      "Youngook Jang",
+      "Jione Jung",
+      "Gusang Kang",
+      "Sungil Kwak",
+      "Hyoungmin Han",
+      "Wonseok Choi",
+      "Jeong Gon Kim",
+      "Minhyeon Jeong",
+      "Munsu Kang",
+      "Jukwan Lee",
+      "Hyuk Ju Kwon",
+      "Eunmi Kim",
+      "Yerim Lee",
+      "Hyung Jun Yoon",
+      "Yeo Joon Yoon"
     ]
   },
   {
@@ -752,7 +903,14 @@
     },
     "keywords": [
       "이민 노동공급 재정정책"
-    ]
+    ],
+    "originalTitle": "Illegal Immigration, Labour Supply, and Fiscal Policies",
+    "englishTitleSource": "official",
+    "englishTitle": "Illegal Immigration, Labour Supply, and Fiscal Policies",
+    "journal": "Global Economic Review",
+    "volume": "51",
+    "issue": "2",
+    "pages": "75–113"
   },
   {
     "title": "The Challenges of Adapting Trade Policies to the Digital Era",
@@ -780,7 +938,10 @@
     },
     "keywords": [
       "디지털 무역 digital trade"
-    ]
+    ],
+    "originalTitle": "The Challenges of Adapting Trade Policies to the Digital Era",
+    "englishTitleSource": "official",
+    "englishTitle": "The Challenges of Adapting Trade Policies to the Digital Era"
   },
   {
     "title": "디지털 무역협정 전략 로드맵 연구",
@@ -816,6 +977,15 @@
     },
     "keywords": [
       "디지털 무역협정 digital trade agreements"
+    ],
+    "originalTitle": "디지털 무역협정 전략 로드맵 연구",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Cheon-Kee Lee",
+      "Wonseok Choi",
+      "Jun Hyun Eom",
+      "Unjung Whang"
     ]
   },
   {
@@ -843,7 +1013,13 @@
         "findings": "2016~22년 클라우드 서비스 해외직접투자 프로젝트 2,442건을 분석한 결과, 투자액의 약 62%가 고소득 국가 사이에서 이루어졌다."
       },
       "pages": "4"
-    }
+    },
+    "originalTitle": "클라우드 서비스 해외투자 동향과 국내 규제 분석",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jun Hyun Eom"
+    ]
   },
   {
     "title": "한국 수출의 장기 추세와 특징: 부가가치수출을 중심으로",
@@ -867,7 +1043,13 @@
         "message": "부가가치수출을 기준으로 계산하면 총수출 기준에 비해 한국과 주요 교역국 간 무역수지의 절대 규모가 대체로 줄었다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "한국 수출의 장기 추세와 특징: 부가가치수출을 중심으로",
+    "englishTitleSource": "translated",
+    "englishTitle": "Long-Term Trends in Korean Exports: Evidence from Trade in Value Added",
+    "displayAuthors": [
+      "Kyu Yub Lee"
+    ]
   },
   {
     "title": "EU 개인정보보호법 제정 10년 차의 현안과 시사점",
@@ -895,6 +1077,13 @@
     },
     "keywords": [
       "개인정보보호 privacy"
+    ],
+    "originalTitle": "EU 개인정보보호법 제정 10년 차의 현안과 시사점",
+    "englishTitleSource": "translated",
+    "englishTitle": "The EU’s General Data Protection Regulation in Its Tenth Year: Issues and Implications",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jun Hyun Eom"
     ]
   },
   {
@@ -924,7 +1113,18 @@
         "message": "국내 데이터 규제와 경쟁정책 변화에 따른 이해득실을 분석하고 피해 기업과 산업을 위한 구제책도 논의할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "한미 디지털 통상 현안과 정책 시사점",
+    "englishTitleSource": "translated",
+    "englishTitle": "Korea–US Digital Trade Issues and Policy Implications",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Hyunsoo Kim",
+      "이현진",
+      "Ji Hyun Park",
+      "Jun Hyun Eom",
+      "Minji Kang"
+    ]
   },
   {
     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점",
@@ -961,6 +1161,16 @@
     },
     "keywords": [
       "관세 tariffs"
+    ],
+    "originalTitle": "글로벌 관세장벽 확산의 경제적 영향과 시사점",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Moonhee Cho",
+      "Kyu Yub Lee",
+      "Hyunsoo Kim",
+      "Hyeyoon Keum",
+      "Minji Kang",
+      "Minchirl Chung"
     ]
   },
   {
@@ -996,6 +1206,15 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "The Effects of E-Commerce on Trade and Employment",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Chankwon Bae",
+      "Sooyoung Lee",
+      "Ji Hyun Park",
+      "Saebyul Yoo"
     ]
   },
   {
@@ -1027,7 +1246,15 @@
         "message": "디지털 혁신의 교역 효과를 높이기 위해 인프라 확충과 함께 상품과 서비스의 디지털 이동을 가로막는 규제를 정비할 것을 제안한다."
       },
       "pages": "16"
-    }
+    },
+    "englishTitleSource": "translated",
+    "englishTitle": "Digital Innovation across Countries and Its Trade Effects under Alternative Scenarios",
+    "displayAuthors": [
+      "Nakgyoon Choi",
+      "Kyu Yub Lee",
+      "Hyuk-Hwang Kim",
+      "Yoonjong Jang"
+    ]
   },
   {
     "title": "USMCA 개정의 함의",
@@ -1052,7 +1279,14 @@
         "message": "USMCA의 강화된 노동·환경 규범이 다른 협정에 확산될 경우 국내법 및 수출기업에 미칠 영향을 미리 검토할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "USMCA 개정의 함의",
+    "englishTitleSource": "translated",
+    "englishTitle": "Implications of the Amendments to the USMCA",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Minji Kang"
+    ]
   },
   {
     "title": "디지털 무역규범의 국제 논의 동향 (오늘의 세계경제 19-12)",
@@ -1085,6 +1319,12 @@
     ],
     "aliases": [
       "오늘의 세계경제 19-12"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "International Developments in Digital Trade Rules: WTO E-Commerce Negotiations and US Privacy Bills",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Minji Kang"
     ]
   },
   {
@@ -1119,6 +1359,14 @@
     },
     "keywords": [
       "인공지능 artificial intelligence"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "Growth and Trade in the Data Economy",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Jungu Kang",
+      "Ji Hyun Park",
+      "Hyun Park"
     ]
   },
   {
@@ -1154,7 +1402,24 @@
         "message": "해외 수요 위축과 중간재 수입 차질이 길어질 경우에 대비해 취약 가계와 기업에 맞춘 지원책을 마련할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "코로나바이러스감염증(COVID)-19의 국제적 확산이 경제에 미치는 영향",
+    "englishTitleSource": "translated",
+    "englishTitle": "The Economic Impact of the Global Spread of COVID-19",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "오수현",
+      "구경현",
+      "Hyunsoo Kim",
+      "예상준",
+      "Jukwan Lee",
+      "Jungu Kang",
+      "Hyuk-Hwang Kim",
+      "Hye Ri Park",
+      "Hyeyoon Keum",
+      "Minchirl Chung"
+    ]
   },
   {
     "title": "일방적 통상정책의 국제적 확산과 무역구조의 변화에 관한 연구 (정책연구브리핑)",
@@ -1191,6 +1456,15 @@
       "관세 tariffs",
       "무역전환 trade diversion",
       "글로벌 가치사슬 global value chains"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "The Global Spread of Unilateral Trade Policies and Changes in Trade Patterns",
+    "displayAuthors": [
+      "Moonhee Cho",
+      "Chankwon Bae",
+      "Kyu Yub Lee",
+      "Jungu Kang",
+      "Ji Hyeon Kim"
     ]
   },
   {
@@ -1224,7 +1498,17 @@
         "message": "국제 지표상 한국의 디지털 통상환경을 중위권으로 평가하고 국내 디지털 경제정책과 통상정책의 연계를 강화할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "englishTitleSource": "translated",
+    "englishTitle": "Digital Trade Policy in the Era of Digital Transformation",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Wonseok Choi",
+      "Ji Hyun Park",
+      "Jun Hyun Eom",
+      "Minji Kang",
+      "Unjung Whang"
+    ]
   },
   {
     "title": "Network and Text Analysis on Digital Trade Agreements",
@@ -1252,7 +1536,10 @@
     "keywords": [
       "디지털 무역협정 digital trade agreements",
       "디지털 무역 digital trade"
-    ]
+    ],
+    "originalTitle": "Network and Text Analysis on Digital Trade Agreements",
+    "englishTitleSource": "official",
+    "englishTitle": "Network and Text Analysis on Digital Trade Agreements"
   },
   {
     "title": "디지털 통상규범의 경제적 효과 추정에 관한 연구",
@@ -1287,6 +1574,14 @@
     },
     "keywords": [
       "디지털 무역협정 digital trade agreements"
+    ],
+    "originalTitle": "디지털 통상규범의 경제적 효과 추정에 관한 연구",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Hyun Soo Kim",
+      "Young Gui Kim",
+      "Kyu Yub Lee",
+      "Min Ji Kang"
     ]
   },
   {
@@ -1316,7 +1611,18 @@
         "message": "교역 상대국의 기술·인프라·인력 수요를 반영해 통상정책과 공적개발원조를 연계할 것을 제안한다."
       },
       "pages": "2"
-    }
+    },
+    "originalTitle": "다보스 2023: 글로벌 무역과 투자 회복을 위한 과제",
+    "englishTitleSource": "translated",
+    "englishTitle": "Davos 2023: Challenges for the Recovery of Global Trade and Investment",
+    "displayAuthors": [
+      "김종덕",
+      "Kyu Yub Lee",
+      "구경현",
+      "Cheon-Kee Lee",
+      "Hyunsoo Kim",
+      "Jukwan Lee"
+    ]
   },
   {
     "title": "디지털 무역협정 전략 로드맵 연구 (정책연구브리핑)",
@@ -1351,6 +1657,15 @@
     },
     "keywords": [
       "디지털 무역협정 digital trade agreements"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "A Strategic Roadmap for Digital Trade Agreements",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Cheon-Kee Lee",
+      "Wonseok Choi",
+      "Jun Hyun Eom",
+      "Unjung Whang"
     ]
   },
   {
@@ -1386,6 +1701,14 @@
     "keywords": [
       "데이터 현지화 data localization",
       "디지털 무역협정 digital trade agreements"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "Estimating the Economic Effects of Digital Trade Rules",
+    "displayAuthors": [
+      "Hyunsoo Kim",
+      "Young Gui Kim",
+      "Kyu Yub Lee",
+      "Minji Kang"
     ]
   },
   {
@@ -1410,7 +1733,9 @@
     },
     "keywords": [
       "관세 tariffs"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "Tariffs and Truth: Is Trump Telling the Full Story on Tariff Revenues?"
   },
   {
     "title": "Trade and Growth with Digital Data",
@@ -1437,7 +1762,10 @@
       "개인정보보호 privacy",
       "데이터 이동 cross-border data flows",
       "데이터 경제성장"
-    ]
+    ],
+    "originalTitle": "Trade and Growth with Digital Data",
+    "englishTitleSource": "official",
+    "englishTitle": "Trade and Growth with Digital Data"
   },
   {
     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점 (정책연구브리핑)",
@@ -1473,6 +1801,16 @@
     },
     "keywords": [
       "관세 tariffs"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "The Economic Impact of Rising Global Tariff Barriers and Its Policy Implications",
+    "displayAuthors": [
+      "Moonhee Cho",
+      "Kyu Yub Lee",
+      "Hyunsoo Kim",
+      "Hyeyoon Keum",
+      "Minji Kang",
+      "Minchirl Chung"
     ]
   },
   {
@@ -1504,6 +1842,15 @@
     "keywords": [
       "보조금 subsidies",
       "industrial policy"
+    ],
+    "originalTitle": "첨단기술품목의 글로벌 산업정책 현황",
+    "englishTitleSource": "translated",
+    "englishTitle": "Industrial Policies for Advanced Technology Products around the World",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "Hyunsoo Kim",
+      "Minchirl Chung"
     ]
   },
   {
@@ -1540,6 +1887,14 @@
     "keywords": [
       "보조금 subsidies",
       "industrial policy"
+    ],
+    "englishTitleSource": "translated",
+    "englishTitle": "How the Spread of Industrial Policies Affects Global Trade and Investment",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "Hyunsoo Kim",
+      "Minchirl Chung"
     ]
   },
   {
@@ -1566,7 +1921,7 @@
     "summary": {
       "en": {
         "question": "How is industrial policy related to exports and foreign direct investment?",
-        "findings": "After accounting for other factors, exporters’ industrial policies were associated with higher exports. Positive links with direct investment appeared only for some country groups and investment types."
+        "findings": "After accounting for other factors, the authors find a positive link between industrial policy in exporting countries and export values. They find a positive link with foreign direct investment only for some country groups and types of investment."
       },
       "ko": {
         "question": "산업정책은 수출 및 외국인직접투자와 어떤 관계가 있는가?",
@@ -1577,6 +1932,14 @@
     "keywords": [
       "보조금 subsidies",
       "industrial policy"
+    ],
+    "originalTitle": "글로벌 산업정책 확산이 무역과 투자에 미치는 영향",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Moonhee Cho",
+      "Hyunsoo Kim",
+      "Minchirl Chung"
     ]
   },
   {
@@ -1606,13 +1969,24 @@
       },
       "ko": {
         "question": "전자상거래 시장 진입은 기업의 일인당 매출액에 어떤 영향을 미치는가?",
-        "findings": "유사 기업을 매칭해 전후 변화를 비교한 결과 시장 진입 후 일인당 매출액 증가율이 더 높은 것으로 추정됐다. 내수 기업보다 수출 기업에서 효과가 더 컸다."
+        "findings": "유사 기업과 비교한 결과 전자상거래 진입 후 일인당 매출액 증가율이 더 높은 것으로 추정됐다. 온라인 내수 판매 기업보다 수출 기업에서 효과가 더 컸다."
       },
       "source": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002852182"
     },
     "keywords": [
       "전자상거래 e-commerce"
-    ]
+    ],
+    "originalTitle": "전자상거래 시장 진입이 기업의 성과에 미치는 영향 분석",
+    "englishTitleSource": "official",
+    "displayAuthors": [
+      "Kyu Yub Lee",
+      "Unjung Whang"
+    ],
+    "journal": "국제통상연구",
+    "volume": "27",
+    "issue": "2",
+    "pages": "25–43",
+    "journalEnglish": "Journal of International Trade and Industry Studies"
   },
   {
     "title": "The Welfare Impact of Data Localization on the APEC Economies",
@@ -1638,7 +2012,14 @@
     "keywords": [
       "데이터 현지화 data localization",
       "데이터 이동 cross-border data flows"
-    ]
+    ],
+    "originalTitle": "The Welfare Impact of Data Localization on the APEC Economies",
+    "englishTitleSource": "official",
+    "englishTitle": "The Welfare Impact of Data Localization on the APEC Economies",
+    "journal": "Journal of APEC Studies",
+    "volume": "11",
+    "issue": "1",
+    "pages": "1–7"
   },
   {
     "title": "Do Ecommerce Firms Perform Better than Non-Ecommerce Firms in Korea?",
@@ -1667,7 +2048,14 @@
     },
     "keywords": [
       "전자상거래 e-commerce"
-    ]
+    ],
+    "englishTitleSource": "official",
+    "englishTitle": "Do ecommerce firms perform better than non-ecommerce firms in Korea?",
+    "journal": "국제통상연구",
+    "volume": "22",
+    "issue": "4",
+    "pages": "79–114",
+    "journalEnglish": "Journal of International Trade and Industry Studies"
   },
   {
     "title": "디지털 무역환경의 변화와 주요국의 디지털 정책 대응",
@@ -1696,7 +2084,14 @@
       },
       "pages": "83–91",
       "source": "https://www.nrc.re.kr/boardDownload.es?bid=0008&list_no=176106&seq=1"
-    }
+    },
+    "originalTitle": "디지털 무역환경의 변화와 주요국의 디지털 정책 대응",
+    "englishTitleSource": "translated",
+    "englishTitle": "The Changing Digital Trade Environment and Policy Responses in Major Economies",
+    "displayAuthors": [
+      "Kyu Yub Lee"
+    ],
+    "pages": "81–89"
   },
   {
     "title": "주요 국가별 맞춤형 디지털 무역협정 로드맵 수립해야",
@@ -1727,12 +2122,18 @@
     "keywords": [
       "디지털 무역협정 digital trade agreements",
       "디지털 무역 digital trade"
+    ],
+    "originalTitle": "주요 국가별 맞춤형 디지털 무역협정 로드맵 수립해야",
+    "englishTitleSource": "translated",
+    "englishTitle": "Korea Needs a Roadmap for Digital Trade Agreements Tailored to Each Partner",
+    "displayAuthors": [
+      "Kyu Yub Lee"
     ]
   },
   {
     "title": "디지털 무역과 새로운 기회의 창",
     "year": 2021,
-    "publication": "『디지털 기반 성장을 위한 디지털 전환 정책과제』, 제6장, KDI 연구보고서 2021-07",
+    "publication": "『디지털 기반 성장을 위한 디지털 전환 정책과제』, 제6장, 288–349, KDI 연구보고서 2021-07",
     "topic": "Digital Trade",
     "type": "Book Chapters",
     "language": "Korean",
@@ -1740,29 +2141,40 @@
     "external": true,
     "id": "lee-2021-056",
     "authors": [
-      "이규엽",
-      "한재필"
+      "한재필",
+      "이규엽"
     ],
     "searchTranslation": "Digital trade and new opportunities",
     "summary": {
       "en": {
         "question": "What would help Korean firms reach foreign markets through digital trade?",
-        "findings": "The chapter identifies regulatory barriers and gaps in information available to small firms. It recommends better trade statistics and support for resolving cross-border disputes."
+        "findings": "The authors identify overseas regulations and limited access to information as barriers for small firms. They recommend better digital trade statistics and help with cross-border disputes."
       },
       "ko": {
         "question": "한국 기업이 디지털 무역을 통해 해외시장에 진출하려면 무엇이 필요한가?",
-        "findings": "주요 과제로 해외 규제와 중소기업의 정보 접근 문제를 짚었다. 디지털 무역 통계를 개선하고 국제 분쟁 해결을 지원할 것을 제안한다."
+        "findings": "해외 규제와 중소기업의 정보 접근 문제가 주요 장벽으로 나타났다. 저자들은 디지털 무역 통계 개선과 국제 분쟁 해결 지원을 제안한다."
       },
-      "source": "https://www.kdi.re.kr/research/reportView?pub_no=17620"
+      "source": "https://www.kdi.re.kr/file/download?atch_no=QXeU4bhIIlRdv7r%2BK5urnA%3D%3D",
+      "pages": "353–364"
     },
     "keywords": [
       "디지털 무역 digital trade"
-    ]
+    ],
+    "bookTitle": "디지털 기반 성장을 위한 디지털 전환 정책과제",
+    "originalTitle": "디지털 무역과 새로운 기회의 창",
+    "englishTitleSource": "translated",
+    "englishTitle": "Digital Trade and New Windows of Opportunity",
+    "displayAuthors": [
+      "Jaepil Han",
+      "Kyu Yub Lee"
+    ],
+    "chapter": 6,
+    "pages": "288–349"
   },
   {
     "title": "디지털세 도입에 관한 국제 논의 동향",
     "year": 2021,
-    "publication": "한국인터넷진흥원, 인터넷 법제동향 163, April",
+    "publication": "한국인터넷진흥원, 인터넷 법제동향 163, April, 46–52",
     "topic": "Digital Trade",
     "type": "Commentary",
     "language": "Korean",
@@ -1786,7 +2198,14 @@
     },
     "keywords": [
       "디지털세 digital tax"
-    ]
+    ],
+    "originalTitle": "디지털세 도입에 관한 국제 논의 동향",
+    "englishTitleSource": "translated",
+    "englishTitle": "International Discussions on Introducing Digital Taxes",
+    "displayAuthors": [
+      "Kyu Yub Lee"
+    ],
+    "pages": "46–52"
   },
   {
     "title": "WTO 전자상거래 협상과 OECD 디지털세",
@@ -1815,6 +2234,12 @@
       "전자상거래 e-commerce",
       "데이터 현지화 data localization",
       "디지털세 digital tax"
+    ],
+    "originalTitle": "WTO 전자상거래 협상과 OECD 디지털세",
+    "englishTitleSource": "translated",
+    "englishTitle": "WTO E-Commerce Negotiations and the OECD Digital Tax",
+    "displayAuthors": [
+      "Kyu Yub Lee"
     ]
   },
   {
@@ -1844,6 +2269,12 @@
     },
     "keywords": [
       "데이터 이동 cross-border data flows"
+    ],
+    "originalTitle": "데이터 통상이슈의 부상과 정책 대응",
+    "englishTitleSource": "translated",
+    "englishTitle": "Emerging Issues in Data Trade and Policy Responses",
+    "displayAuthors": [
+      "Kyu Yub Lee"
     ]
   },
   {
@@ -1873,6 +2304,12 @@
       "개인정보보호 privacy",
       "데이터 현지화 data localization",
       "데이터 이동 cross-border data flows"
+    ],
+    "originalTitle": "급변하는 데이터 통상 환경 변화, 한국은?",
+    "englishTitleSource": "translated",
+    "englishTitle": "How Should Korea Respond to a Rapidly Changing Data Trade Environment?",
+    "displayAuthors": [
+      "Kyu Yub Lee"
     ]
   }
 ]
