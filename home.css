@@ -17,20 +17,20 @@ h1{font-weight:500;letter-spacing:-.045em;font-size:clamp(43px,5.2vw,62px);line-
 h1 small{font:400 21px var(--sans);letter-spacing:0;color:var(--gray);white-space:nowrap;margin-left:12px}
 h1 [lang=ko]:not(small){font-size:.87em;font-weight:600}h1 small[lang=en]{font:400 24px Source,serif}
 .role{margin-top:16px;font-weight:600;font-size:20px}.org{font:16px/1.45 var(--sans);color:var(--gray)}
-.bio{grid-area:bio;font-size:clamp(18px,1.8vw,20px);max-width:55ch;padding:20px 0 15px;color:#2a414f;text-wrap:pretty}
-html[lang=ko] .bio{font-size:17px;line-height:1.65}
-.education{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;margin-top:10px;font-size:16px;line-height:1.5;color:var(--gray)}
-.education a{white-space:nowrap}
-.education [lang=ko]{font-size:15px}
-.actions{grid-area:links;align-self:start;align-items:flex-start;flex-direction:column;font-size:16px}
-.contact,.cv{gap:10px;min-height:40px;scroll-margin-top:100px}
+.bio{grid-area:bio;max-width:38rem;padding:17px 0 9px;color:#2a414f;font:550 clamp(24px,2.7vw,29px)/1.12 "Lineage Hand",Source,serif;text-wrap:pretty}
+.bio [lang=ko]{font-family:"Lineage Hand Korean",var(--sans);font-weight:400}
+.education{display:block;margin-top:6px;color:var(--gray);font-size:.86em;line-height:1.12;text-wrap:balance}
+.actions{grid-area:links;align-self:start;flex-wrap:wrap;column-gap:14px;font:14px/1.2 var(--sans)}
+.contact,.cv{gap:6px;flex-wrap:wrap;scroll-margin-top:100px}
 .contact:target,.cv:target{background:#fdf4ef;outline:5px solid #fdf4ef}
-.action,.talk{gap:9px;min-height:40px}
+.actions .action{min-height:32px;white-space:nowrap}
+.talk{gap:9px;min-height:40px}
 svg{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .contact>svg,.cv>svg,.talk>svg{color:var(--gray)}
-.copy{display:grid;place-items:center;position:relative;min-width:37px;height:40px;color:var(--gray);margin-left:-8px}.copy svg{height:16px}
+.contact>svg,.cv>svg{width:14px;height:14px}
+.copy{display:grid;place-items:center;position:relative;min-width:28px;height:32px;color:var(--gray);margin-left:-3px}.copy svg{width:14px;height:14px}
 #msg{position:absolute;bottom:100%;background:var(--ink);color:white;white-space:nowrap;font:13px var(--sans);border-radius:4px}#msg:not(:empty){padding:6px 9px}
-.cv i,.contact i{width:1px;height:15px;background:var(--line);margin:0 7px}.cv [lang=ko]{font-size:15px}
+.cv i,.contact i{width:1px;height:11px;background:var(--line);margin:0 3px}
 .project{border-block:1px solid var(--line);display:grid;grid-template-columns:56% 40%;gap:0 4%;grid-template-areas:'label image' 'title image' 'date image';padding:36px 0;align-items:center}
 .kicker{grid-area:label;align-self:end;font:600 12px/1.4 var(--sans);letter-spacing:1.45px;color:var(--wine);display:flex;align-items:center;gap:10px}
 .kicker:before{content:'';width:26px;height:2px;background:currentColor}
@@ -46,14 +46,13 @@ nav{gap:clamp(15px,5vw,28px)}nav a{font-size:16px;padding:14px 0}
 .profile{grid-template-areas:'identity photo' 'bio bio' 'links links';grid-template-columns:minmax(0,1fr) clamp(95px,27vw,141px);grid-template-rows:auto auto auto;column-gap:15px;padding:25px 0 19px}
 .portrait{aspect-ratio:3/4}.identity{align-self:center}h1{font-size:clamp(29px,8.2vw,43px)}
 h1 small,h1 small[lang=en]{display:block;margin:6px 0 0;font-size:16px}.role{font-size:17px;line-height:1.3;margin-top:13px}.org{font-size:14px;line-height:1.38;margin-top:3px}
-.bio{padding:18px 0 9px;font-size:17px;line-height:1.46}html[lang=ko] .bio{font-size:16px}
-.actions{align-items:stretch}.contact,.cv{gap:9px}.contact i{display:none}.contact .network{margin-left:auto}
+.bio{padding:15px 0 8px}
 .project{grid-template-columns:1fr;grid-template-areas:'label' 'title' 'image' 'date';padding:24px 0 16px}
 h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
 .art{width:min(84%,320px);justify-self:center;margin-bottom:10px}
 .talk{font-size:16px}html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}summary{min-height:60px;font-size:19px}
 }
-@media(max-width:370px){body{width:calc(100% - 30px)}nav{gap:14px}nav a{font-size:15px}.profile{column-gap:11px}.actions,.talk{font-size:15px}.org{font-size:13px}.contact{gap:6px}h1{font-size:28px}}
+@media(max-width:370px){body{width:calc(100% - 30px)}nav{gap:14px}nav a{font-size:15px}.profile{column-gap:11px}.talk{font-size:15px}.org{font-size:13px}h1{font-size:28px}}
 @media(max-width:325px){nav{gap:10px}.switch{gap:4px}.profile{grid-template-columns:1fr 83px}h1{font-size:25px}.talk{font-size:14px}}
 
 .art{aspect-ratio:1881/836;height:auto}
@@ -67,7 +66,7 @@ h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
 }
 @font-face {
   font-family: "Lineage Hand Korean";
-  src: url("fonts/LineageHandKorean.ttf") format("truetype");
+  src: url("fonts/LineageHandKorean.ttf?v=89df2008e5") format("truetype");
   font-weight: 400;
   font-display: swap;
 }
