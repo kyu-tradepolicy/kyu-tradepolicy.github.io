@@ -73,4 +73,66 @@
   }
   selection.addEventListener('toggle', refreshSelection);
   if (selection.open) refreshSelection();
+
+  const graph = document.querySelector('.lineage-graph');
+  if (!graph) return;
+
+  const canvas = graph.querySelector('.lineage-links');
+  const context = canvas.getContext('2d');
+  if (!context) return;
+
+  const people = Array.from(graph.querySelectorAll('[data-person]'));
+  const links = people.flatMap(person => (person.dataset.teacher || '').split(' ').filter(Boolean).map(teacher => ({
+    teacher, student: person.dataset.person, bend: Number(person.dataset.bend || 0.13)
+  })));
+  let frame;
+
+  function edgeOf(from, toward, padding) {
+    const dx = toward.x - from.x;
+    const dy = toward.y - from.y;
+    const step = Math.min((from.width / 2 + padding) / Math.abs(dx), (from.height / 2 + padding) / Math.abs(dy), 0.46);
+    return {x: from.x + dx * step, y: from.y + dy * step};
+  }
+
+  function drawLineage() {
+    const {left, top, width, height} = graph.getBoundingClientRect();
+    const ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    context.setTransform(ratio, 0, 0, ratio, 0, 0);
+    context.lineCap = 'round';
+    const boxes = new Map(people.map(person => {
+      const box = person.getBoundingClientRect();
+      return [person.dataset.person, {x: box.left + box.width / 2 - left, y: box.top + box.height / 2 - top, width: box.width, height: box.height}];
+    }));
+
+    for (const {teacher, student, bend} of links) {
+      const start = boxes.get(teacher);
+      const end = boxes.get(student);
+      const from = edgeOf(start, end, 2);
+      const to = edgeOf(end, start, student === 'lee' ? 10 : 2);
+      const dx = to.x - from.x;
+      const dy = to.y - from.y;
+      context.beginPath();
+      context.moveTo(from.x, from.y);
+      context.quadraticCurveTo((from.x + to.x) / 2 - dy * bend, (from.y + to.y) / 2 + dx * bend, to.x, to.y);
+      context.strokeStyle = '#91a1a8';
+      context.lineWidth = 1.1;
+      context.stroke();
+    }
+
+    const center = boxes.get('lee');
+    context.beginPath();
+    context.ellipse(center.x, center.y, center.width / 2 + 10, center.height / 2 + 7, -0.15, 0.4, Math.PI * 2 + 0.19);
+    context.strokeStyle = '#8b293c';
+    context.lineWidth = 1.45;
+    context.stroke();
+  }
+
+  const observer = new ResizeObserver(() => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(drawLineage);
+  });
+  observer.observe(graph);
+  for (const person of people) observer.observe(person);
 })();

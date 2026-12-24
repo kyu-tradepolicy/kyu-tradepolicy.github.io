@@ -57,3 +57,104 @@ h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
 @media(max-width:325px){nav{gap:10px}.switch{gap:4px}.profile{grid-template-columns:1fr 83px}h1{font-size:25px}.talk{font-size:14px}}
 
 .art{aspect-ratio:1881/836;height:auto}
+
+
+@font-face {
+  font-family: "Lineage Hand";
+  src: url("fonts/LineageHand.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lineage Hand Korean";
+  src: url("fonts/LineageHandKorean.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+.lineage {
+  --lineage-width: 880px;
+  border-top: 1px solid var(--line);
+  padding: 25px 0 22px;
+  scroll-margin-top: 18px;
+}
+.lineage h2 {
+  max-width: var(--lineage-width);
+  margin: 0 auto 4px;
+  font: 650 clamp(31px, 5vw, 44px)/.95 "Lineage Hand", cursive;
+  letter-spacing: -.015em;
+  transform: rotate(-2deg);
+  transform-origin: left center;
+}
+.lineage h2 [lang=ko] { font: 400 1em/.95 "Lineage Hand Korean", var(--sans); }
+.lineage-graph {
+  position: relative;
+  width: min(100%, var(--lineage-width));
+  aspect-ratio: 2.08;
+  min-height: 345px;
+  margin: 0 auto;
+}
+.lineage-links {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.lineage-person {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  display: grid;
+  width: max-content;
+  max-width: var(--name-width, 25%);
+  padding: 2px 3px;
+  transform: translate(-50%, -50%) rotate(var(--tilt));
+  text-align: center;
+  text-wrap: balance;
+  font: 650 clamp(23px, 3.4vw, 34px)/.87 "Lineage Hand", cursive;
+}
+.lineage-person [lang=ko] { font: 400 1em/.92 "Lineage Hand Korean", var(--sans); }
+.lineage-person small {
+  margin-top: 3px;
+  color: var(--gray);
+  font-size: .62em;
+  font-weight: 550;
+  line-height: .95;
+}
+.lineage-person small[lang=ko] { font-size: .65em; }
+.lineage-person[data-person=haberler] { --x: 81%; --y: 12%; --tilt: 4deg; --mx: 76%; --my: 12%; }
+.lineage-person[data-person=baldwin] { --x: 72%; --y: 26%; --tilt: -5deg; --mx: 74%; --my: 29%; }
+.lineage-person[data-person=samuelson] { --x: 51%; --y: 11%; --tilt: -3deg; --mx: 32%; --my: 11%; }
+.lineage-person[data-person=johnson] { --x: 88%; --y: 58%; --tilt: 7deg; --mx: 86%; --my: 63%; }
+.lineage-person[data-person=jones] { --x: 26%; --y: 19%; --tilt: 5deg; --mx: 18%; --my: 29%; }
+.lineage-person[data-person=bhagwati] { --x: 81%; --y: 86%; --tilt: -3deg; --mx: 77%; --my: 88%; }
+.lineage-person[data-person=ethier] { --x: 13%; --y: 41%; --tilt: -7deg; --mx: 17%; --my: 48%; }
+.lineage-person[data-person=davidson] { --x: 67%; --y: 43%; --tilt: 3deg; --mx: 68%; --my: 43%; }
+.lineage-person[data-person=matusz] { --x: 20%; --y: 66%; --tilt: 4deg; --mx: 18%; --my: 68%; }
+.lineage-person[data-person=wilson] { --x: 55%; --y: 82%; --tilt: -6deg; --mx: 47%; --my: 82%; }
+.lineage-person[data-person=lee] {
+  --x: 48%; --y: 57%; --tilt: -5deg; --mx: 51%; --my: 59%; --name-width: 30%;
+  color: var(--wine);
+  font-size: clamp(39px, 6vw, 54px);
+  font-weight: 700;
+  z-index: 1;
+}
+.lineage figcaption { max-width: var(--lineage-width); margin-inline: auto; text-align: right; }
+.lineage-source { font-size: 14px; text-decoration: underline; text-decoration-color: #b57985; }
+.lineage-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+@media (max-width: 685px) {
+  .lineage { padding-top: 20px; }
+  .lineage h2 { margin-bottom: 1px; }
+  .lineage-graph { aspect-ratio: .86; min-height: 360px; max-height: 515px; }
+  .lineage-person { top: var(--my); left: var(--mx); font-size: clamp(20px, 4.6vw, 30px); }
+  .lineage-person[data-person=lee] { font-size: clamp(34px, 7.5vw, 55px); }
+  .lineage-person[data-person=johnson] { --name-width: 23%; }
+  .lineage figcaption { text-align: center; }
+}
