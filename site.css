@@ -211,9 +211,7 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
 .activity section { border-top: 1px solid var(--line); padding-top: 17px; margin-top: 22px; scroll-margin-top: 14px; }
 .activity section > h2 { margin-bottom: 15px; }
 .event {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 2px 16px;
+  display: flow-root;
   font-size: 16px;
   line-height: 1.4;
   text-wrap: pretty;
@@ -225,11 +223,34 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
 .event-date span { display: inline-block; }
 .event-date span::before { content: "·"; margin: 0 8px 0 4px; }
 .event abbr { text-decoration: none; }
-.event-links { display: flex; flex-wrap: wrap; column-gap: 18px; }
+.event-links { clear: both; display: flex; flex-wrap: wrap; column-gap: 18px; }
 .event-links a:lang(ko) { font-size: 14px; }
+.event-photo {
+  display: block;
+  float: right;
+  width: clamp(84px, 26cqi, 108px);
+  margin: 2px 0 4px 12px;
+  text-align: center;
+  color: var(--muted);
+  font: 12px/1.3 var(--sans);
+}
+.event-photo img { display: block; width: 100%; height: auto; }
+.event-photo > span:last-child { display: block; margin-top: 4px; }
+.event-photo.speaker-photo { width: 78px; }
+.speaker-photo img { width: 48px; margin: 0 auto; }
+.wide-photo { width: 112px; }
+.gallery-photo img { aspect-ratio: 16 / 10; object-fit: contain; }
+/* The bottom photograph on page 5 of the symposium release. */
+.photo-frame { position: relative; display: block; overflow: hidden; aspect-ratio: 361 / 228; }
+.photo-frame img { position: absolute; width: 127.42%; left: -13.57%; top: -147.37%; }
+.event-date { margin-bottom: 2px; }
 @container (min-width: 541px) {
-  .event { grid-template-columns: 116px minmax(0, 1fr); }
-  .event-date { padding-top: 2px; }
+  .event { display: grid; grid-template-columns: 116px minmax(0, 1fr); column-gap: 16px; }
+  .event-date { grid-area: 1 / 1; padding-top: 2px; }
+  .event > div { grid-area: 1 / 2; }
+  .event-photo { grid-area: 1 / 3; align-self: start; width: 110px; margin: 2px 0 0; }
+  .event-photo.wide-photo { width: 126px; }
+  .speaker-photo img { width: 56px; }
   .event-date span { display: block; }
   .event-date span::before { content: none; }
 }
@@ -239,6 +260,8 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
   .activity-header a, .event-links a { padding: 6px 0; }
 }
 @container (max-width: 316px) {
+  .event-photo.wide-photo { width: 94px; }
+  .event-date { font-size: 13px; }
   .activity-header { column-gap: 10px; }
   .activity-header h1 { font-size: 27px; }
   .activity-header a { font-size: 14px; }
