@@ -382,4 +382,4 @@ async function init() {
     if (byId('count')) byId('count').textContent = 'Could not load publications. Please reload the page.';
   }
 }
-init();
+if (byId('selected') || byId('filters')) init();

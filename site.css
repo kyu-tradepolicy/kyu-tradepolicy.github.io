@@ -187,3 +187,24 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
 @media (max-width: 380px) {
   #count { margin-left: 0; }
 }
+
+/* Activity */
+.event h2 { margin-bottom: 5px; text-wrap: balance; }
+.event .meta { display: flex; flex-wrap: wrap; gap: 2px 0; }
+.event .meta span::before { content: "·"; margin: 0 8px; }
+.event .session { margin-top: 15px; max-width: 68ch; text-wrap: pretty; }
+.event figure { margin: 20px 0 0; max-width: 560px; }
+.event img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.event figcaption { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+.event figcaption a { display: inline-block; padding: 4px 0; }
+.event figcaption a:lang(ko) { font-size: 14px; }
+@media (max-width: 360px) {
+  nav { gap: 2px; }
+  nav a { font-size: 14px; }
+}
+@media (max-width: 319px) {
+  nav { flex-wrap: wrap; }
+  nav span { display: none; }
+  .event .meta { display: grid; }
+  .event .meta span::before { content: none; }
+}
