@@ -305,69 +305,181 @@ function record(p, records) {
   return article;
 }
 
-function archive(papers) {
-  const form = byId('filters');
-  const records = new Map(papers.map(p => [p.id, p]));
-  const indexes = new Map(papers.map(p => [p.id, searchIndex(p)]));
-  const nodes = new Map(papers.map(p => [p.id, record(p, records)]));
-  for (const t of topics) byId('topic').add(new Option(t, t));
-  for (const t of types) {
-    const n = papers.filter(p => p.type === t).length;
-    byId('type').add(new Option(t + ' (' + n + ')', t));
+function archive(data) {
+  const features = JSON.parse(byId('focusdata').textContent).filter(f => data.some(p => p.id === f.id));
+  const records=new Map(data.map(p=>[p.id,p]));
+  const idx=new Map(data.map(p=>[p.id,searchIndex(p)]));
+  // Keep the plot and the publication list on the same data, including in future years.
+  const dates = [...new Set(data.map(p => Number(p.year)))].sort((a,b) => a-b);
+  const years = Array.from({length: dates[dates.length-1] - dates[0] + 1}, (_, i) => dates[0] + i);
+  const ticks = byId('ticks');
+  const columns = Math.min(years.length, 4);
+  for (let i = 0; i < columns; ++i) {
+    const col = Math.round(i * (years.length - 1) / Math.max(1, columns - 1));
+    const marker = element('span', String(years[col]));
+    marker.style.gridColumn = String(col + 1);
+    ticks.append(marker);
   }
-  for (const y of [...new Set(papers.map(p => p.year))].sort((a,b) => b - a)) {
-    byId('year').add(new Option(y, y));
-  }
-  function render() {
-    const query = byId('search').value.trim();
-    const q = normalize(query);
-    const words = query.split(/\s+/).map(normalize);
-    const sort = byId('sort').value;
-    const fields = ['topic', 'type', 'year', 'language'].filter(key => byId(key).value);
-    const visible = papers.filter(p =>
-      (!byId('external').checked || p.external) &&
-      fields.every(key => String(p[key]) === byId(key).value) &&
-      (!q || indexes.get(p.id).includes(q) || words.every(word => indexes.get(p.id).includes(word)))
-    );
-    visible.sort((a,b) => {
-      if (sort === 'featured') {
-        const rank = (a.featuredOrder ?? Number.MAX_SAFE_INTEGER) - (b.featuredOrder ?? Number.MAX_SAFE_INTEGER);
-        if (rank) return rank;
-      }
-      return (sort === 'asc' ? a.year - b.year : b.year - a.year) || a.title.localeCompare(b.title);
-    });
-    byId('count').textContent = 'Showing ' + visible.length + ' of ' + papers.length + ' publications';
-    byId('empty').hidden = visible.length !== 0;
-    byId('results').replaceChildren(...visible.map(p => nodes.get(p.id)));
-  }
-  function update() {
-    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-    render();
-  }
-  function followVersion() {
-    const target = nodes.get(location.hash.slice(1));
-    if (!target) return;
-    if (!target.isConnected) {
-      form.reset();
-      render();
+  byId('plot').style.setProperty('--years', String(years.length));
+  byId('all').textContent = 'View all ' + data.length + ' →';
+
+  const indexButtons=new Map();
+  const inTopic=t=>data.filter(p=>p.topic===t);
+  const initial = features.length ? records.get(features[0].id).topic : '';
+  const form=byId('filters');
+  let lang='en', active=initial, limit=6, chosen=features[0],last=[];
+  const topicList = new Set([...features.map(f => records.get(f.id).topic), ...data.map(p => p.topic)]);
+  for (const t of topicList) {
+    const ps = inTopic(t);
+    const btn=element('button','','topic');
+    btn.type='button';
+    btn.setAttribute('aria-controls','statement results');
+    const band=element('span','','dots');
+    const totals=[];
+    for(const yr of years){
+      const n=ps.filter(p=>Number(p.year)===yr).length;
+      const spot=element('span'),point=element('i', '', n ? '' : 'none');
+      spot.title=t+' · '+yr+' · '+n+(n===1?' publication':' publications');
+      if(n)totals.push(yr+' ('+n+')');
+      point.style.setProperty('--d',String(Math.sqrt(n)));
+      spot.append(point);band.append(spot);
     }
-    target.focus({preventScroll: true});
-    target.scrollIntoView();
+    btn.setAttribute('aria-label',t+', '+ps.length+' publications. '+totals.join(', '));
+    btn.append(element('span',t),band,element('span',String(ps.length),'total'));
+    btn.addEventListener('click',()=>choose(t));
+    byId('map').append(btn);
+    indexButtons.set(t,btn);
+    byId('topic').add(new Option(t,t));
   }
-  form.addEventListener('submit', event => event.preventDefault());
-  form.addEventListener('input', update);
-  function clearFilters() {
-    form.reset();
-    update();
+  for(const t of new Set([...types,...data.map(p=>p.type)]))byId('type').add(new Option(t,t));
+  for(const yr of [...dates].reverse())byId('year').add(new Option(String(yr),String(yr)));
+  function feature(){
+    indexButtons.forEach((b,t) => b.setAttribute('aria-pressed', String(active === t)));
+    chosen = active ? features.find(f => records.get(f.id).topic === active) : (chosen || features[0]);
+    byId('finding').hidden = !chosen;
+    if (!chosen) return;
+    const p=records.get(chosen.id);
+    byId('field').textContent=p.topic;
+    byId('question').textContent=chosen[lang][0];
+    byId('answer').textContent=chosen[lang][1];
+    byId('question').lang=byId('answer').lang=lang;
+    byId('lang').textContent=lang==='en'?'한국어':'English';
+    byId('lang').lang=lang==='en'?'ko':'en';
+    byId('source').textContent=chosen.source+' ↘';
+    byId('source').href='#'+p.id;
+    byId('source').title=p.englishTitle;
   }
-  byId('clear-filters').addEventListener('click', clearFilters);
-  byId('empty').querySelector('button').addEventListener('click', () => {
-    clearFilters();
-    byId('search').focus();
+
+  function forgetHash(){
+    if(location.hash)try{history.replaceState(null,'',location.href.split('#')[0])}catch{}
+  }
+
+  function choose(t){
+    forgetHash();form.reset();active=t;byId('topic').value=t;
+    limit=6;feature();render();
+  }
+  byId('lang').onclick=()=>{lang=lang==='en'?'ko':'en';feature()};
+  byId('all').onclick=()=>choose('');
+  function primary(p){return pdf(p)||doi(p)||p.publisherUrl}
+
+  function item(p){
+    const article=record(p,records);
+    const full=article.querySelector('h3');
+    const label=element('button',p.englishTitle);
+    label.type='button';
+    full.replaceChildren(label);
+    full.remove();
+    const panel=element('div','','detail');panel.id=p.id+'-detail';
+    panel.hidden=true;panel.append(...article.childNodes);
+    const row=element('div','','row');
+    const titleBox=element('div');
+    const venueName=p.journalEnglish||p.journal||p.publication;
+    const outlet=element('p','','venue');
+    appendMixed(outlet,venueName);
+    titleBox.append(full,outlet);
+    const jump=paperLink(p,p.file?(p.language==='Korean'?'PDF · KO ↗':'PDF ↗'):p.doi?'DOI ↗':'Source ↗',primary(p));
+    jump.className='open-source';
+    jump.setAttribute('aria-label',jump.textContent+' — '+p.englishTitle);
+    row.append(element('span',String(p.year),'year'),titleBox,jump);
+    label.setAttribute('aria-expanded','false');
+    label.setAttribute('aria-controls',panel.id);
+    label.onclick=()=>{
+      panel.hidden=!panel.hidden;
+      label.setAttribute('aria-expanded',String(!panel.hidden));
+      if(panel.hidden&&location.hash==='#'+p.id)forgetHash();
+    };
+    article.append(row,panel);
+    return article;
+  }
+  const nodes=new Map(data.map(p=>[p.id,item(p)]));
+  function filtered(){
+    const words=byId('search').value.trim().split(/\s+/).map(normalize).filter(Boolean);
+    const q=words.join(''),order=byId('sort').value;
+    const fields=['topic','type','year','language'].filter(key=>byId(key).value);
+    const list=data.filter(p=>(!byId('external').checked||p.external)&&
+      fields.every(k=>String(p[k])===byId(k).value)&&
+      (!q||idx.get(p.id).includes(q)||words.every(w=>idx.get(p.id).includes(w))));
+    return list.sort((a,b)=>{
+      if(order==='featured'){
+        const rank=(a.featuredOrder??1e5)-(b.featuredOrder??1e5);
+        if(rank)return rank;
+      }
+      return (order==='asc'?a.year-b.year:b.year-a.year)||a.title.localeCompare(b.title);
+    });
+  }
+
+  function render(){
+    last=filtered();
+    const size=last.length,shown=last.slice(0,limit),remain=size-shown.length;
+    byId('scope').textContent=active?'Related publications':'All publications';
+    byId('all').hidden=!active;
+    byId('search').placeholder=active?'Search this topic':'Search all publications';
+    byId('count').textContent=!size?'No matching publications':remain?'Showing '+shown.length+' of '+size+' publications':size+(size===1?' publication':' publications');
+    byId('results').replaceChildren(...shown.map(p=>nodes.get(p.id)));
+    const applied=['type','year','language'].filter(k=>byId(k).value).length+Number(byId('external').checked)+Number(byId('sort').value!=='featured');
+    byId('filterLabel').textContent=applied?'Filters ('+applied+')':'Filters';
+    byId('clear').hidden=!applied&&!byId('search').value;
+    byId('more').hidden=!remain;
+    byId('more').textContent='Show '+Math.min(remain,6)+' more ↓';
+  }
+
+  function showPanel(){
+    const id=location.hash.slice(1), node=nodes.get(id);
+    if(!node)return;
+    if(!last.some(p=>p.id===id)){
+      form.reset();active=records.get(id).topic;byId('topic').value=active;feature();
+    }
+    const i=filtered().findIndex(p=>p.id===id);
+    limit=Math.max(limit,i+1);render();
+    const btn=node.querySelector('h3 button');
+    if(btn.getAttribute('aria-expanded')!=='true')btn.click();
+    node.focus({preventScroll:true});node.scrollIntoView({block:'start'});
+  }
+  byId('filterButton').onclick=()=>{
+    byId('choices').hidden=!byId('choices').hidden;
+    byId('filterButton').setAttribute('aria-expanded',String(!byId('choices').hidden));
+  };
+  byId('more').onclick=()=>{
+    const next=last[limit];
+    limit+=6;render();
+    if(next)nodes.get(next.id).querySelector('h3 button').focus({preventScroll:true});
+  };
+  byId('clear').onclick=()=>{choose(active);byId('search').focus()};
+  form.onsubmit=e=>e.preventDefault();
+  form.oninput=()=>{
+    forgetHash();limit=6;active=byId('topic').value;
+    feature();render();
+  };
+  document.addEventListener('click',e=>{
+   const ref=e.target.closest('a');
+   if(ref && ref.hash && ref.getAttribute('href')===location.hash && nodes.has(ref.hash.slice(1))){e.preventDefault();showPanel()}
   });
-  window.addEventListener('hashchange', followVersion);
+  window.addEventListener('hashchange',showPanel);
+  form.reset();
+  byId('topic').value = active;
+  feature();
   render();
-  followVersion();
+  showPanel();
 }
 
 async function init() {

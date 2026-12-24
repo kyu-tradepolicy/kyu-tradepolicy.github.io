@@ -1,73 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research | Kyu Yub Lee</title>
-  <link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=81245653e1">
-  <script defer src="site.js?v=c7d8500a52"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Kyu Yub Lee’s research on industrial policy, tariffs, digital trade, data and international economics.">
+<title>Research | Kyu Yub Lee</title>
+<link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="research.css?v=c9807e09af">
+<script defer src="site.js?v=84d6cbaaa3"></script>
 </head>
-<body>
+<body id="top">
+<header class="mast">
+  <a class="name" href="index.html#about"><img src="kyu-yub-lee.jpg" alt="" width="45" height="45">Kyu Yub Lee</a>
   <nav aria-label="Main">
     <a href="index.html#about" data-goatcounter-click="nav-home">Home</a>
-    <span aria-hidden="true">|</span>
-    <a href="research.html" aria-current="page" data-goatcounter-click="nav-research">Research</a>
-    <span aria-hidden="true">|</span>
+    <a href="research.html?v=19fdf8679e" aria-current="page" data-goatcounter-click="nav-research">Research</a>
     <a href="activity.html?v=8b3cbbe257" data-goatcounter-click="nav-activity">Activity</a>
-    <span aria-hidden="true">|</span>
     <a href="index.html#cv" data-goatcounter-click="nav-cv">CV</a>
-    <span aria-hidden="true">|</span>
     <a href="index.html#contact" data-goatcounter-click="nav-contact">Contact</a>
   </nav>
-
-  <aside class="profile" aria-label="Author profile">
-    <img class="portrait" src="kyu-yub-lee.jpg" alt="Kyu Yub Lee" width="600" height="899">
-    <div>
-      <p class="profile-name">Kyu Yub Lee <span lang="ko">(이규엽)</span></p>
-      <p class="position">Research Fellow</p>
-      <p class="affiliation">Korea Institute for International Economic Policy (KIEP)</p>
-    </div>
-    <div class="profile-links">
-      <a href="mailto:kylee@kiep.go.kr" data-goatcounter-click="profile-email">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <rect x="2" y="4.5" width="20" height="15" rx="2"/>
-          <path d="m3 6 9 7 9-7"/>
-        </svg>
-        kylee@kiep.go.kr
-      </a>
-      <a href="https://www.linkedin.com/in/kyu-yub-lee/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="profile-linkedin">
-        <svg width="17" height="17" viewBox="0 0 22 22" aria-hidden="true">
-          <rect width="22" height="22" rx="2" fill="currentColor"/>
-          <text x="3" y="18" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="white">in</text>
-        </svg>
-        LinkedIn
-      </a>
-    </div>
-  </aside>
-
-  <main>
-    <h1>Research</h1>
+</header>
+<main aria-label="Research">
+  <div class="explore">
+    <section class="feature" id="finding" aria-label="Selected finding">
+      <div class="over"><b id="field"></b><button id="lang" type="button">한국어</button></div>
+      <div id="statement" aria-live="polite" aria-atomic="true">
+        <h1 id="question"></h1>
+        <p id="answer"></p>
+        <a id="source"></a>
+      </div>
+    </section>
+    <section class="plots" id="plot" aria-label="Choose a topic">
+      <div class="axis" aria-hidden="true">
+        <b>Select a topic</b><span class="ticks" id="ticks"></span><span>Total</span>
+      </div>
+      <div id="map"></div>
+      <div class="legend"><span>Publications per year</span><span><i></i>1</span><span><i></i>4</span><span><i></i>7</span></div>
+    </section>
+  </div>
+  <section id="archive" aria-labelledby="scope">
+    <div id="archivebar"><h2 id="scope"></h2><button id="all" type="button">View all →</button></div>
     <form id="filters" role="search">
-      <label>Search<input id="search" type="search" placeholder="Titles, authors, keywords…"></label>
-      <label>Topic<select id="topic"><option value="">All topics</option></select></label>
-      <label>Publication Type<select id="type"><option value="">All</option></select></label>
-      <label>Year<select id="year"><option value="">All years</option></select></label>
-      <label>Language<select id="language"><option value="">All languages</option><option>English</option><option>Korean</option></select></label>
-      <label>Sort by<select id="sort">
-        <option value="featured">Featured</option>
-        <option value="desc">Newest first</option>
-        <option value="asc">Oldest first</option>
-      </select></label>
-      <div class="toolbar">
-        <label><input id="external" type="checkbox">External publications only</label>
-        <button id="clear-filters" type="button">Clear filters</button>
-        <p id="count" role="status">Loading publications…</p>
+      <div class="tools">
+        <label class="find">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15.2 15.2 5.4 5.4"/></svg>
+          <input type="search" id="search" placeholder="Search this topic" aria-label="Search publications">
+        </label>
+        <button type="button" id="filterButton" aria-expanded="false" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h4m5 0h11M2 17h11m5 0h4"/><circle cx="8.5" cy="7" r="2.4"/><circle cx="15.5" cy="17" r="2.4"/></svg><span id="filterLabel">Filters</span></button>
+      </div>
+      <div id="choices" hidden>
+        <label>Topic<select id="topic"><option value="">All topics</option></select></label>
+        <label>Publication type<select id="type"><option value="">All types</option></select></label>
+        <label>Year<select id="year"><option value="">All years</option></select></label>
+        <label>Language<select id="language"><option value="">All languages</option><option>English</option><option>Korean</option></select></label>
+        <label>Sort by<select id="sort"><option value="featured">Featured</option><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></label>
+        <label class="check"><input type="checkbox" id="external">External publications only</label>
       </div>
     </form>
-    <p id="empty" hidden>No publications match these filters. <button type="button">Clear filters</button></p>
+    <div id="state"><span role="status" id="count">Loading publications…</span><button id="clear" type="button" hidden>Clear filters</button></div>
     <div id="results"></div>
-    <noscript>Please enable JavaScript to view publications.</noscript>
-  </main>
+    <button type="button" id="more" hidden></button>
+    <noscript>Please enable JavaScript to browse publications or use the full CV below.</noscript>
+  </section>
+</main>
+<footer><a href="CV_EN.pdf?v=318004e624" target="_blank" rel="noopener noreferrer">Full CV ↗</a><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="focusdata">
+[
+  {
+    "id": "lee-2026-050",
+    "source": "KIEP Research Report 26-01",
+    "en": [
+      "How does industrial policy relate to exports and FDI?",
+      "We find a positive link with exports. For foreign direct investment, it holds only for some country groups and investment types."
+    ],
+    "ko": [
+      "산업정책은 수출 및 외국인직접투자와 어떤 관계가 있을까?",
+      "다른 요인을 통제했을 때 수출국의 산업정책과 수출액 사이에 양의 관계가 나타났습니다. 직접투자에서는 일부 국가군과 투자 유형에서만 이런 관계가 나타났습니다."
+    ]
+  },
+  {
+    "id": "lee-2026-031",
+    "source": "KIEP Research Report 25-20",
+    "en": [
+      "Which tariff increases disrupt trade the most?",
+      "In our simulations, escalating tariffs between the US and China reduce trade more than high tariffs on a few products."
+    ],
+    "ko": [
+      "어떤 관세 인상이 무역을 더 크게 위축시킬까?",
+      "모형에서 미국과 중국이 서로 관세를 높이는 시나리오는 일부 품목에 고율 관세를 부과하는 시나리오보다 교역을 더 크게 줄였습니다."
+    ]
+  },
+  {
+    "id": "lee-2021-022",
+    "source": "KIEP Research Report 21-01",
+    "en": [
+      "How much does Korea export in online services?",
+      "Using tax records, we estimate that Korea’s online service exports exceeded KRW 3 trillion in both 2018 and 2019. They grew by about 6.9% in 2019."
+    ],
+    "ko": [
+      "한국의 온라인 서비스 수출 규모는 얼마나 될까?",
+      "부가가치세 자료로 추정한 온라인 서비스 수출액은 2018년과 2019년 모두 3조 원을 넘었습니다. 2019년에는 전년보다 약 6.9% 늘었습니다."
+    ]
+  },
+  {
+    "id": "lee-2023-027",
+    "source": "KIEP · 23-02",
+    "en": [
+      "Where does cross-border investment in cloud services go?",
+      "In a sample of 2,442 cloud projects from 2016 to 2022, about 62% of investment by value flowed between high-income countries."
+    ],
+    "ko": [
+      "클라우드 서비스 해외투자는 어디에 집중될까?",
+      "2016년부터 2022년까지 클라우드 서비스 해외투자 프로젝트 2,442건을 분석했습니다. 전체 투자액의 약 62%가 고소득국 사이에서 오갔습니다."
+    ]
+  },
+  {
+    "id": "lee-2022-026",
+    "source": "KIEP Research Report 22-02",
+    "en": [
+      "Where does Korea stand in the digital trade agreement network?",
+      "Korea ranks in the middle when we consider its position in the network, the language of its agreements and the size of its economy."
+    ],
+    "ko": [
+      "디지털 무역협정 네트워크에서 한국의 위치는?",
+      "네트워크 중심성, 협정문 유사도와 경제 규모를 종합하면 한국은 중위권에 속합니다."
+    ]
+  },
+  {
+    "id": "art002448079",
+    "source": "East Asian Economic Review · 2019",
+    "en": [
+      "Why does unemployment matter for the gains from trade?",
+      "In my model, tariff cuts also affect unemployment. Assuming everyone has a job can distort estimates of welfare gains."
+    ],
+    "ko": [
+      "무역의 이익을 추정할 때 실업이 왜 중요할까?",
+      "이 모형에서는 관세를 낮추면 실업도 달라집니다. 완전고용을 가정하면 관세 인하에 따른 후생 변화를 잘못 추정할 수 있습니다."
+    ]
+  }
+]
+</script>
 </body>
 </html>
