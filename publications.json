@@ -327,6 +327,10 @@
     "publication": "KIEP 연구보고서 19-08",
     "external": false,
     "id": "lee-2019-010",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=tVl1Bk1S55o",
+      "note": "The inaugural video in KIEP’s research report video series."
+    },
     "authors": [
       "이규엽",
       "강준구",
@@ -751,6 +755,10 @@
     "publication": "KIEP 연구보고서 21-01",
     "external": false,
     "id": "lee-2021-022",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=CtWt4iQ6wKM",
+      "englishSubtitles": true
+    },
     "authors": [
       "이규엽",
       "최원석",
@@ -950,6 +958,10 @@
     "publication": "KIEP 연구보고서 22-02",
     "external": false,
     "id": "lee-2022-026",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=7KUWDP6nBGk",
+      "englishSubtitles": true
+    },
     "authors": [
       "이규엽",
       "이천기",
@@ -1133,6 +1145,10 @@
     "publication": "KIEP 연구보고서 25-20",
     "external": false,
     "id": "lee-2026-031",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=ebuqM7JfD5g",
+      "englishSubtitles": true
+    },
     "authors": [
       "조문희",
       "이규엽",

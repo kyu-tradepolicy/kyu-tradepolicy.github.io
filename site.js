@@ -280,6 +280,18 @@ function record(p, records) {
     actions.append(disclosure('Cite', p, block));
     article.append(block);
   }
+  if (p.video) {
+    const video = link('Video', p.video.url);
+    video.setAttribute('aria-label', 'Video — ' + p.englishTitle);
+    const play = element('span', '▶', 'play');
+    play.setAttribute('aria-hidden', 'true');
+    video.prepend(play);
+    const group = element('span', '', 'video');
+    group.append(video);
+    if (p.video.englishSubtitles) group.append(' (English subtitles)');
+    actions.append(group);
+    if (p.video.note) actions.after(element('p', p.video.note, 'video-note'));
+  }
   for (const id of p.related || []) {
     const other = records.get(id);
     if (!other) continue;

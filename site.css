@@ -135,6 +135,9 @@ article:target h3 { text-decoration: underline 1px; text-underline-offset: .2em;
 .original .note { display: inline-block; margin-left: 9px; }
 .meta button { font: inherit; text-align: left; max-width: 100%; overflow-wrap: anywhere; }
 .actions { margin-top: 4px; }
+.video { white-space: nowrap; font: 14px/1.45 var(--sans); color: var(--muted); }
+.video .play { font: 10px var(--sans); margin-right: 5px; }
+.video-note { margin-top: 4px; font: italic 15px/1.45 var(--serif); color: var(--muted); }
 .actions a, .actions button, .source a, .summary-tools button, .copy-tools button { font-size: 14px; }
 .actions .related { font: 14px/1.45 var(--sans); color: var(--muted); }
 .abstract, .citation { margin: 12px 0; max-width: 75ch; }
