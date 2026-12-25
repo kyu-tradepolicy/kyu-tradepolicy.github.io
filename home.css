@@ -19,8 +19,7 @@ h1 [lang=ko]{font-size:.87em;font-weight:600}
 .profile-intro{grid-area:bio;min-width:0}
 .bio{max-width:38rem;padding:13px 0 1px;color:#2a414f;font:550 clamp(24px,2.7vw,29px)/1.12 "Lineage Hand",Source,serif;text-wrap:pretty}
 .bio [lang=ko]{font-family:"Lineage Hand Korean",var(--sans);font-weight:400}
-.research-jump{margin-top:9px;font-size:15px;line-height:1.45}
-.research-jump a{text-decoration:underline;text-decoration-color:#b57985}
+.current-research{margin-top:9px;font-size:15px;line-height:1.45;scroll-margin-top:18px}
 .actions{grid-area:links;align-self:start;flex-wrap:wrap;column-gap:14px;margin-top:5px;font:14px/1.2 var(--sans)}
 .contact,.cv{gap:6px;flex-wrap:wrap;scroll-margin-top:100px}
 .contact:target,.cv:target{background:#fdf4ef;outline:5px solid #fdf4ef}
@@ -41,11 +40,6 @@ svg{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .copy{display:grid;place-items:center;position:relative;min-width:28px;height:32px;color:var(--gray);margin-left:-3px}.copy svg{width:14px;height:14px}
 #msg{position:absolute;bottom:100%;background:var(--ink);color:white;white-space:nowrap;font:13px var(--sans);border-radius:4px}#msg:not(:empty){padding:6px 9px}
 .cv i,.contact i{width:1px;height:11px;background:var(--line);margin:0 3px}
-.project{border-block:1px solid var(--line);padding:36px 0;scroll-margin-top:18px}
-.kicker{font:600 12px/1.4 var(--sans);letter-spacing:1.45px;color:var(--wine);display:flex;align-items:center;gap:10px}
-.kicker:before{content:'';width:26px;height:2px;background:currentColor}
-h2{font-size:clamp(30px,3.5vw,41px);line-height:1.13;font-weight:490;letter-spacing:-.035em;margin:13px 0 10px;text-wrap:balance}
-.project-question{max-width:64ch;color:var(--gray);font-size:16px;line-height:1.5}
 
 @media(max-width:760px){
 body{width:min(560px,100% - 40px);padding:4px 0 30px}
@@ -55,9 +49,7 @@ nav{gap:clamp(15px,5vw,28px)}nav a{font-size:16px;padding:14px 0}
 .portrait{aspect-ratio:3/4}.identity{align-self:center}h1{font-size:clamp(29px,8.2vw,43px)}
 .role{font-size:17px;line-height:1.3;margin-top:13px}.org{font-size:14px;line-height:1.38;margin-top:3px}
 .bio{padding:10px 0 4px}
-.project{padding:24px 0}
-h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
-html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
+html[lang=ko] .talk{font-size:14px;line-height:1.6}
 }
 @media(max-width:370px){body{width:calc(100% - 30px)}nav{gap:14px}nav a{font-size:15px}.profile{column-gap:11px}.org{font-size:13px}h1{font-size:28px}}
 @media(max-width:325px){nav{gap:10px}.switch{gap:4px}h1{font-size:25px}.talk{font-size:14px}}
@@ -81,10 +73,8 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   scroll-margin-top: 18px;
 }
 .lineage-board {
-  --chalk: #f4f0dc;
-  --chalk-muted: #d3dfd0;
+  --chalk: #fff;
   --chalk-accent: #f5df9c;
-  --chalk-line: #cedbc5;
   width: min(100%, calc(var(--lineage-width) + 64px));
   margin: 0 auto;
   padding: 24px 0 17px;
@@ -93,10 +83,10 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   background:
     radial-gradient(ellipse at 24% 16%, #a4b19820, transparent 60%),
     radial-gradient(ellipse at 83% 76%, #a4b19812, transparent 55%),
-    repeating-linear-gradient(116deg, #f4f0dc05 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(116deg, #ffffff05 0 1px, transparent 1px 9px),
     #233e34;
   box-shadow: inset 0 0 0 1px #152e25, inset 0 0 30px #152e2577;
-  text-shadow: 0 0 .65px #f4f0dc66;
+  text-shadow: 0 0 .65px #ffffff66;
 }
 .lineage h2 {
   width: min(calc(100% - 32px), var(--lineage-width));
@@ -137,7 +127,6 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
 .lineage-person [lang=ko] { font: 400 1em/.92 "Lineage Hand Korean", var(--sans); }
 .lineage-person small {
   margin-top: 3px;
-  color: var(--chalk-muted);
   font-size: .62em;
   font-weight: 550;
   line-height: .95;
@@ -182,14 +171,14 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   grid-row: 1;
   justify-self: start;
   padding: 5px 0;
-  color: var(--chalk-muted);
+  color: var(--chalk);
   font: 550 13px/1.15 "Lineage Hand", Source, serif;
   text-decoration: underline;
-  text-decoration-color: #aab7a5;
+  text-decoration-color: #ffffff88;
   text-underline-offset: 3px;
 }
 .lineage-source [lang=ko] { font: 400 1em/1.15 "Lineage Hand Korean", var(--sans); }
-.lineage-source:focus-visible { outline-color: var(--chalk-accent); }
+.lineage-source:focus-visible { outline-color: var(--chalk); }
 .lineage-visually-hidden {
   position: absolute;
   width: 1px;

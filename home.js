@@ -66,8 +66,7 @@
   function drawLineage() {
     const {left, top, width, height} = graph.getBoundingClientRect();
     const palette = getComputedStyle(graph);
-    const chalk = palette.getPropertyValue('--chalk-line').trim();
-    const accent = palette.getPropertyValue('--chalk-accent').trim();
+    const chalk = palette.getPropertyValue('--chalk').trim();
     const ratio = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
@@ -94,7 +93,7 @@
     const center = boxes.get('lee');
     context.beginPath();
     context.ellipse(center.x, center.y, center.width / 2 + 10, center.height / 2 + 7, -0.15, 0.4, Math.PI * 2 + 0.19);
-    strokeChalk(accent, 1.45);
+    strokeChalk(chalk, 1.45);
   }
 
   const observer = new ResizeObserver(() => {
