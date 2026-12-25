@@ -176,3 +176,11 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
 .feature .photo-grid.trace-photo-grid {
   grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
 }
+
+.event-photo {
+  display: block;
+  width: min(100%, 300px);
+  height: auto;
+  margin: 10px 0 4px;
+  border-radius: 4px;
+}
