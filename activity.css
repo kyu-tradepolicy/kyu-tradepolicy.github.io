@@ -139,3 +139,6 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
 .more-talks .meta,.more-talks .info .date{font-size:12px}
 .more-talks .info,.more-talks .links a{font-size:14px}
 @media(max-width:760px){.more-talks .title{font-size:15px}}
+
+.more-talks .talk-editions h3{font-size:14px}
+.talk-editions > div{scroll-margin-top:20px}
