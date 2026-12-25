@@ -32,48 +32,6 @@
     timeout=setTimeout(()=>{tip.textContent=''},2600);
   });
 
-  // Render the current homeOrder selection when the section is opened.
-  // The links in the HTML remain usable if the request is unavailable.
-  const list = document.getElementById('home-papers');
-  const selection = list.closest('details');
-  async function refreshSelection() {
-    if (!selection.open) return;
-    selection.removeEventListener('toggle', refreshSelection);
-    try {
-      const response = await fetch('publications.json', {cache: 'no-cache'});
-      if (!response.ok) return;
-      const papers = (await response.json()).filter(p => p.homeOrder)
-        .sort((a, b) => a.homeOrder - b.homeOrder);
-      if (!papers.length) return;
-      const archive = document.querySelector('nav [data-goatcounter-click="nav-research"]');
-      const items = papers.map(p => {
-        const li = document.createElement('li');
-        const link = document.createElement('a');
-        link.className = 'paper';
-        link.href = archive.getAttribute('href') + '#' + encodeURIComponent(p.id);
-        for (const lang of ['en', 'ko']) {
-          const title = document.createElement('span');
-          title.lang = lang;
-          title.setAttribute('data-' + lang, '');
-          title.textContent = lang === 'ko' ? p.originalTitle || p.title : p.englishTitle;
-          link.append(title);
-        }
-        const time = document.createElement('time');
-        time.textContent = String(p.year);
-        link.append(time);
-        li.append(link);
-        return li;
-      });
-      if (items.map(li => li.outerHTML).join('') !== Array.from(list.children, li => li.outerHTML).join('')) {
-        list.replaceChildren(...items);
-      }
-    } catch {
-      // Fall back to the selected papers included with this page.
-    }
-  }
-  selection.addEventListener('toggle', refreshSelection);
-  if (selection.open) refreshSelection();
-
   const graph = document.querySelector('.lineage-graph');
   if (!graph) return;
 
