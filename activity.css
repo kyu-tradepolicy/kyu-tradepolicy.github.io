@@ -15,10 +15,8 @@ nav a{position:relative;color:var(--ink);padding:9px 0;font-size:16px}
 nav [aria-current]{color:var(--wine);font-weight:600}
 nav [aria-current]:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--wine)}
 nav a:hover{text-decoration:none;color:var(--wine)}
-.recordings-link,.footer a,.links a{font-size:15px}
-.recordings-link{display:flex;align-items:center;gap:8px;width:fit-content;min-height:40px;margin:6px 0 10px auto}
-.recordings-link svg{width:15px;height:15px}
-.lead{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:var(--gap);margin-bottom:19px}
+.footer a,.links a{font-size:15px}
+.lead{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:var(--gap);margin:22px 0 19px}
 summary{display:block;list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 summary::-webkit-details-marker{display:none}
 .art{display:block;width:100%;aspect-ratio:300/174;overflow:hidden;border-radius:5px}
@@ -63,10 +61,6 @@ details{scroll-margin-top:20px}
 .row .meta{white-space:nowrap;flex-shrink:0;flex-wrap:nowrap}
 section{margin-top:35px;scroll-margin-top:18px}
 h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0 0 13px}
-.record{display:grid;grid-template-columns:52px minmax(0,1fr)}
-.play{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid #d8b9be;color:var(--wine);align-self:start;margin-top:11px}
-.play svg{display:block;width:16px;margin-left:2px}
-.play:hover,.play:focus-visible{background:var(--wine);color:white}
 .footer{border-top:1px solid var(--line);padding:22px 0;gap:18px;flex-wrap:wrap;justify-content:space-between}
 .footer a{padding:5px 0}
 @media(max-width:905px){
@@ -81,8 +75,7 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  nav{margin-top:6px;gap:6px;justify-content:space-between}
  nav a{font-size:15px;padding:9px 0 11px}
  nav [aria-current]:after{bottom:-1px}
- .recordings-link{font-size:14px;margin:3px 0 6px auto}
- .lead{display:block;margin-bottom:17px}
+ .lead{display:block;margin:16px 0 17px}
  .feature+.feature{margin-top:14px}
  .feature summary{display:grid;grid-template-columns:clamp(100px,30vw,155px) minmax(0,1fr);gap:15px;align-items:center;min-height:80px}
  .art{aspect-ratio:1.48;border-radius:4px}
@@ -101,7 +94,6 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  .media{width:min(36%,125px);margin:3px 0 10px 14px}
  h2{font-size:23px;margin-bottom:12px}
  section{margin-top:26px}
- .play{margin-top:16px}
  .footer{padding:16px 0}
 }
 @media(max-width:380px){
@@ -110,11 +102,9 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  .feature .title,.row .title{font-size:16.5px}
  .feature+.feature{margin-top:11px}
  nav a{font-size:14px}
- .record{grid-template-columns:46px minmax(0,1fr)}
- .play{width:36px;height:36px}
 }
 @media(max-width:320px){nav{flex-wrap:wrap}.art{aspect-ratio:1.32}.feature .title{font-size:16px}}
-@media print{.mast nav,.recordings-link,.plus,.footer,.play{display:none}.entry,.lead,.feature summary,.row .label{display:block}.art{display:none}details,summary,.info,.feature .info{width:auto!important;margin:0!important}.info{display:block}.feature .caption{min-height:0}}
+@media print{.mast nav,.plus,.footer{display:none}.entry,.lead,.feature summary,.row .label{display:block}.art{display:none}details,summary,.info,.feature .info{width:auto!important;margin:0!important}.info{display:block}.feature .caption{min-height:0}}
 @media(min-width:761px) {
  .feature .title{font-size:clamp(18px,1.75vw,20px)}
  .feature .caption{gap:6px}
@@ -144,3 +134,8 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  #usitc-2017 .meta{font-size:12px;gap:4px}
  #usitc-2017 .city:before{margin-right:4px}
 }
+
+.more-talks .title{font-size:16px;letter-spacing:-.12px}
+.more-talks .meta,.more-talks .info .date{font-size:12px}
+.more-talks .info,.more-talks .links a{font-size:14px}
+@media(max-width:760px){.more-talks .title{font-size:15px}}
