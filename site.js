@@ -325,9 +325,9 @@ function archive(data) {
 
   const indexButtons=new Map();
   const inTopic=t=>data.filter(p=>p.topic===t);
-  const initial = features.length ? records.get(features[0].id).topic : '';
+  const linkedPaper = records.get(location.hash.slice(1));
   const form=byId('filters');
-  let lang='en', active=initial, limit=6, chosen=features[0],last=[];
+  let lang='en', active=linkedPaper?.topic || '', limit=6, chosen=features[0],last=[];
   const topicList = new Set([...features.map(f => records.get(f.id).topic), ...data.map(p => p.topic)]);
   for (const t of topicList) {
     const ps = inTopic(t);
