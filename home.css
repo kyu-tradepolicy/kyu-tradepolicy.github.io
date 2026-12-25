@@ -76,7 +76,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   --chalk: #fff;
   --chalk-accent: #f5df9c;
   width: min(100%, calc(var(--lineage-width) + 64px));
-  margin: 0 auto;
+  margin: 22px auto 0;
   padding: 24px 0 17px;
   border-radius: 6px;
   color: var(--chalk);
@@ -188,8 +188,8 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   overflow: hidden;
 }
 .advisor-photo {
-  width: min(100%, 248px);
-  margin: 22px auto 3px;
+  width: min(100%, 320px);
+  margin: 0 auto;
   text-align: center;
   scroll-margin-top: 20px;
 }
@@ -221,6 +221,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
 }
 @media (max-width: 685px) {
   .lineage { padding-top: 20px; }
+  .advisor-photo { width: min(100%, 286px); }
   .lineage-board { padding-top: 20px; }
   .lineage h2 { margin-bottom: 1px; }
   .lineage-graph { aspect-ratio: .86; min-height: 360px; max-height: 515px; }
