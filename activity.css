@@ -166,3 +166,13 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
 .feature .related-meeting .photo-grid {
   grid-template-columns: minmax(0, 16fr) minmax(0, 9fr);
 }
+
+.meeting-rule {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.feature .photo-grid.trace-photo-grid {
+  grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
+}
