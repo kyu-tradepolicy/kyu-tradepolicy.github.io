@@ -160,16 +160,16 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
 .lineage-degree {
   grid-column: 2;
   grid-row: 1;
-  color: var(--chalk);
+  color: var(--chalk-accent);
   font: 550 clamp(20px, 2.6vw, 23px)/1.08 "Lineage Hand", Source, serif;
   text-align: center;
   text-wrap: balance;
 }
 .lineage-degree [lang=ko] { font: 400 1em/1.08 "Lineage Hand Korean", var(--sans); }
 .lineage-source {
-  grid-column: 1;
+  grid-column: 3;
   grid-row: 1;
-  justify-self: start;
+  justify-self: end;
   padding: 5px 0;
   color: var(--chalk);
   font: 550 13px/1.15 "Lineage Hand", Source, serif;
@@ -217,7 +217,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
 @media (max-width: 840px) {
   .lineage-caption { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .lineage-degree { grid-column: 1; }
-  .lineage-source { grid-row: 2; }
+  .lineage-source { grid-column: 1; grid-row: 2; }
 }
 @media (max-width: 685px) {
   .lineage { padding-top: 20px; }
