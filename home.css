@@ -188,7 +188,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   overflow: hidden;
 }
 .advisor-photo {
-  width: min(100%, 320px);
+  width: min(100%, 400px);
   margin: 0 auto;
   text-align: center;
   scroll-margin-top: 20px;
@@ -221,7 +221,6 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
 }
 @media (max-width: 685px) {
   .lineage { padding-top: 20px; }
-  .advisor-photo { width: min(100%, 286px); }
   .lineage-board { padding-top: 20px; }
   .lineage h2 { margin-bottom: 1px; }
   .lineage-graph { aspect-ratio: .86; min-height: 360px; max-height: 515px; }
@@ -233,6 +232,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   nav { gap: 8px; }
 }
 @media (max-width: 350px) {
+  .advisor-photo figcaption [lang=ko] { font-size: 13px; }
   .lineage-board h2 { font-size: clamp(25px, 8.4vw, 29px); }
   .lineage-graph { min-height: 385px; }
   .lineage-person[data-person=lee] { font-size: clamp(25px, 9vw, 32px); }
