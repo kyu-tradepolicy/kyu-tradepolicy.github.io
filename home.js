@@ -52,8 +52,22 @@
     return {x: from.x + dx * step, y: from.y + dy * step};
   }
 
+  function strokeChalk(color, width) {
+    context.strokeStyle = color;
+    context.lineWidth = width + 1.25;
+    context.globalAlpha = .22;
+    context.stroke();
+    context.lineWidth = width;
+    context.globalAlpha = .85;
+    context.stroke();
+    context.globalAlpha = 1;
+  }
+
   function drawLineage() {
     const {left, top, width, height} = graph.getBoundingClientRect();
+    const palette = getComputedStyle(graph);
+    const chalk = palette.getPropertyValue('--chalk-line').trim();
+    const accent = palette.getPropertyValue('--chalk-accent').trim();
     const ratio = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
@@ -74,17 +88,13 @@
       context.beginPath();
       context.moveTo(from.x, from.y);
       context.quadraticCurveTo((from.x + to.x) / 2 - dy * bend, (from.y + to.y) / 2 + dx * bend, to.x, to.y);
-      context.strokeStyle = '#91a1a8';
-      context.lineWidth = 1.1;
-      context.stroke();
+      strokeChalk(chalk, 1.1);
     }
 
     const center = boxes.get('lee');
     context.beginPath();
     context.ellipse(center.x, center.y, center.width / 2 + 10, center.height / 2 + 7, -0.15, 0.4, Math.PI * 2 + 0.19);
-    context.strokeStyle = '#8b293c';
-    context.lineWidth = 1.45;
-    context.stroke();
+    strokeChalk(accent, 1.45);
   }
 
   const observer = new ResizeObserver(() => {

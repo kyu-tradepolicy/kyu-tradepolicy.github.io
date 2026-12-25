@@ -80,8 +80,26 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   padding: 25px 0 22px;
   scroll-margin-top: 18px;
 }
+.lineage-board {
+  --chalk: #f4f0dc;
+  --chalk-muted: #d3dfd0;
+  --chalk-accent: #f5df9c;
+  --chalk-line: #cedbc5;
+  width: min(100%, calc(var(--lineage-width) + 64px));
+  margin: 0 auto;
+  padding: 24px 0 17px;
+  border-radius: 6px;
+  color: var(--chalk);
+  background:
+    radial-gradient(ellipse at 24% 16%, #a4b19820, transparent 60%),
+    radial-gradient(ellipse at 83% 76%, #a4b19812, transparent 55%),
+    repeating-linear-gradient(116deg, #f4f0dc05 0 1px, transparent 1px 9px),
+    #233e34;
+  box-shadow: inset 0 0 0 1px #152e25, inset 0 0 30px #152e2577;
+  text-shadow: 0 0 .65px #f4f0dc66;
+}
 .lineage h2 {
-  max-width: var(--lineage-width);
+  width: min(calc(100% - 32px), var(--lineage-width));
   margin: 0 auto 4px;
   font: 650 clamp(31px, 5vw, 44px)/.95 "Lineage Hand", cursive;
   letter-spacing: -.015em;
@@ -119,7 +137,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
 .lineage-person [lang=ko] { font: 400 1em/.92 "Lineage Hand Korean", var(--sans); }
 .lineage-person small {
   margin-top: 3px;
-  color: var(--gray);
+  color: var(--chalk-muted);
   font-size: .62em;
   font-weight: 550;
   line-height: .95;
@@ -137,7 +155,7 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
 .lineage-person[data-person=wilson] { --x: 55%; --y: 82%; --tilt: -6deg; --mx: 47%; --my: 82%; }
 .lineage-person[data-person=lee] {
   --x: 48%; --y: 57%; --tilt: -5deg; --mx: 51%; --my: 59%; --name-width: 30%;
-  color: var(--wine);
+  color: var(--chalk-accent);
   font-size: clamp(39px, 6vw, 54px);
   font-weight: 700;
   z-index: 1;
@@ -146,26 +164,32 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: baseline;
-  gap: 6px 10px;
-  max-width: var(--lineage-width);
-  margin: -8px auto 0;
+  gap: 6px 12px;
+  width: min(calc(100% - 32px), var(--lineage-width));
+  margin: 4px auto 0;
 }
 .lineage-degree {
   grid-column: 2;
-  color: var(--gray);
+  grid-row: 1;
+  color: var(--chalk);
   font: 550 clamp(20px, 2.6vw, 23px)/1.08 "Lineage Hand", Source, serif;
   text-align: center;
   text-wrap: balance;
 }
 .lineage-degree [lang=ko] { font: 400 1em/1.08 "Lineage Hand Korean", var(--sans); }
 .lineage-source {
-  grid-column: 3;
-  justify-self: end;
-  font-size: 14px;
-  text-align: right;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  padding: 5px 0;
+  color: var(--chalk-muted);
+  font: 550 13px/1.15 "Lineage Hand", Source, serif;
   text-decoration: underline;
-  text-decoration-color: #b57985;
+  text-decoration-color: #aab7a5;
+  text-underline-offset: 3px;
 }
+.lineage-source [lang=ko] { font: 400 1em/1.15 "Lineage Hand Korean", var(--sans); }
+.lineage-source:focus-visible { outline-color: var(--chalk-accent); }
 .lineage-visually-hidden {
   position: absolute;
   width: 1px;
@@ -201,12 +225,14 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
   font: 550 clamp(21px, 2.4vw, 24px)/1.16 "Lineage Hand", Source, serif;
 }
 .lineage-note [lang=ko] { font: 400 1em/1.16 "Lineage Hand Korean", var(--sans); }
-@media (max-width: 920px) {
-  .lineage-caption { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
-  .lineage-degree, .lineage-source { grid-column: 1; justify-self: center; text-align: center; }
+@media (max-width: 840px) {
+  .lineage-caption { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .lineage-degree { grid-column: 1; }
+  .lineage-source { grid-row: 2; }
 }
 @media (max-width: 685px) {
   .lineage { padding-top: 20px; }
+  .lineage-board { padding-top: 20px; }
   .lineage h2 { margin-bottom: 1px; }
   .lineage-graph { aspect-ratio: .86; min-height: 360px; max-height: 515px; }
   .lineage-person { top: var(--my); left: var(--mx); font-size: clamp(20px, 4.6vw, 30px); }
@@ -215,4 +241,9 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}.kicker{font-size:11.5px}
 }
 @media (max-width: 390px) {
   nav { gap: 8px; }
+}
+@media (max-width: 350px) {
+  .lineage-board h2 { font-size: clamp(25px, 8.4vw, 29px); }
+  .lineage-graph { min-height: 385px; }
+  .lineage-person[data-person=lee] { font-size: clamp(25px, 9vw, 32px); }
 }
