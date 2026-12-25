@@ -64,7 +64,7 @@ h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
 }
 @font-face {
   font-family: "Lineage Hand Korean";
-  src: url("fonts/LineageHandKorean.ttf?v=89df2008e5") format("truetype");
+  src: url("fonts/LineageHandKorean.ttf?v=26f0dbf191") format("truetype");
   font-weight: 400;
   font-display: swap;
 }
@@ -186,6 +186,15 @@ h2{font-size:clamp(26px,6.9vw,34px);margin:12px 0 15px;line-height:1.15}
   font-size: 14px;
   line-height: 1.4;
 }
+.lineage-note {
+  max-width: 600px;
+  margin: 14px auto 0;
+  color: var(--gray);
+  text-align: center;
+  text-wrap: pretty;
+  font: 550 clamp(21px, 2.4vw, 24px)/1.16 "Lineage Hand", Source, serif;
+}
+.lineage-note [lang=ko] { font: 400 1em/1.16 "Lineage Hand Korean", var(--sans); }
 @media (max-width: 920px) {
   .lineage-caption { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
   .lineage-degree, .lineage-source { grid-column: 1; justify-self: center; text-align: center; }
