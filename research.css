@@ -1,5 +1,5 @@
 @font-face{font-family:Source;src:url("fonts/SourceSerif4.woff2") format("woff2");font-weight:200 900;font-display:swap}
-:root{--ink:#193b56;--muted:#516672;--link:#8b293c;--line:#d6e0e4;--sans:Arial,system-ui,sans-serif;--paper:#fff;--dot:#315c9b;--commissioned:#3a6a5c;--u:7px;color:var(--ink);font:17px/1.45 Source,Georgia,serif;background:var(--paper)}
+:root{--ink:#193b56;--muted:#516672;--link:#8b293c;--line:#d6e0e4;--sans:Arial,system-ui,sans-serif;--paper:#fff;--dot:#315c9b;--commissioned:#edb928;--commissioned-ink:#765000;--u:7px;color:var(--ink);font:17px/1.45 Source,Georgia,serif;background:var(--paper)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{width:min(1040px,calc(100% - 72px));margin:0 auto;padding:24px 0 44px}
@@ -78,7 +78,7 @@ select{display:block;padding:5px;width:100%;margin-top:4px}
 .check{display:flex;align-items:center;padding:6px 0;gap:8px;cursor:pointer}
 .check input{width:17px;height:17px;margin:0;accent-color:var(--link)}
 .commissioned-info{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:10px 0 0;font:13px/1.45 var(--sans);color:var(--muted)}
-#commissioned,.commissioned-label{color:var(--commissioned);font-weight:600}
+#commissioned,.commissioned-label{color:var(--commissioned-ink);font-weight:600}
 #commissioned[aria-pressed=true]{text-decoration:underline}
 #state{font:14px var(--sans);color:var(--muted);padding:16px 0 10px;gap:10px}
 #clear{flex:none}
@@ -88,7 +88,7 @@ article:target{border-color:var(--link)}
 .year{font:15px var(--sans);color:var(--muted)}
 h3 button{text-align:left;font-size:19px;font-weight:550;line-height:1.3;letter-spacing:-.25px;color:var(--ink)}
 h3 button[aria-expanded=true]{color:var(--link)}
-.commissioned-work h3,.commissioned-work h3 button{color:var(--commissioned)}
+.commissioned-work h3,.commissioned-work h3 button{color:var(--commissioned-ink)}
 .commissioned-label{font:600 13px/1.45 var(--sans)}
 .venue,.meta,.related,.note,.video-note,.copy-tools span{font:14px/1.45 var(--sans);color:var(--muted)}
 .venue{margin-top:4px}
