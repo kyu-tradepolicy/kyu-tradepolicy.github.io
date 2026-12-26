@@ -26,6 +26,12 @@
   gap: 18px;
 }
 
+@media (min-width: 521px) {
+  #my-colleagues .photo-grid {
+    grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
+  }
+}
+
 .pics-page [data-gallery] a[title] {
   display: block;
   cursor: zoom-in;
