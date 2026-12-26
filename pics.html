@@ -3,29 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Photos from Kyu Yub Lee’s U.S.–Korea supply chain program, conferences, the KIEP Football Club, and Michigan State University.">
-  <title>Pics | Kyu Yub Lee</title>
+  <meta name="description" content="Kyu Yub Lee’s photo gallery of policy discussions in Seoul, U.S.–Korea supply chain visits, conferences and life at KIEP and Michigan State University.">
+  <title>Trade in Focus | Kyu Yub Lee</title>
   <link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="activity.css?v=0d8a395c41">
-  <link rel="stylesheet" href="photos.css?v=f03d4a45db">
+  <link rel="stylesheet" href="activity.css?v=6856596824">
+  <link rel="stylesheet" href="photos.css?v=a1eb539def">
   <script defer src="site.js?v=6c530ab810"></script>
-  <script defer src="program-gallery.js?v=b31d319ec3"></script>
+  <script defer src="program-gallery.js?v=7a04998293"></script>
 </head>
 <body id="pics">
   <header class="mast">
-    <a class="name" href="index.html?v=6d07745ef8#about">
+    <a class="name" href="index.html?v=c8d85fa04b#about">
       <img src="kyu-yub-lee.jpg" alt="">Kyu Yub Lee</a>
     <nav aria-label="Main">
-      <a href="index.html?v=6d07745ef8#about" data-goatcounter-click="nav-home">Home</a>
-      <a href="research.html?v=3d77b47334" data-goatcounter-click="nav-research">Research</a>
-      <a href="activity.html?v=2a10b6357c" data-goatcounter-click="nav-activity">Activity</a>
-      <a href="pics.html?v=0a8eefbb79" data-goatcounter-click="nav-pics" aria-current="page">Pics</a>
+      <a href="index.html?v=c8d85fa04b#about" data-goatcounter-click="nav-home">Home</a>
+      <a href="research.html?v=7811f9795d" data-goatcounter-click="nav-research">Research</a>
+      <a href="activity.html?v=1caadc1073" data-goatcounter-click="nav-activity">Activity</a>
+      <a href="pics.html?v=a6093ddc94" data-goatcounter-click="nav-pics" aria-current="page">Gallery</a>
     </nav>
   </header>
   <main class="pics-page">
-    <h1>Pics</h1>
+    <h1>Trade <i>in</i> Focus</h1>
+    <section id="seoul" aria-label="Policy discussions in Seoul" data-gallery="Policy discussions in Seoul">
+      <figure id="seoul-ai">
+        <a class="policy-photo" href="images/pics/seoul-ai-seminar-2025.webp" title="Korea–U.S. Innovation in the AI Era · Seoul · 17 October 2025">
+          <img src="images/pics/seoul-ai-seminar-2025.webp" width="1000" height="515" fetchpriority="high" alt="Eight participants beneath the Korean and US flags at the innovation seminar in Seoul">
+        </a>
+        <figcaption>
+          <p class="policy-date">Seoul · <time datetime="2025-10-17">17 October 2025</time></p>
+          <h2>Korea–U.S. Innovation in the AI Era</h2>
+          <p>At the Korea Chamber of Commerce and Industry, I argued that Korea’s AI strategy should also strengthen cloud computing and cybersecurity.</p>
+          <a class="policy-source" href="https://www.nars.go.kr/report/view.do?brdSeq=48358&amp;cmsCode=CM0043" hreflang="ko" target="_blank" rel="noopener noreferrer">National Assembly Research Service brief</a>
+          <small>Photo · <a href="https://www.yna.co.kr/view/AKR20251016136300003" hreflang="ko" target="_blank" rel="noopener noreferrer">KCCI via Yonhap</a></small>
+        </figcaption>
+      </figure>
+      <div id="assembly-forum" class="policy-link">
+        <p class="policy-date">Seoul · <time datetime="2026-04-21">21 April 2026</time></p>
+        <h2>Industrial Policy at the National Assembly</h2>
+        <p>I joined the panel on subsidies and trade remedies at the 7th National Assembly Future Industry Forum.</p>
+        <a class="policy-source" href="https://nafi.re.kr/home/kor/board.do?act=detail&amp;idx=4208&amp;menuPos=29" hreflang="ko" target="_blank" rel="noopener noreferrer">National Assembly Futures Institute photos</a>
+      </div>
+    </section>
     <section aria-labelledby="recent-photos-heading">
-      <h2 id="recent-photos-heading">Recent Photos</h2>
+      <h2 id="recent-photos-heading">Meeting John McLaren</h2>
       <div class="photo-grid">
         <figure id="mclaren-autograph-photo">
           <img src="images/pics/mclaren-autograph.webp" width="1536" height="1152" alt="Kyu Yub Lee getting McLaren’s autograph" loading="lazy" decoding="async">
@@ -40,7 +60,7 @@
     <section id="supply-chain-cooperation" aria-labelledby="supply-chain-heading">
       <h2 id="supply-chain-heading">U.S.–Korea Supply&nbsp;Chain Cooperation</h2>
       <p>2025 U.S.–ROK Economic Security and Global Supply Chain Leaders Program</p>
-      <div class="photo-grid program-photos">
+      <div class="photo-grid program-photos" data-gallery="Supply chain program photos">
         <div class="program-row program-opening">
           <a class="program-forum" href="images/pics/supply-chain-forum.webp" title="U.S.–ROK Economic Security and Global Supply Chain Forum">
             <img src="images/pics/thumbs/supply-chain-forum.webp" srcset="images/pics/supply-chain-forum.webp 2x" width="360" height="480" alt="Kyu Yub Lee and two fellow panelists at the supply chain forum" loading="lazy" decoding="async">
@@ -84,18 +104,6 @@
           </a>
         </div>
       </div>
-      <dialog id="program-viewer" aria-label="Supply chain program photos">
-        <button type="button" class="viewer-close" aria-label="Close" autofocus>×</button>
-        <img class="viewer-photo" alt="">
-        <div class="viewer-controls">
-          <button type="button" class="viewer-prev" aria-label="Previous photo">‹</button>
-          <div aria-live="polite" aria-atomic="true">
-            <span class="viewer-caption"></span>
-            <span class="viewer-count"></span>
-          </div>
-          <button type="button" class="viewer-next" aria-label="Next photo">›</button>
-        </div>
-      </dialog>
     </section>
     <section aria-labelledby="conference-photos-heading">
       <h2 id="conference-photos-heading">Conferences</h2>
@@ -129,5 +137,17 @@
       </div>
     </section>
   </main>
+  <dialog id="program-viewer" aria-label="Photo viewer">
+    <button type="button" class="viewer-close" aria-label="Close" autofocus>×</button>
+    <img class="viewer-photo" alt="">
+    <div class="viewer-controls">
+      <button type="button" class="viewer-prev" aria-label="Previous photo">‹</button>
+      <div aria-live="polite" aria-atomic="true">
+        <span class="viewer-caption"></span>
+        <span class="viewer-count"></span>
+      </div>
+      <button type="button" class="viewer-next" aria-label="Next photo">›</button>
+    </div>
+  </dialog>
 </body>
 </html>

@@ -1,8 +1,19 @@
+.pics-page {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
 .pics-page h1 {
-  margin: 22px 0 16px;
-  font-size: 32px;
-  font-weight: 600;
-  letter-spacing: -.7px;
+  margin: 28px 0 20px;
+  font-size: clamp(36px, 4vw, 46px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -.04em;
+}
+
+.pics-page h1 i {
+  font-weight: 400;
+  color: var(--wine);
 }
 
 .pics-page section {
@@ -18,7 +29,83 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
-  max-width: 760px;
+}
+
+#seoul figure {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: clamp(18px, 3vw, 32px);
+  align-items: center;
+}
+
+.policy-photo {
+  display: block;
+  cursor: zoom-in;
+}
+
+.policy-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+#seoul h2 {
+  margin: 6px 0 8px;
+  font-size: clamp(22px, 2.5vw, 27px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+#seoul p:not(.policy-date) {
+  font-size: 15px;
+  line-height: 1.45;
+  color: #263b46;
+  text-wrap: pretty;
+}
+
+.policy-date {
+  font: 600 12px/1.4 var(--sans);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--wine);
+}
+
+.policy-source {
+  display: inline-block;
+  margin-top: 9px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-decoration-color: #cfadb2;
+}
+
+#seoul small {
+  display: block;
+  margin-top: 14px;
+  font: 12px/1.4 var(--sans);
+  color: var(--muted);
+}
+
+#seoul small a {
+  color: inherit;
+}
+
+.policy-link {
+  margin-top: 25px;
+  padding-top: 23px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+  #seoul figure {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  #seoul small {
+    margin-top: 10px;
+  }
 }
 
 .photo-grid figure {
@@ -171,6 +258,10 @@ html:has(#program-viewer[open]) {
   font-variant-numeric: tabular-nums;
 }
 
+.viewer-controls:has(.viewer-prev[hidden]) {
+  grid-template-columns: 1fr;
+}
+
 #program-viewer button {
   width: 44px;
   height: 44px;
@@ -210,7 +301,8 @@ html:has(#program-viewer[open]) {
 
 @media (max-width: 520px) {
   .pics-page h1 {
-    font-size: 27px;
+    margin: 23px 0 0;
+    font-size: 34px;
   }
 
   .pics-page .photo-grid {

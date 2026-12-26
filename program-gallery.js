@@ -4,10 +4,12 @@
   const viewer = document.getElementById('program-viewer');
   if (!viewer?.showModal) return;
 
-  const links = [...document.querySelectorAll('.program-photos a')];
+  let links = [];
   const photo = viewer.querySelector('.viewer-photo');
   const caption = viewer.querySelector('.viewer-caption');
   const count = viewer.querySelector('.viewer-count');
+  const prev = viewer.querySelector('.viewer-prev');
+  const next = viewer.querySelector('.viewer-next');
   let current = 0;
 
   function show(index) {
@@ -16,21 +18,27 @@
     photo.src = link.href;
     photo.alt = link.querySelector('img').alt;
     caption.textContent = link.title;
-    count.textContent = (current + 1) + ' / ' + links.length;
+    count.textContent = links.length > 1 ? (current + 1) + ' / ' + links.length : '';
   }
 
-  links.forEach((link, index) => {
-    link.setAttribute('aria-haspopup', 'dialog');
-    link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      show(index);
-      viewer.showModal();
+  document.querySelectorAll('[data-gallery]').forEach(group => {
+    const items = [...group.querySelectorAll('a[title]')];
+    items.forEach((link, index) => {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        links = items;
+        viewer.setAttribute('aria-label', group.dataset.gallery);
+        prev.hidden = next.hidden = count.hidden = links.length === 1;
+        show(index);
+        viewer.showModal();
+      });
     });
   });
 
-  viewer.querySelector('.viewer-prev').onclick = () => show(current - 1);
-  viewer.querySelector('.viewer-next').onclick = () => show(current + 1);
+  prev.onclick = () => show(current - 1);
+  next.onclick = () => show(current + 1);
   viewer.querySelector('.viewer-close').onclick = () => viewer.close();
   viewer.addEventListener('click', event => {
     if (event.target === viewer) viewer.close();
