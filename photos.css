@@ -311,16 +311,6 @@ html:has(#program-viewer[open]) {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  #recent .photo-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  #recent figcaption {
-    font-size: 13px;
-    text-wrap: pretty;
-  }
-
   .feature .photo-grid {
     gap: 10px;
   }
