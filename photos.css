@@ -50,31 +50,48 @@
   text-wrap: balance;
 }
 
-.pics-page .program-photos {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 6px;
+.pics-page .photo-grid.program-photos {
+  --photo-gap: 6px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--photo-gap);
 }
 
+.program-row {
+  display: flex;
+  gap: var(--photo-gap);
+}
+
+.program-strip {
+  display: contents;
+}
+
+/* Match the heights of 3:4 and 4:3 photos without cropping them. */
 .program-photos a {
-  display: block;
+  flex: 9 1 0;
+  min-width: 0;
   cursor: zoom-in;
+}
+
+.program-photos .landscape {
+  flex-grow: 16;
 }
 
 .program-photos img {
   border-radius: 2px;
 }
 
-/* Keep the panel and screen together in the landscape row. */
-.program-photos .forum-photo img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: 50% 68%;
-}
-
 @media (max-width: 640px) {
   .pics-page .photo-grid.program-photos {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 4px;
+    --photo-gap: 4px;
+  }
+
+  .program-row {
+    flex-direction: column;
+  }
+
+  .program-strip {
+    display: flex;
+    gap: var(--photo-gap);
   }
 }
 
