@@ -50,14 +50,104 @@
   text-wrap: balance;
 }
 
-#supply-chain-cooperation .photo-grid a {
+.pics-page .program-photos {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.program-photos a {
   display: block;
   cursor: zoom-in;
 }
 
-@media (min-width: 521px) {
-  #supply-chain-cooperation .photo-grid {
+.program-photos img {
+  border-radius: 2px;
+}
+
+/* Keep the panel and screen together in the landscape row. */
+.program-photos .forum-photo img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 68%;
+}
+
+@media (max-width: 640px) {
+  .pics-page .photo-grid.program-photos {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+}
+
+html:has(#program-viewer[open]) {
+  overflow: hidden;
+}
+
+#program-viewer {
+  width: min(960px, 96vw);
+  max-width: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: white;
+}
+
+#program-viewer::backdrop {
+  background: rgb(9 17 24 / 94%);
+}
+
+.viewer-photo {
+  display: block;
+  width: 100%;
+  height: min(74vh, 76dvh);
+  object-fit: contain;
+}
+
+.viewer-controls {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.viewer-count {
+  display: block;
+  margin-top: 4px;
+  color: #c7d0d6;
+  font: 13px var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+
+#program-viewer button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: rgb(9 17 24 / 66%);
+  font: 32px/1 var(--sans);
+  cursor: pointer;
+}
+
+#program-viewer button:is(:hover, :focus-visible) {
+  background: var(--wine);
+  outline-color: white;
+  outline-offset: -2px;
+}
+
+.viewer-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+@media (max-height: 520px) {
+  .viewer-photo {
+    height: calc(92dvh - 82px);
   }
 }
 
