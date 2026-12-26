@@ -52,7 +52,7 @@
 
 .pics-page .photo-grid.program-photos {
   --photo-gap: 6px;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
   gap: var(--photo-gap);
 }
 
@@ -61,37 +61,70 @@
   gap: var(--photo-gap);
 }
 
-.program-strip {
-  display: contents;
-}
-
-/* Match the heights of 3:4 and 4:3 photos without cropping them. */
 .program-photos a {
-  flex: 9 1 0;
   min-width: 0;
   cursor: zoom-in;
-}
-
-.program-photos .landscape {
-  flex-grow: 16;
 }
 
 .program-photos img {
   border-radius: 2px;
 }
 
+/* Weight the three aspect ratios so each row shares one height. */
+.program-row a {
+  flex: 9 1 0;
+}
+
+.program-row .landscape {
+  flex-grow: 16;
+}
+
+.program-row .program-forum {
+  flex-grow: 20;
+}
+
+.program-forum img {
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  object-position: 50% 65%;
+}
+
+.program-portrait {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  position: relative;
+}
+
+.program-portrait img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 58%;
+}
+
 @media (max-width: 640px) {
   .pics-page .photo-grid.program-photos {
     --photo-gap: 4px;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   }
 
   .program-row {
-    flex-direction: column;
+    grid-column: 1 / -1;
   }
 
-  .program-strip {
-    display: flex;
-    gap: var(--photo-gap);
+  .program-opening {
+    display: grid;
+    grid-column: 1;
+    grid-template-columns: 9fr 16fr 9fr;
+  }
+
+  .program-forum {
+    grid-column: 1 / -1;
+  }
+
+  .program-portrait {
+    grid-row: 1;
   }
 }
 
