@@ -29,13 +29,14 @@ function summary(p) {
 function article(p) {
   assert(/^[a-z0-9-]+$/i.test(p.id) && p.englishTitle && p.year && p.publication);
   const links = [];
-  if (p.file) links.push(['PDF', 'papers/' + encodeURIComponent(p.file)]);
+  if (p.file) links.push(['PDF in ' + p.language, 'papers/' + encodeURIComponent(p.file)]);
   if (p.doi) links.push(['DOI', 'https://doi.org/' + p.doi]);
   if (p.publisherUrl) links.push(['Publisher', p.publisherUrl]);
   assert(links.length);
+  if (p.video?.url) links.push([p.video.englishSubtitles ? 'Video (English subtitles)' : 'Video', p.video.url]);
   const sources = links.map(([label, url]) => {
     assert(/^(https:\/\/|papers\/)/.test(url));
-    return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+    return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
   }).join(' · ');
   const original = p.language === 'Korean'
     ? `<p lang="ko" class="original">${escape(p.originalTitle || p.title)}${p.englishTitleSource === 'translated' ? '<span class="note" lang="en">English translation</span>' : ''}</p>` : '';

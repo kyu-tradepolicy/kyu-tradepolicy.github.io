@@ -87,6 +87,8 @@ function normalize(value) {
 function searchIndex(p) {
   const fields = [p.title, p.originalTitle, p.englishTitle, p.homeTitle, p.searchTranslation,
     p.file, p.year, p.type, p.topic, p.publication, p.doi, p.kciId,
+    p.video?.url && 'videos YouTube 동영상 비디오',
+    p.video?.englishSubtitles && 'English subtitles 영어 자막 영문 자막',
     ...(p.authors || []), ...(p.displayAuthors || []), p.journalEnglish, ...(p.aliases || []), ...(p.keywords || []),
     ...Object.values(p.summary?.en || {}), ...Object.values(p.summary?.ko || {})];
   const content = fields.filter(Boolean).map(x => normalize(String(x))).join('|');
@@ -250,6 +252,25 @@ function disclosure(label, p, block) {
   return button;
 }
 
+function publicationLinks(p) {
+  const group = element('span', '', 'publication-links');
+  const format = p.file ? 'PDF' : p.doi ? 'DOI' : 'Source';
+  const source = paperLink(p, format, pdf(p) || doi(p) || p.publisherUrl);
+  source.className = 'open-source' + (p.file ? ' document' : '');
+  source.append(' ', element('span', p.language, 'qualifier'));
+  source.setAttribute('aria-label', format + ' in ' + p.language + ' — ' + p.englishTitle);
+  group.append(source);
+  if (p.video?.url) {
+    const video = link('Video', p.video.url);
+    video.className = 'video';
+    if (p.video.englishSubtitles) video.append(' ', element('span', 'EN subtitles', 'qualifier'));
+    video.title = p.video.englishSubtitles ? 'Watch video with English subtitles' : 'Watch video';
+    video.setAttribute('aria-label', video.title + ' — ' + p.englishTitle);
+    group.append(video);
+  }
+  return group;
+}
+
 function record(p, records) {
   const article = element('article');
   article.id = p.id;
@@ -267,9 +288,9 @@ function record(p, records) {
   }
   const actions = element('div', '', 'actions');
   article.append(metadata(p), actions);
-  if (p.file) actions.append(paperLink(p, p.language === 'Korean' ? 'PDF in Korean' : 'PDF', pdf(p)));
-  if (p.doi) actions.append(link('DOI', doi(p)));
-  if (p.publisherUrl) actions.append(link('Publisher', p.publisherUrl));
+  // The primary source and video remain visible above the expanded details.
+  if (p.file && p.doi) actions.append(link('DOI', doi(p)));
+  if ((p.file || p.doi) && p.publisherUrl) actions.append(link('Publisher', p.publisherUrl));
   if (p.summary?.en && Object.values(p.summary.en).some(Boolean)) {
     const block = abstract(p);
     actions.append(disclosure('Summary', p, block));
@@ -280,18 +301,7 @@ function record(p, records) {
     actions.append(disclosure('Cite', p, block));
     article.append(block);
   }
-  if (p.video) {
-    const video = link('Video', p.video.url);
-    video.setAttribute('aria-label', 'Video — ' + p.englishTitle);
-    const play = element('span', '▶', 'play');
-    play.setAttribute('aria-hidden', 'true');
-    video.prepend(play);
-    const group = element('span', '', 'video');
-    group.append(video);
-    if (p.video.englishSubtitles) group.append(' (English subtitles)');
-    actions.append(group);
-    if (p.video.note) actions.after(element('p', p.video.note, 'video-note'));
-  }
+  if (p.video?.note) actions.after(element('p', p.video.note, 'video-note'));
   for (const id of p.related || []) {
     const other = records.get(id);
     if (!other) continue;
@@ -380,7 +390,6 @@ function archive(data) {
   }
   byId('lang').onclick=()=>{lang=lang==='en'?'ko':'en';feature()};
   byId('all').onclick=()=>choose('');
-  function primary(p){return pdf(p)||doi(p)||p.publisherUrl}
 
   function item(p){
     const article=record(p,records);
@@ -397,10 +406,7 @@ function archive(data) {
     const outlet=element('p','','venue');
     appendMixed(outlet,venueName);
     titleBox.append(full,outlet);
-    const jump=paperLink(p,p.file?(p.language==='Korean'?'PDF · KO ↗':'PDF ↗'):p.doi?'DOI ↗':'Source ↗',primary(p));
-    jump.className='open-source';
-    jump.setAttribute('aria-label',jump.textContent+' — '+p.englishTitle);
-    row.append(element('span',String(p.year),'year'),titleBox,jump);
+    row.append(element('span',String(p.year),'year'),titleBox,publicationLinks(p));
     label.setAttribute('aria-expanded','false');
     label.setAttribute('aria-controls',panel.id);
     label.onclick=()=>{
@@ -417,6 +423,7 @@ function archive(data) {
     const q=words.join(''),order=byId('sort').value;
     const fields=['topic','type','year','language'].filter(key=>byId(key).value);
     const list=data.filter(p=>(!byId('external').checked||p.external)&&
+      (!byId('withVideo').checked||p.video?.url)&&
       fields.every(k=>String(p[k])===byId(k).value)&&
       (!q||idx.get(p.id).includes(q)||words.every(w=>idx.get(p.id).includes(w))));
     return list.sort((a,b)=>{
@@ -441,7 +448,8 @@ function archive(data) {
       node.hidden=i>=limit;
       return node;
     }));
-    const applied=['type','year','language'].filter(k=>byId(k).value).length+Number(byId('external').checked)+Number(byId('sort').value!=='featured');
+    const applied=['type','year','language'].filter(k=>byId(k).value).length+
+      ['external','withVideo'].filter(k=>byId(k).checked).length+Number(byId('sort').value!=='featured');
     byId('filterLabel').textContent=applied?'Filters ('+applied+')':'Filters';
     byId('clear').hidden=!applied&&!byId('search').value;
     byId('more').hidden=!remain;
