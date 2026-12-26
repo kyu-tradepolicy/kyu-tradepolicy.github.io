@@ -7,8 +7,8 @@
 <title>Research | Kyu Yub Lee</title>
 <link rel="canonical" href="https://kyu-tradepolicy.github.io/research.html">
 <link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="research.css?v=05701a5be8">
-<script defer src="site.js?v=8c5e6f3cab"></script>
+<link rel="stylesheet" href="research.css?v=bfd02f8a41">
+<script defer src="site.js?v=2b45aa4ead"></script>
 </head>
 <body id="top">
 <header class="mast">
@@ -35,22 +35,23 @@
         <b>Select a topic</b><span class="ticks" id="ticks"></span><span>Total</span>
       </div>
       <div id="map"></div>
-      <div class="legend"><span>Publications per year</span><span><i></i>1</span><span><i></i>4</span><span><i></i>7</span></div>
+      <div class="legend"><span>Items per year</span><span><i></i>1</span><span><i></i>4</span><span><i></i>7</span></div>
+      <div class="work-legend"><span><i aria-hidden="true"></i>Publications</span><span class="commissioned-key"><i aria-hidden="true"></i>Commissioned work</span></div>
     </section>
   </div>
   <section id="archive" aria-labelledby="scope">
-    <div id="archivebar"><h2 id="scope">All publications</h2><button id="all" type="button" hidden>View all →</button></div>
+    <div id="archivebar"><h2 id="scope">All research</h2><button id="all" type="button" hidden>View all →</button></div>
     <form id="filters" role="search" hidden>
       <div class="tools">
         <label class="find">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15.2 15.2 5.4 5.4"/></svg>
-          <input type="search" id="search" placeholder="Search all publications" aria-label="Search publications">
+          <input type="search" id="search" placeholder="Search all research" aria-label="Search research">
         </label>
         <button type="button" id="filterButton" aria-expanded="false" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h4m5 0h11M2 17h11m5 0h4"/><circle cx="8.5" cy="7" r="2.4"/><circle cx="15.5" cy="17" r="2.4"/></svg><span id="filterLabel">Filters</span></button>
       </div>
       <div id="choices" hidden>
         <label>Topic<select id="topic"><option value="">All topics</option></select></label>
-        <label>Publication type<select id="type"><option value="">All types</option></select></label>
+        <label>Type<select id="type"><option value="">All types</option></select></label>
         <label>Year<select id="year"><option value="">All years</option></select></label>
         <label>Language<select id="language"><option value="">All languages</option><option>English</option><option>Korean</option></select></label>
         <label>Sort by<select id="sort"><option value="featured">Featured</option><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></label>
@@ -60,7 +61,11 @@
         </div>
       </div>
     </form>
-    <div id="state"><span role="status" id="count">61 publications</span><button id="clear" type="button" hidden>Clear filters</button></div>
+    <div class="commissioned-info">
+      <button id="commissioned" type="button" aria-pressed="false" hidden>Commissioned work</button>
+      <p>No public links or materials for commissioned work.</p>
+    </div>
+    <div id="state"><span role="status" id="count">96 items</span><button id="clear" type="button" hidden>Clear filters</button></div>
     <div id="results">
       <!-- Generated from publications.json by node _tools/render-research.mjs -->
       <article id="lee-2026-050">
@@ -93,6 +98,16 @@
         <p class="meta">이규엽, 조문희, 김현수, 정민철 (2026) · KIEP 오늘의 세계경제, Vol. 26, No. 5</p>
         <a href="papers/2026_%EC%98%A4%EC%84%B8%EA%B2%BD%2026-05%20%EC%B2%A8%EB%8B%A8%EA%B8%B0%EC%88%A0%ED%92%88%EB%AA%A9%EC%9D%98%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%82%B0%EC%97%85%EC%A0%95%EC%B1%85%20%ED%98%84%ED%99%A9.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> Subsidies remain prominent in high-tech industries. Import restrictions also became more common in 2022–25 in the policy data examined.</p><p lang="ko"><strong>핵심 메시지</strong> 첨단기술품목에 대한 산업정책에서 보조금의 비중이 여전히 컸고, 2022~25년에는 수입 제한 정책도 늘었다.</p></details>
       </article>
+      <article id="commissioned-2026-global-subsidies-in-advanced-industries-and-policy-responses" class="commissioned-work">
+        <h3>Global Subsidies in Advanced Industries and Policy Responses</h3><p lang="ko" class="original">첨단산업분야 보조금 글로벌 현황 및 대응방향</p>
+        <p class="meta">2026 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2025-advancing-the-agenda-and-outcomes-of-the-apec-ministers-responsible-for-trade-meeting" class="commissioned-work">
+        <h3>Advancing the Agenda and Outcomes of the APEC Ministers Responsible for Trade Meeting</h3><p lang="ko" class="original">APEC 통상장관회의 의제 및 성과 고도화 연구</p>
+        <p class="meta">2025 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2025-029">
         <h3>The EU’s General Data Protection Regulation in Its Tenth Year: Issues and Implications</h3><p lang="ko" class="original">EU 개인정보보호법 제정 10년 차의 현안과 시사점<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽, 엄준현 (2025) · KIEP 오늘의 세계경제, Vol. 25, No. 11</p>
@@ -108,10 +123,30 @@
         <p class="meta">Kyu Yub Lee (2025) · KIEP Working Paper 25-02</p>
         <a href="papers/2025_Working%20Papers%2025-02_Trade%20and%20Growth%20with%20Digital%20Data.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Research Question</strong> How do cross-border data flows affect growth and individual welfare?</p><p lang="en"><strong>Key Findings</strong> In the model, freer data flows support growth but can reduce welfare through privacy losses, especially when knowledge spreads slowly.</p></details>
       </article>
+      <article id="commissioned-2025-effects-of-anti-dumping-duties" class="commissioned-work">
+        <h3>Effects of Anti‑dumping Duties</h3><p lang="ko" class="original">덤핑방지관세의 효과분석 연구</p>
+        <p class="meta">2025 · National Research Council for Economics, Humanities and Social Sciences</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2025-feasibility-study-for-consultations-on-u-s-tariff-measures" class="commissioned-work">
+        <h3>Feasibility Study for Consultations on U.S. Tariff Measures</h3><p lang="ko" class="original">미 관세조치 협의 관련 타당성 검토</p>
+        <p class="meta">2025 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2025-economic-impact-assessment-of-the-korea-eu-digital-trade-agreement" class="commissioned-work">
+        <h3>Economic Impact Assessment of the Korea–EU Digital Trade Agreement</h3><p lang="ko" class="original">한‑EU 디지털통상협정의 경제적 영향평가 연구</p>
+        <p class="meta">2025 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2025-030">
         <h3>Korea–US Digital Trade Issues and Policy Implications</h3><p lang="ko" class="original">한미 디지털 통상 현안과 정책 시사점<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽, 김현수, 이현진, 박지현, 엄준현, 강민지 (2025) · KIEP 오늘의 세계경제, Vol. 25, No. 7</p>
         <a href="papers/2025%20%ED%95%9C%EB%AF%B8%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%86%B5%EC%83%81%20%ED%98%84%EC%95%88%EA%B3%BC%20%EC%A0%95%EC%B1%85%20%EC%8B%9C%EC%82%AC%EC%A0%90.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The authors recommend assessing who gains and loses from changes to Korea’s data and competition rules and considering assistance for affected firms.</p><p lang="ko"><strong>핵심 메시지</strong> 국내 데이터 규제와 경쟁정책 변화에 따른 이해득실을 분석하고 피해 기업과 산업을 위한 구제책도 논의할 것을 제안한다.</p></details>
+      </article>
+      <article id="commissioned-2025-supporting-smes-and-startups-facing-emerging-foreign-trade-barriers-and-regulations" class="commissioned-work">
+        <h3>Supporting SMEs and Startups Facing Emerging Foreign Trade Barriers and Regulations</h3><p lang="ko" class="original">해외 신무역장벽 및 통상규제 대응을 위한 중소벤처기업 지원 방안 연구</p>
+        <p class="meta">2025 · Ministry of SMEs and Startups</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2024-044">
         <h3>Estimating the Economic Effects of Digital Trade Rules</h3><p lang="ko" class="original">디지털 통상규범의 경제적 효과 추정에 관한 연구<span class="note" lang="en">English translation</span></p>
@@ -122,6 +157,11 @@
         <h3>Network and Text Analysis on Digital Trade Agreements</h3>
         <p class="meta">Kyu Yub Lee, Cheon-Kee Lee, Won Seok Choi, Jun-Hyun Eom, Unjung Whang (2023) · KIEP World Economy Brief</p>
         <a href="papers/2023_WEB_20230202%20Network%20and%20Text%20Analysis%20on%20Digital%20Trade%20Agreements.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> Before opening negotiations, the authors recommend examining how prospective partners connect to other countries through their existing digital agreements.</p></details>
+      </article>
+      <article id="commissioned-2023-national-agenda-research-external-affairs" class="commissioned-work">
+        <h3>National Agenda Research: External Affairs</h3><p lang="ko" class="original">국가의제 종합연구 대외분과 연구</p>
+        <p class="meta">2023 · National Research Council for Economics, Humanities and Social Sciences</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2023-042">
         <h3>Davos 2023: Challenges for the Recovery of Global Trade and Investment</h3><p lang="ko" class="original">다보스 2023: 글로벌 무역과 투자 회복을 위한 과제<span class="note" lang="en">English translation</span></p>
@@ -148,10 +188,20 @@
         <p class="meta">이규엽, 엄준현 (2023) · KIEP 연구자료 23-02</p>
         <a href="papers/2023%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%ED%95%B4%EC%99%B8%ED%88%AC%EC%9E%90%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EA%B5%AD%EB%82%B4%20%EA%B7%9C%EC%A0%9C%20%EB%B6%84%EC%84%9D.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Research Question</strong> Where does cross-border investment in cloud services go?</p><p lang="en"><strong>Key Findings</strong> In a sample of 2,442 cloud projects from 2016 to 2022, about 62% of investment by value flowed between high-income countries.</p><p lang="ko"><strong>연구 질문</strong> 클라우드 서비스 해외투자는 어느 국가군에 집중되는가?</p><p lang="ko"><strong>주요 결과</strong> 2016~22년 클라우드 서비스 해외직접투자 프로젝트 2,442건을 분석한 결과, 투자액의 약 62%가 고소득 국가 사이에서 이루어졌다.</p></details>
       </article>
+      <article id="commissioned-2023-economic-effects-of-the-korea-eu-digital-trade-agreement-and-accession-to-depa" class="commissioned-work">
+        <h3>Economic Effects of the Korea–EU Digital Trade Agreement and Accession to DEPA</h3><p lang="ko" class="original">한‑EU 디지털통상협정과 DEPA 가입의 경제적 효과 연구</p>
+        <p class="meta">2023 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2023-028">
         <h3>Long-Term Trends in Korean Exports: Evidence from Trade in Value Added</h3><p lang="ko" class="original">한국 수출의 장기 추세와 특징: 부가가치수출을 중심으로<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽 (2023) · KIEP 기초자료 23-12</p>
         <a href="papers/2023%20%ED%95%9C%EA%B5%AD%20%EC%88%98%EC%B6%9C%EC%9D%98%20%EC%9E%A5%EA%B8%B0%20%EC%B6%94%EC%84%B8%EC%99%80%20%ED%8A%B9%EC%A7%95_%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%88%98%EC%B6%9C%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> Measuring exports in domestic value added generally narrows Korea’s bilateral trade imbalances compared with gross trade figures.</p><p lang="ko"><strong>핵심 메시지</strong> 부가가치수출을 기준으로 계산하면 총수출 기준에 비해 한국과 주요 교역국 간 무역수지의 절대 규모가 대체로 줄었다.</p></details>
+      </article>
+      <article id="commissioned-2022-strengthening-korea-s-contribution-to-the-g20" class="commissioned-work">
+        <h3>Strengthening Korea’s Contribution to the G20</h3><p lang="ko" class="original">G20에 대한 우리나라의 기여 제고 방안</p>
+        <p class="meta">2022 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2022-024">
         <h3>Illegal Immigration, Labour Supply, and Fiscal Policies</h3>
@@ -163,6 +213,11 @@
         <p class="meta">Kyu Yub Lee, Won Seok Choi, Ji Hyun Park, Jun-Hyun Eom, Min Ji Kang, Unjung Whang (2022) · KIEP World Economy Brief, Vol. 12, No. 01</p>
         <a href="papers/2022_The%20Challenges%20of%20Adapting%20trade%20policies.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The authors recommend open, rules-based digital trade policies that account for the effects on consumers, firms and long-run growth.</p></details>
       </article>
+      <article id="commissioned-2022-a-new-globalization-strategy-for-a-changing-industrial-environment-joint-research-project" class="commissioned-work">
+        <h3>A New Globalization Strategy for a Changing Industrial Environment (joint research project)</h3><p lang="ko" class="original">글로벌 산업환경 변화에 대응하는 새로운 글로벌화 전략(협동과제)</p>
+        <p class="meta">2022 · National Research Council for Economics, Humanities and Social Sciences</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2022-026">
         <h3>A Roadmap for Korea’s Digital Trade Agreements</h3><p lang="ko" class="original">디지털 무역협정 전략 로드맵 연구</p>
         <p class="meta">이규엽, 이천기, 최원석, 엄준현, 황운중 (2022) · KIEP 연구보고서 22-02</p>
@@ -173,6 +228,11 @@
         <p class="meta">이규엽, 최원석, 박지현, 엄준현, 강민지, 황운중 (2022) · KIEP 정책연구브리핑</p>
         <a href="papers/2022_%EC%A0%95%EC%B1%85%EC%97%B0%EA%B5%AC%EB%B8%8C%EB%A6%AC%ED%95%91%2022-01%20%EB%94%94%EC%A7%80%ED%84%B8%20%EC%A0%84%ED%99%98%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%86%B5%EC%83%81%EC%A0%95%EC%B1%85%20%EC%97%B0%EA%B5%AC.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The authors place Korea in the middle of international digital trade rankings and recommend closer coordination between trade and domestic digital policy.</p><p lang="ko"><strong>핵심 메시지</strong> 국제 지표상 한국의 디지털 통상환경을 중위권으로 평가하고 국내 디지털 경제정책과 통상정책의 연계를 강화할 것을 제안한다.</p></details>
       </article>
+      <article id="commissioned-2022-economic-feasibility-of-the-indo-pacific-economic-framework-ipef" class="commissioned-work">
+        <h3>Economic Feasibility of the Indo‑Pacific Economic Framework (IPEF)</h3><p lang="ko" class="original">인도‑태평양 경제 프레임워크(IPEF)의 경제적 타당성 평가</p>
+        <p class="meta">2022 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="art002852182">
         <h3>The Effect of Ecommerce on Firm Performance</h3><p lang="ko" class="original">전자상거래 시장 진입이 기업의 성과에 미치는 영향 분석</p>
         <p class="meta">이규엽, 황운중 (2022) · 국제통상연구 27(2), 25–43</p>
@@ -182,6 +242,16 @@
         <h3>Korea Needs a Roadmap for Digital Trade Agreements Tailored to Each Partner</h3><p lang="ko" class="original">주요 국가별 맞춤형 디지털 무역협정 로드맵 수립해야<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽 (2022) · KDI 나라경제, March</p>
         <a href="https://eiec.kdi.re.kr/publish/naraView.do?cidx=13727&amp;fcode=00002000040000100001&amp;pg=1&amp;pp=20&amp;sel_month=05&amp;sel_year=2022" target="_blank" rel="noopener noreferrer">Publisher</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The author recommends tailoring digital agreements to each trading partner and coordinating agencies responsible for sectors such as finance, health and communications.</p><p lang="ko"><strong>핵심 메시지</strong> 상대국에 맞춘 디지털 무역협정 전략과 금융·의료·통신 등 관련 부처 간 협력 강화를 제안한다.</p></details>
+      </article>
+      <article id="commissioned-2022-impact-assessment-of-the-korea-singapore-digital-partnership-agreement" class="commissioned-work">
+        <h3>Impact Assessment of the Korea–Singapore Digital Partnership Agreement</h3><p lang="ko" class="original">한‑싱 디지털동반자협정 영향평가 연구용역</p>
+        <p class="meta">2022 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2022-feasibility-and-negotiating-strategy-for-upgrading-the-korea-uk-fta" class="commissioned-work">
+        <h3>Feasibility and Negotiating Strategy for Upgrading the Korea–UK FTA</h3><p lang="ko" class="original">한‑영 FTA 개선 타당성 및 협상 전략 연구</p>
+        <p class="meta">2022 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2021-018">
         <h3>The Impact of Unilateral Trade Policy on International Trade Structure</h3>
@@ -197,6 +267,11 @@
         <h3>WTO E-Commerce Negotiations and the OECD Digital Tax</h3><p lang="ko" class="original">WTO 전자상거래 협상과 OECD 디지털세<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽 (2021) · 전자신문, ET단상, March 16</p>
         <a href="https://www.etnews.com/20210316000124" target="_blank" rel="noopener noreferrer">Publisher</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The author urges Korea to document digital barriers faced by exporters for WTO talks and coordinate with countries sharing its interests in OECD tax negotiations.</p><p lang="ko"><strong>핵심 메시지</strong> WTO 협상에 대비해 수출기업의 디지털 무역장벽을 조사하고 OECD 디지털세 논의에서 이해관계가 비슷한 국가와 공동 대응할 것을 제안한다.</p></details>
+      </article>
+      <article id="commissioned-2021-an-emerging-trade-agenda-for-a-changing-global-economy" class="commissioned-work">
+        <h3>An Emerging Trade Agenda for a Changing Global Economy</h3><p lang="ko" class="original">글로벌 통상환경 변화에 따른 신통상 아젠다 연구</p>
+        <p class="meta">2021 · Korea International Trade Association</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2021-056">
         <h3>Digital Trade and New Windows of Opportunity</h3><p lang="ko" class="original">디지털 무역과 새로운 기회의 창<span class="note" lang="en">English translation</span></p>
@@ -223,15 +298,50 @@
         <p class="meta">이규엽 (2021) · 한국인터넷진흥원, 인터넷 법제동향 163, April, 46–52</p>
         <a href="https://www.kisa.or.kr/20201/form?postSeq=182&amp;lang_type=KO" target="_blank" rel="noopener noreferrer">Publisher</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The author recommends preparing for a possible breakdown in OECD negotiations and weighing potential trade retaliation before adopting a domestic digital services tax.</p><p lang="ko"><strong>핵심 메시지</strong> OECD 합의가 무산될 경우에 대비하되 국내 디지털 서비스세 도입에 앞서 무역 보복 가능성을 고려할 것을 제안한다.</p></details>
       </article>
+      <article id="commissioned-2021-economic-effects-of-plurilateral-digital-agreements" class="commissioned-work">
+        <h3>Economic Effects of Plurilateral Digital Agreements</h3><p lang="ko" class="original">복수국간 디지털협정의 경제적 효과 분석</p>
+        <p class="meta">2021 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2021-design-of-an-advanced-workshop-for-apec-s-capacity-building-needs-initiative-on-e-commerce-negotiations" class="commissioned-work">
+        <h3>Design of an Advanced Workshop for APEC’s Capacity Building Needs Initiative on E‑commerce Negotiations</h3><p lang="ko" class="original">전자상거래 분야 APEC 회원국의 협상역량강화사업(CBNI) 심화과정 워크숍 기획 연구</p>
+        <p class="meta">2021 · Ministry of Foreign Affairs</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2021-023">
         <h3>Korea’s Medium- and Long-Term Trade Strategies by Region and International Economic Cooperation Plans</h3><p lang="ko" class="original">지역별 중장기 통상전략 및 대외경제 협력 방안</p>
         <p class="meta">김준동, 연원호, 이규엽, 문진영, 장영욱, 정지원, 강구상, 곽성일, 한형민, 최원석, 김정곤, 정민현, 강문수, 이주관, 권혁주, 김은미, 이예림, 윤형준, 윤여준 (2021) · KIEP 중장기통상전략연구 21-03</p>
         <a href="papers/2021_%EC%A7%80%EC%97%AD%EB%B3%84%20%EC%A4%91%EC%9E%A5%EA%B8%B0%20%ED%86%B5%EC%83%81%EC%A0%84%EB%9E%B5%20%EB%B0%8F%20%EB%8C%80%EC%99%B8%EA%B2%BD%EC%A0%9C%20%ED%98%91%EB%A0%A5%20%EB%B0%A9%EC%95%88.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Research Question</strong> How can Korea tailor supply chain cooperation to different partners?</p><p lang="en"><strong>Key Findings</strong> The report identifies telecommunications infrastructure as an area for joint production with Europe. It recommends upgrading the agreement with India to facilitate trade in intermediate goods.</p><p lang="ko"><strong>연구 질문</strong> 한국은 지역별로 공급망 협력을 어떻게 설계할 수 있는가?</p><p lang="ko"><strong>주요 결과</strong> 유럽과는 통신 인프라 분야에서 생산 협력의 가능성을 확인했다. 인도와는 중간재 이동을 원활하게 하기 위해 포괄적경제동반자협정 개선을 제안한다.</p></details>
       </article>
+      <article id="commissioned-2021-implementation-review-of-the-korea-eu-fta" class="commissioned-work">
+        <h3>Implementation Review of the Korea–EU FTA</h3><p lang="ko" class="original">한‑EU FTA 이행상황 평가보고서</p>
+        <p class="meta">2021 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2021-implementation-review-of-the-korea-new-zealand-fta" class="commissioned-work">
+        <h3>Implementation Review of the Korea–New Zealand FTA</h3><p lang="ko" class="original">한‑뉴질랜드 FTA 이행상황 평가보고서</p>
+        <p class="meta">2021 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2021-economic-feasibility-of-a-korea-georgia-fta" class="commissioned-work">
+        <h3>Economic Feasibility of a Korea–Georgia FTA</h3><p lang="ko" class="original">한‑조지아 FTA에 대한 경제적 타당성 검토</p>
+        <p class="meta">2021 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2021-implementation-review-of-the-korea-australia-fta" class="commissioned-work">
+        <h3>Implementation Review of the Korea–Australia FTA</h3><p lang="ko" class="original">한‑호주 FTA 이행상황 평가</p>
+        <p class="meta">2021 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2020-012">
         <h3>Data- and AI-driven Economic Growth in a General Equilibrium Model</h3>
         <p class="meta">Kyu Yub Lee, Hyun Park (2020) · KIEP World Economy Brief, Vol. 10, No. 4</p>
         <a href="papers/2020_Data-and%20AI-driven%20Economic%20Growth.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> In this model, AI raises long-run growth only when firms across industries can use it as a general-purpose technology.</p></details>
+      </article>
+      <article id="commissioned-2020-economic-feasibility-of-the-digital-economy-partnership-agreement-depa" class="commissioned-work">
+        <h3>Economic Feasibility of the Digital Economy Partnership Agreement (DEPA)</h3><p lang="ko" class="original">DEPA 경제적 타당성 분석</p>
+        <p class="meta">2020 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2020-013">
         <h3>A Study on CJEU Cases on GDPR and Their Implications for Korea</h3><p lang="ko" class="original">EU GDPR 위반사례의 분석과 시사점</p>
@@ -242,6 +352,11 @@
         <h3>New rules for the digital economy and multilateral cooperation</h3>
         <p class="meta">Kyu Yub Lee (2020) · KIEP Opinions</p>
         <a href="papers/2020_New%20Rules%20for%20the%20Digital%20Economy.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The author makes the case for coordinating digital trade and tax rules internationally so that developing countries can share in the gains from digital technology.</p></details>
+      </article>
+      <article id="commissioned-2020-external-economic-policy-in-the-post-covid-era" class="commissioned-work">
+        <h3>External Economic Policy in the Post‑COVID Era</h3><p lang="ko" class="original">Post‑코로나 대외경제정책방향 수립</p>
+        <p class="meta">2020 · Ministry of Economy and Finance</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2020-015">
         <h3>A Survey of Digital Tax</h3><p lang="ko" class="original">디지털세 논의에 관한 경제학적 고찰</p>
@@ -313,6 +428,36 @@
         <p class="meta">이규엽, 강민지 (2019) · KIEP 오늘의 세계경제, Vol. 19, No. 12</p>
         <a href="papers/2019_%EC%98%A4%EC%84%B8%EA%B2%BD%2019-12%20%EB%94%94%EC%A7%80%ED%84%B8%20%EB%AC%B4%EC%97%AD%EA%B7%9C%EB%B2%94%EC%9D%98%20%EA%B5%AD%EC%A0%9C%EB%85%BC%EC%9D%98%20%EB%8F%99%ED%96%A5.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The authors recommend that Korea consider WTO e-commerce talks and US privacy proposals when revising domestic data laws.</p><p lang="ko"><strong>핵심 메시지</strong> 국내 데이터 관련법을 개정할 때 WTO 전자상거래 협상과 미국 연방 차원의 개인정보보호 입법 논의를 함께 검토할 것을 제안한다.</p></details>
       </article>
+      <article id="commissioned-2019-emerging-trade-rules-and-their-domestic-implications" class="commissioned-work">
+        <h3>Emerging Trade Rules and Their Domestic Implications</h3><p lang="ko" class="original">신통상규범 이슈별 분석 및 국내적 영향 검토</p>
+        <p class="meta">2019 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2019-developing-statistics-on-smes-that-export-online" class="commissioned-work">
+        <h3>Developing Statistics on SMEs That Export Online</h3><p lang="ko" class="original">온라인수출 중소기업 통계 개발 연구용역</p>
+        <p class="meta">2019 · Ministry of SMEs and Startups</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2019-designing-a-dedicated-customs-clearance-and-logistics-center-for-e-commerce-exports" class="commissioned-work">
+        <h3>Designing a Dedicated Customs Clearance and Logistics Center for E‑commerce Exports</h3><p lang="ko" class="original">전자상거래 수출전용 통관물류센터 구축방안 연구</p>
+        <p class="meta">2019 · Korea Customs Service</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2019-economic-feasibility-of-the-korea-indonesia-comprehensive-economic-partnership-agreement" class="commissioned-work">
+        <h3>Economic Feasibility of the Korea–Indonesia Comprehensive Economic Partnership Agreement</h3><p lang="ko" class="original">한‑인도네시아 CEPA 경제적 타당성 분석</p>
+        <p class="meta">2019 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2018-negotiating-strategy-for-smes-in-preparation-for-the-cptpp" class="commissioned-work">
+        <h3>Negotiating Strategy for SMEs in Preparation for the CPTPP</h3><p lang="ko" class="original">CPTPP 대비 중소기업분야 협상전략 연구</p>
+        <p class="meta">2018 · Korea Small Business Institute</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2018-leading-multilateral-discussions-on-non-tariff-measures-e-commerce-and-other-trade-issues" class="commissioned-work">
+        <h3>Leading Multilateral Discussions on Non‑Tariff Measures, E‑commerce and Other Trade Issues</h3><p lang="ko" class="original">NTM·전자상거래 등 주요 통상이슈 다자 논의 주도</p>
+        <p class="meta">2018 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2018-005">
         <h3>Trade, Jobs, and E-commerce: Evidence from Korea</h3>
         <p class="meta">Kyu Yub Lee, Chankwon Bae, Sooyoung Lee, Ji Hyun Park, Saebyul Yoo (2018) · KIEP World Economy Brief, Vol. 8, No. 6</p>
@@ -323,10 +468,20 @@
         <p class="meta">이규엽, 조문희, 강준구, 강민지 (2018) · KIEP 연구보고서 18-18</p>
         <a href="papers/2018_%EA%B5%AD%EA%B2%BD%20%EA%B0%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%9D%B4%EB%8F%99%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B5%AD%EC%A0%9C%EC%A0%81%20%EB%85%BC%EC%9D%98%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EB%8C%80%EC%9D%91%20%EB%B0%A9%EC%95%88.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Research Question</strong> How should Korea respond to changing rules on cross-border data flows?</p><p lang="en"><strong>Key Findings</strong> The analysis links the quality of domestic data rules to welfare in Korea. The authors recommend tracking regulations outside Europe as well as helping firms comply with the GDPR.</p><p lang="ko"><strong>연구 질문</strong> 국경 간 데이터 이동 규제 변화에 한국은 어떻게 대응해야 하는가?</p><p lang="ko"><strong>주요 결과</strong> 분석에서는 국내 데이터 규제의 질이 한국의 후생에 영향을 미쳤다. 저자들은 GDPR 대응과 함께 유럽 밖의 규제 동향도 살필 것을 제안한다.</p></details>
       </article>
+      <article id="commissioned-2018-strengthening-global-trade-rules-and-korea-s-response" class="commissioned-work">
+        <h3>Strengthening Global Trade Rules and Korea’s Response</h3><p lang="ko" class="original">글로벌 통상규범 강화와 대응방향</p>
+        <p class="meta">2018 · Ministry of Economy and Finance</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2018-060">
         <h3>How Should Korea Respond to a Rapidly Changing Data Trade Environment?</h3><p lang="ko" class="original">급변하는 데이터 통상 환경 변화, 한국은?<span class="note" lang="en">English translation</span></p>
         <p class="meta">이규엽 (2018) · 한겨레, 이코노미 인사이트, November</p>
         <a href="https://www.hani.co.kr/arti/economy/economy_general/870506.html" target="_blank" rel="noopener noreferrer">Publisher</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The author recommends updating Korea’s data laws and articulating a national policy so that Korea can help shape international digital trade rules.</p><p lang="ko"><strong>핵심 메시지</strong> 한국이 국제 디지털 통상규범 형성에 참여하려면 데이터 정책의 방향을 제시하고 관련 법제를 정비해야 한다고 제안한다.</p></details>
+      </article>
+      <article id="commissioned-2018-options-for-apec-cooperation-in-a-changing-digital-economy" class="commissioned-work">
+        <h3>Options for APEC Cooperation in a Changing Digital Economy</h3><p lang="ko" class="original">디지털 경제환경의 변화에 따른 APEC 협력방안 검토</p>
+        <p class="meta">2018 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <article id="lee-2018-007">
         <h3>International Comparison and Trade Effects of Digital Innovation According to Various Scenarios</h3><p lang="ko" class="original">디지털 혁신의 국제비교와 시나리오별 무역 영향 분석</p>
@@ -353,6 +508,11 @@
         <p class="meta">Kyu Yub Lee, Joun Won Lee, Minchirl Chung (2017) · KIEP World Economy Brief, Vol. 7, No. 4</p>
         <a href="papers/2017_Korea-China%20FTA%20first%20year.pdf" target="_blank" rel="noopener noreferrer">PDF in English</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Key Message</strong> The authors urge Korea and China to work together on implementation problems so that more firms can use the agreement.</p></details>
       </article>
+      <article id="commissioned-2017-multilateral-trade-issues-beyond-2020" class="commissioned-work">
+        <h3>Multilateral Trade Issues Beyond 2020</h3><p lang="ko" class="original">Post 2020을 대비한 다자통상이슈 연구</p>
+        <p class="meta">2017 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
       <article id="lee-2017-004">
         <h3>The Impact of E-commerce on International Trade and Employment in Korea</h3><p lang="ko" class="original">디지털상거래가 무역과 고용에 미치는 영향</p>
         <p class="meta">이규엽, 배찬권, 이수영, 박지현, 유새별 (2017) · KIEP 연구보고서 17-19</p>
@@ -367,6 +527,26 @@
         <h3>Trade Remedy and its Economic Impact in the Model with World Input-Output Linkage</h3><p lang="ko" class="original">산업연관 관계를 고려한 무역구제조치의 경제적 영향 분석</p>
         <p class="meta">이규엽, 조문희, 강준구, 박혜리, 엄준현 (2017) · KIEP 중장기통상전략연구 17-05</p>
         <a href="papers/2017_%20%EC%82%B0%EC%97%85%EC%97%B0%EA%B4%80%20%EA%B4%80%EA%B3%84%EB%A5%BC%20%EA%B3%A0%EB%A0%A4%ED%95%9C%20%EB%AC%B4%EC%97%AD%EA%B5%AC%EC%A0%9C%EC%A1%B0%EC%B9%98%EC%9D%98%20%EA%B2%BD%EC%A0%9C%EC%A0%81%20%EC%98%81%ED%96%A5.pdf" target="_blank" rel="noopener noreferrer">PDF in Korean</a><details class="abstract"><summary>Summary</summary><p lang="en"><strong>Research Question</strong> How would tighter US trade remedies on Korean steel affect Korea through supply chains?</p><p lang="en"><strong>Key Findings</strong> The model projects a welfare loss for Korea, driven mainly by less favorable terms of trade.</p><p lang="ko"><strong>연구 질문</strong> 미국이 한국산 철강에 무역구제조치를 강화하면 산업연관 관계를 통해 한국에 어떤 영향이 나타나는가?</p><p lang="ko"><strong>주요 결과</strong> 모형에서는 한국의 후생이 감소하며 교역조건 악화가 주된 원인으로 나타났다.</p></details>
+      </article>
+      <article id="commissioned-2017-korea-s-medium-and-long-term-trade-strategy-toward-china" class="commissioned-work">
+        <h3>Korea’s Medium‑ and Long‑Term Trade Strategy toward China</h3><p lang="ko" class="original">우리나라의 대중 중장기 통상전략 연구</p>
+        <p class="meta">2017 · KOTRA</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2017-the-role-of-the-korea-trade-insurance-corporation-in-a-changing-trade-and-financial-environment" class="commissioned-work">
+        <h3>The Role of the Korea Trade Insurance Corporation in a Changing Trade and Financial Environment</h3><p lang="ko" class="original">통상 및 국제금융 환경 변화에 따른 무역보험공사의 역할과 과제</p>
+        <p class="meta">2017 · Korea Trade Insurance Corporation</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2017-korea-china-japan-joint-study-on-emerging-trade-rules" class="commissioned-work">
+        <h3>Korea–China–Japan Joint Study on Emerging Trade Rules</h3><p lang="ko" class="original">한중일 3국간 신통상 규범 공동연구</p>
+        <p class="meta">2017 · Ministry of Trade, Industry and Energy</p>
+        <span class="commissioned-label">Commissioned work</span>
+      </article>
+      <article id="commissioned-2016-apec-discussions-on-domestic-regulation-of-services-and-proposed-principles" class="commissioned-work">
+        <h3>APEC Discussions on Domestic Regulation of Services and Proposed Principles</h3><p lang="ko" class="original">APEC 서비스 국내규제 논의동향 및 주요원칙 제안</p>
+        <p class="meta">2016 · Ministry of Foreign Affairs</p>
+        <span class="commissioned-label">Commissioned work</span>
       </article>
       <!-- End publications -->
     </div>

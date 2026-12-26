@@ -2,7 +2,9 @@
 
 const byId = id => document.getElementById(id);
 const topics = ['Industrial Policy', 'Trade Policy', 'Digital Trade', 'Data & AI', 'Trade Agreements', 'Applied Economics'];
-const types = ['Journal Articles', 'Working Papers', 'Research Reports', 'Book Chapters', 'Policy Briefs', 'Commentary'];
+const commissionedType = 'Commissioned work';
+const isCommissioned = p => p.type === commissionedType;
+const types = ['Journal Articles', 'Working Papers', 'Research Reports', 'Book Chapters', 'Policy Briefs', 'Commentary', commissionedType];
 
 // Do not send preview traffic or test clicks to GoatCounter.
 if (location.hostname === 'kyu-tradepolicy.github.io') {
@@ -77,7 +79,8 @@ const equivalents = [
   ['이규엽', 'kyuyublee', 'kyuylee', 'leekyuyub'],
   ['황운중', 'unjungwhang'], ['조문희', 'moonheecho'], ['박현', 'hyunpark'],
   ['학술지', 'journalarticles'], ['연구보고서', 'researchreports'],
-  ['워킹페이퍼', 'workingpapers'], ['기고', 'commentary']
+  ['워킹페이퍼', 'workingpapers'], ['기고', 'commentary'],
+  ['수탁연구용역', '수탁연구', '수탁용역', 'commissionedwork']
 ];
 
 function normalize(value) {
@@ -254,6 +257,10 @@ function disclosure(label, p, block) {
 
 function publicationLinks(p) {
   const group = element('span', '', 'publication-links');
+  if (isCommissioned(p)) {
+    group.append(element('span', commissionedType, 'commissioned-label'));
+    return group;
+  }
   const format = p.file ? 'PDF' : p.doi ? 'DOI' : 'Source';
   const source = paperLink(p, format, pdf(p) || doi(p) || p.publisherUrl);
   source.className = 'open-source' + (p.file ? ' document' : '');
@@ -272,11 +279,11 @@ function publicationLinks(p) {
 }
 
 function record(p, records) {
-  const article = element('article');
+  const article = element('article', '', isCommissioned(p) ? 'commissioned-work' : '');
   article.id = p.id;
   article.tabIndex = -1;
   article.append(element('h3', p.englishTitle));
-  if (p.language === 'Korean') {
+  if (p.language === 'Korean' || (isCommissioned(p) && p.originalTitle)) {
     const original = element('p', title(p), 'original');
     original.lang = 'ko';
     if (p.englishTitleSource === 'translated') {
@@ -319,7 +326,7 @@ function archive(data) {
   const features = JSON.parse(byId('focusdata').textContent).filter(f => data.some(p => p.id === f.id));
   const records=new Map(data.map(p=>[p.id,p]));
   const idx=new Map(data.map(p=>[p.id,searchIndex(p)]));
-  // Keep the plot and the publication list on the same data, including in future years.
+  // Keep the timeline and archive on the same research records.
   const dates = [...new Set(data.map(p => Number(p.year)))].sort((a,b) => a-b);
   const years = Array.from({length: dates[dates.length-1] - dates[0] + 1}, (_, i) => dates[0] + i);
   const ticks = byId('ticks');
@@ -347,14 +354,20 @@ function archive(data) {
     const band=element('span','','dots');
     const totals=[];
     for(const yr of years){
-      const n=ps.filter(p=>Number(p.year)===yr).length;
-      const spot=element('span'),point=element('i', '', n ? '' : 'none');
-      spot.title=t+' · '+yr+' · '+n+(n===1?' publication':' publications');
-      if(n)totals.push(yr+' ('+n+')');
-      point.style.setProperty('--d',String(Math.sqrt(n)));
+      const items = ps.filter(p => Number(p.year) === yr);
+      const total = items.length;
+      const commissioned = items.filter(isCommissioned).length;
+      const spot = element('span'), point = element('i', '', total ? '' : 'none');
+      const description = (total - commissioned) + ' published, ' + commissioned + ' commissioned';
+      spot.title = t + ' · ' + yr + ' · ' + description;
+      if (total) {
+        totals.push(yr + ' (' + description + ')');
+        point.style.setProperty('--d', String(Math.sqrt(total)));
+        point.style.setProperty('--commissioned-share', (commissioned / total * 100) + '%');
+      }
       spot.append(point);band.append(spot);
     }
-    btn.setAttribute('aria-label',t+', '+ps.length+' publications. '+totals.join(', '));
+    btn.setAttribute('aria-label', t + ', ' + ps.length + ' research items. ' + totals.join(', '));
     btn.append(element('span',t),band,element('span',String(ps.length),'total'));
     btn.addEventListener('click',()=>choose(t));
     byId('map').append(btn);
@@ -438,10 +451,11 @@ function archive(data) {
   function render(){
     last=filtered();
     const size=last.length, shown=Math.min(limit,size), remain=size-shown;
-    byId('scope').textContent=active?'Related publications':'All publications';
+    byId('scope').textContent=active?'Related research':'All research';
     byId('all').hidden=!active;
-    byId('search').placeholder=active?'Search this topic':'Search all publications';
-    byId('count').textContent=!size?'No matching publications':remain?'Showing '+shown+' of '+size+' publications':size+(size===1?' publication':' publications');
+    byId('search').placeholder=active?'Search this topic':'Search all research';
+    byId('count').textContent=!size?'No matching research':remain?'Showing '+shown+' of '+size+' items':size+(size===1?' item':' items');
+    byId('commissioned').setAttribute('aria-pressed', String(byId('type').value === commissionedType));
     // Keep every matching record and its source links in the document.
     byId('results').replaceChildren(...last.map((p,i)=>{
       const node=nodes.get(p.id);
@@ -483,6 +497,11 @@ function archive(data) {
     forgetHash();limit=6;active=byId('topic').value;
     feature();render();
   };
+  byId('commissioned').onclick=()=>{
+    const type = byId('type');
+    type.value = type.value === commissionedType ? '' : commissionedType;
+    form.oninput();
+  };
   document.addEventListener('click',e=>{
    const ref=e.target.closest('a');
    if(ref && ref.hash && ref.getAttribute('href')===location.hash && nodes.has(ref.hash.slice(1))){e.preventDefault();showPanel()}
@@ -492,7 +511,7 @@ function archive(data) {
   byId('topic').value = active;
   feature();
   render();
-  for(const id of ['filters','plot','lang']) byId(id).hidden=false;
+  for(const id of ['filters','plot','lang','commissioned']) byId(id).hidden=false;
   showPanel();
 }
 
@@ -507,7 +526,7 @@ async function init() {
     console.error(error);
     // The HTML bibliography remains usable if the interactive data fails to load.
     if (byId('count') && !byId('results').querySelector('article')) {
-      byId('count').textContent = 'Could not load publications. Please reload the page.';
+      byId('count').textContent = 'Could not load research. Please reload the page.';
     }
   }
 }

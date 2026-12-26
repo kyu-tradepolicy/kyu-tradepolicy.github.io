@@ -28,22 +28,25 @@ function summary(p) {
 
 function article(p) {
   assert(/^[a-z0-9-]+$/i.test(p.id) && p.englishTitle && p.year && p.publication);
+  const commissioned = p.type === 'Commissioned work';
   const links = [];
   if (p.file) links.push(['PDF in ' + p.language, 'papers/' + encodeURIComponent(p.file)]);
   if (p.doi) links.push(['DOI', 'https://doi.org/' + p.doi]);
   if (p.publisherUrl) links.push(['Publisher', p.publisherUrl]);
-  assert(links.length);
+  assert(commissioned ? !links.length && !p.video?.url : links.length);
   if (p.video?.url) links.push([p.video.englishSubtitles ? 'Video (English subtitles)' : 'Video', p.video.url]);
   const sources = links.map(([label, url]) => {
     assert(/^(https:\/\/|papers\/)/.test(url));
     return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
   }).join(' · ');
-  const original = p.language === 'Korean'
+  const original = p.language === 'Korean' || (commissioned && p.originalTitle)
     ? `<p lang="ko" class="original">${escape(p.originalTitle || p.title)}${p.englishTitleSource === 'translated' ? '<span class="note" lang="en">English translation</span>' : ''}</p>` : '';
-  return `      <article id="${p.id}">
+  const byline = commissioned ? p.year : escape(p.authors.join(', ')) + ' (' + p.year + ')';
+  const access = commissioned ? '<span class="commissioned-label">Commissioned work</span>' : sources;
+  return `      <article id="${p.id}"${commissioned ? ' class="commissioned-work"' : ''}>
         <h3>${escape(p.englishTitle)}</h3>${original}
-        <p class="meta">${escape(p.authors.join(', '))} (${p.year}) · ${escape(p.publication)}</p>
-        ${sources}${summary(p)}
+        <p class="meta">${byline} · ${escape(p.publication)}</p>
+        ${access}${summary(p)}
       </article>`;
 }
 
@@ -60,7 +63,7 @@ update(/<b id="field">.*?<\/b>/, `<b id="field">${escape(selected.topic)}</b>`);
 update(/<h1 id="question">.*?<\/h1>/, `<h1 id="question">${escape(feature.en[0])}</h1>`);
 update(/<p id="answer">.*?<\/p>/, `<p id="answer">${escape(feature.en[1])}</p>`);
 update(/<a id="source"[^>]*>.*?<\/a>/, `<a id="source" href="#${selected.id}">${escape(feature.source)} ↘</a>`);
-update(/<span role="status" id="count">.*?<\/span>/, `<span role="status" id="count">${papers.length} publications</span>`);
+update(/<span role="status" id="count">.*?<\/span>/, `<span role="status" id="count">${papers.length} items</span>`);
 update(/<!-- Generated from publications\.json [^>]*-->[\s\S]*?<!-- End publications -->/,
   `<!-- Generated from publications.json by node _tools/render-research.mjs -->\n${entries}\n      <!-- End publications -->`);
 if (process.argv.includes('--check')) {
@@ -68,4 +71,4 @@ if (process.argv.includes('--check')) {
 } else if (output !== html) {
   writeFileSync(page, output);
 }
-console.log(`Verified ${papers.length} publications`);
+console.log(`Verified ${papers.length} research items`);
