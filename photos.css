@@ -5,15 +5,10 @@
 
 .pics-page h1 {
   margin: 28px 0 20px;
-  font-size: clamp(36px, 4vw, 46px);
+  font-size: clamp(32px, 3.6vw, 40px);
   line-height: 1.1;
   font-weight: 500;
   letter-spacing: -.04em;
-}
-
-.pics-page h1 i {
-  font-weight: 400;
-  color: var(--wine);
 }
 
 .pics-page section {
@@ -31,80 +26,81 @@
   gap: 18px;
 }
 
-#seoul figure {
-  margin: 0;
-  display: grid;
-  grid-template-columns: 1.7fr 1fr;
-  gap: clamp(18px, 3vw, 32px);
-  align-items: center;
-}
-
-.policy-photo {
+.pics-page [data-gallery] a[title] {
   display: block;
   cursor: zoom-in;
 }
 
-.policy-photo img {
+/* Keep the Seoul captions beside the photo, separate from the US itinerary. */
+#seoul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 20px;
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+#seoul-ai {
+  display: contents;
+  margin: 0;
+}
+
+#seoul-ai > a {
+  grid-row: 1 / 3;
+  align-self: center;
+}
+
+#seoul-ai img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 4px;
+  border-radius: 2px;
 }
 
-#seoul h2 {
-  margin: 6px 0 8px;
-  font-size: clamp(22px, 2.5vw, 27px);
-  line-height: 1.15;
-  text-wrap: balance;
+#seoul-ai figcaption {
+  align-self: end;
+  padding-bottom: 15px;
 }
 
-#seoul p:not(.policy-date) {
-  font-size: 15px;
-  line-height: 1.45;
-  color: #263b46;
-  text-wrap: pretty;
+#seoul time, .program-caption time {
+  white-space: nowrap;
 }
 
-.policy-date {
-  font: 600 12px/1.4 var(--sans);
-  letter-spacing: .09em;
-  text-transform: uppercase;
-  color: var(--wine);
-}
-
-.policy-source {
-  display: inline-block;
-  margin-top: 9px;
-  font-size: 14px;
-  text-decoration: underline;
-  text-decoration-color: #cfadb2;
+#seoul figcaption > span, #assembly-forum > span, #seoul small {
+  display: block;
+  font: 13px/1.45 var(--sans);
+  color: var(--muted);
+  margin-bottom: 3px;
 }
 
 #seoul small {
-  display: block;
-  margin-top: 14px;
-  font: 12px/1.4 var(--sans);
-  color: var(--muted);
+  margin: 5px 0 0;
+  font-size: 12px;
 }
 
 #seoul small a {
   color: inherit;
 }
 
-.policy-link {
-  margin-top: 25px;
-  padding-top: 23px;
+#assembly-forum {
   border-top: 1px solid var(--line);
+  padding-top: 15px;
 }
 
-@media (max-width: 760px) {
-  #seoul figure {
-    grid-template-columns: 1fr;
-    gap: 14px;
+@media (max-width: 640px) {
+  #seoul {
+    display: block;
+    margin-top: 14px;
   }
 
-  #seoul small {
-    margin-top: 10px;
+  #seoul-ai {
+    display: block;
+  }
+
+  #seoul-ai figcaption {
+    padding-top: 10px;
   }
 }
 
@@ -126,15 +122,17 @@
   line-height: 1.4;
 }
 
-#supply-chain-cooperation p {
+.program-caption {
   margin: -5px 0 15px;
   color: var(--muted);
   font-size: 15px;
   text-wrap: pretty;
 }
 
-#supply-chain-cooperation h2 {
-  text-wrap: balance;
+@media (min-width: 521px) {
+  .program-caption time::before {
+    content: "· ";
+  }
 }
 
 .pics-page .photo-grid.program-photos {
@@ -150,7 +148,6 @@
 
 .program-photos a {
   min-width: 0;
-  cursor: zoom-in;
 }
 
 .program-photos img {
@@ -300,6 +297,11 @@ html:has(#program-viewer[open]) {
 }
 
 @media (max-width: 520px) {
+  .program-caption time {
+    display: block;
+    font-size: 13px;
+  }
+
   .pics-page h1 {
     margin: 23px 0 0;
     font-size: 34px;
@@ -307,6 +309,16 @@ html:has(#program-viewer[open]) {
 
   .pics-page .photo-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  #recent .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  #recent figcaption {
+    font-size: 13px;
+    text-wrap: pretty;
   }
 
   .feature .photo-grid {
