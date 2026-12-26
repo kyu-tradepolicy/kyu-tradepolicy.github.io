@@ -104,6 +104,14 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   min-height: 345px;
   margin: 0 auto;
 }
+.lineage-graph::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/chalk-helmet.webp") 54% 100% / contain no-repeat;
+  opacity: .18;
+  pointer-events: none;
+}
 .lineage-links {
   position: absolute;
   inset: 0;
@@ -156,6 +164,12 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
   gap: 6px 12px;
   width: min(calc(100% - 32px), var(--lineage-width));
   margin: 4px auto 0;
+}
+.lineage-cheer {
+  grid-area: 1 / 1;
+  place-self: center start;
+  transform: rotate(-7deg);
+  font: 600 clamp(19px, 2.6vw, 27px)/1 "Lineage Hand", cursive;
 }
 .lineage-degree {
   grid-column: 2;
@@ -217,13 +231,14 @@ html[lang=ko] .talk{font-size:14px;line-height:1.6}
 @media (max-width: 840px) {
   .lineage-caption { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .lineage-degree { grid-column: 1; }
-  .lineage-source { grid-column: 1; grid-row: 2; }
+  .lineage-cheer, .lineage-source { grid-area: 2 / 1; align-self: center; }
 }
 @media (max-width: 685px) {
   .lineage { padding-top: 20px; }
   .lineage-board { padding-top: 20px; }
   .lineage h2 { margin-bottom: 1px; }
   .lineage-graph { aspect-ratio: .86; min-height: 360px; max-height: 515px; }
+  .lineage-graph::before { left: 5%; opacity: .14; }
   .lineage-person { top: var(--my); left: var(--mx); font-size: clamp(20px, 4.6vw, 30px); }
   .lineage-person[data-person=lee] { font-size: clamp(34px, 7.5vw, 55px); }
   .lineage-person[data-person=johnson] { --name-width: 23%; }
