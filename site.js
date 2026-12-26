@@ -430,12 +430,17 @@ function archive(data) {
 
   function render(){
     last=filtered();
-    const size=last.length,shown=last.slice(0,limit),remain=size-shown.length;
+    const size=last.length, shown=Math.min(limit,size), remain=size-shown;
     byId('scope').textContent=active?'Related publications':'All publications';
     byId('all').hidden=!active;
     byId('search').placeholder=active?'Search this topic':'Search all publications';
-    byId('count').textContent=!size?'No matching publications':remain?'Showing '+shown.length+' of '+size+' publications':size+(size===1?' publication':' publications');
-    byId('results').replaceChildren(...shown.map(p=>nodes.get(p.id)));
+    byId('count').textContent=!size?'No matching publications':remain?'Showing '+shown+' of '+size+' publications':size+(size===1?' publication':' publications');
+    // Keep every matching record and its source links in the document.
+    byId('results').replaceChildren(...last.map((p,i)=>{
+      const node=nodes.get(p.id);
+      node.hidden=i>=limit;
+      return node;
+    }));
     const applied=['type','year','language'].filter(k=>byId(k).value).length+Number(byId('external').checked)+Number(byId('sort').value!=='featured');
     byId('filterLabel').textContent=applied?'Filters ('+applied+')':'Filters';
     byId('clear').hidden=!applied&&!byId('search').value;
@@ -479,6 +484,7 @@ function archive(data) {
   byId('topic').value = active;
   feature();
   render();
+  for(const id of ['filters','plot','lang']) byId(id).hidden=false;
   showPanel();
 }
 
@@ -491,7 +497,10 @@ async function init() {
     else archive(papers);
   } catch (error) {
     console.error(error);
-    if (byId('count')) byId('count').textContent = 'Could not load publications. Please reload the page.';
+    // The HTML bibliography remains usable if the interactive data fails to load.
+    if (byId('count') && !byId('results').querySelector('article')) {
+      byId('count').textContent = 'Could not load publications. Please reload the page.';
+    }
   }
 }
 if (byId('selected') || byId('filters')) init();
