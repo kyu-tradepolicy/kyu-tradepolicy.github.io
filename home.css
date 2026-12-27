@@ -10,9 +10,9 @@ header{justify-content:space-between}
 header{border-bottom:1px solid var(--line)}
 nav{gap:36px}nav a{color:var(--ink);font-size:17px;padding:15px 0;position:relative}nav [aria-current]{color:var(--wine);font-weight:600}nav [aria-current]:after{content:'';background:var(--wine);position:absolute;inset:auto 0 -1px;height:2px}
 .switch{gap:10px;color:#b4bfc4;font:13px var(--sans)}.switch button{padding:12px 0;color:var(--gray);font-size:14px}.switch [aria-pressed=true]{color:var(--wine);font-weight:600}
-.profile{display:grid;grid-template-columns:min(29%,244px) minmax(0,1fr);column-gap:clamp(29px,5vw,62px);grid-template-areas:'photo identity' 'photo links' 'photo bio';padding:44px 0;align-content:center;grid-template-rows:auto auto auto}
-.portrait{grid-area:photo;align-self:center;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 14%;border-radius:4px}
-.identity{grid-area:identity;align-self:end}
+.profile{display:grid;grid-template-columns:clamp(234px,29%,244px) minmax(0,1fr);column-gap:clamp(29px,5vw,62px);grid-template-areas:'photo identity' 'photo bio' 'links bio';padding:44px 0;align-content:center;grid-template-rows:auto auto auto}
+.portrait{grid-area:photo;align-self:start;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 14%;border-radius:4px}
+.identity{grid-area:identity;align-self:start}
 h1{font-weight:500;letter-spacing:-.045em;font-size:clamp(43px,5.2vw,62px);line-height:1.06}
 h1 [lang=ko]{font-size:.87em;font-weight:600}
 .role{margin-top:16px;font-weight:600;font-size:20px}.org{font:16px/1.45 var(--sans);color:var(--gray)}
@@ -20,11 +20,11 @@ h1 [lang=ko]{font-size:.87em;font-weight:600}
 .bio{max-width:38rem;padding:13px 0 1px;color:#2a414f;font:550 clamp(24px,2.7vw,29px)/1.12 "Lineage Hand",Source,serif;text-wrap:pretty}
 .bio [lang=ko]{font-family:"Lineage Hand Korean",var(--sans);font-weight:400}
 .current-research{margin-top:9px;font-size:15px;line-height:1.45;scroll-margin-top:18px}
-.actions{grid-area:links;display:grid;justify-items:start;gap:5px;align-self:start;margin-top:5px;font:14px/1.2 var(--sans)}
-.contact,.cv{gap:6px;flex-wrap:wrap;scroll-margin-top:100px}
-.cv{gap:8px}
+.actions{grid-area:links;display:flex;align-items:center;flex-wrap:wrap;gap:3px 4px;align-self:start;margin-top:5px;font:13px/1.2 var(--sans)}
+.contact,.cv{gap:3px;scroll-margin-top:100px}
+.cv{gap:1px}
 .contact:target,.cv:target{background:#fdf4ef;outline:5px solid #fdf4ef}
-.actions .action{min-height:32px;white-space:nowrap}
+.actions .action{min-height:28px;white-space:nowrap}
 .talk {
   gap: 7px;
   min-height: 32px;
@@ -36,20 +36,20 @@ h1 [lang=ko]{font-size:.87em;font-weight:600}
   line-height: 1.45;
 }
 svg{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.contact>svg{color:var(--gray);width:14px;height:14px}
-.copy{display:grid;place-items:center;position:relative;min-width:28px;height:32px;color:var(--gray);margin-left:-3px}.copy svg{width:14px;height:14px}
+.contact>svg{color:var(--gray);width:12px;height:12px}
+.copy{display:grid;place-items:center;position:relative;min-width:24px;height:28px;color:var(--gray);margin-left:-2px}.copy svg{width:14px;height:14px}
 #msg{position:absolute;bottom:100%;background:var(--ink);color:white;white-space:nowrap;font:13px var(--sans);border-radius:4px}#msg:not(:empty){padding:6px 9px}
-.profile-icon{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:42px;min-height:38px;padding:0 9px;border:1px solid var(--line);border-radius:5px;color:var(--ink);font:600 12px var(--sans)}
-.profile-icon:hover{border-color:#a9bcc5;background:#f3f7f8;text-decoration:none}
-.profile-icon svg{width:15px;height:15px}
+.profile-icon{display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:24px;min-height:24px;padding:0 1px;color:var(--ink);font:600 10px var(--sans)}
+.profile-icon:hover{color:var(--wine);text-decoration:none}
+.profile-icon svg{width:8px;height:8px}
 .linkedin-icon{color:#0a66c2}
-.linkedin-icon svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.linkedin-icon svg{width:10px;height:10px;fill:currentColor;stroke:none}
 
 @media(max-width:760px){
 body{width:min(560px,100% - 40px);padding:4px 0 30px}
 nav{gap:clamp(15px,5vw,28px)}nav a{font-size:16px;padding:14px 0}
 .switch{gap:7px}.switch button{font-size:13px}
-.profile{grid-template-areas:'identity photo' 'links links' 'bio bio';grid-template-columns:minmax(0,1fr) clamp(88px,25vw,132px);grid-template-rows:auto auto auto;column-gap:15px;padding:25px 0 19px}
+.profile{grid-template-areas:'photo identity' 'links links' 'bio bio';grid-template-columns:clamp(88px,25vw,132px) minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:15px;padding:25px 0 19px}
 .portrait{aspect-ratio:3/4}.identity{align-self:center}h1{font-size:clamp(29px,8.2vw,43px)}
 .role{font-size:17px;line-height:1.3;margin-top:13px}.org{font-size:14px;line-height:1.38;margin-top:3px}
 .bio{padding:10px 0 4px}
