@@ -18,7 +18,7 @@ h1{font-weight:500;letter-spacing:-.045em;font-size:clamp(43px,5.2vw,62px);line-
 h1 [lang=ko]{font-size:.87em;font-weight:600}
 .role{margin-top:16px;font-weight:600;font-size:20px}.org{font:16px/1.45 var(--sans);color:var(--gray)}
 .profile-intro{grid-area:bio;min-width:0}
-.bio{max-width:38rem;padding:13px 0 1px;color:#2a414f;font:550 clamp(24px,2.7vw,29px)/1.12 "Lineage Hand",Source,serif;text-wrap:pretty}
+.bio{width:min(34rem,calc(100% - clamp(24px,6vw,56px)));margin-inline:auto;padding:13px 0 1px;color:#2a414f;font:550 clamp(24px,2.7vw,29px)/1.12 "Lineage Hand",Source,serif;text-wrap:pretty}
 .bio [lang=ko]{font-family:"Lineage Hand Korean",var(--sans);font-weight:400}
 .current-research{margin-top:9px;font-size:15px;line-height:1.45;scroll-margin-top:18px}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:2px 4px;margin-top:5px;font:13px/1.2 var(--sans)}
