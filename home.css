@@ -25,7 +25,7 @@ h1 [lang=ko]{font-size:.87em;font-weight:600}
 .contact,.cv{gap:3px;scroll-margin-top:100px}
 .profile-links{gap:3px}
 .cv{gap:0}
-.cv>svg{width:10px;height:10px;margin-right:1px}
+.cv-link svg{width:10px;height:10px}
 .contact:target,.cv:target{background:#fdf4ef;outline:5px solid #fdf4ef}
 .actions .action{min-height:28px;white-space:nowrap}
 .talk {
