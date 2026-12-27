@@ -1,5 +1,5 @@
 @font-face{font-family:Source;src:url("fonts/SourceSerif4.woff2") format("woff2");font-weight:200 900;font-display:swap}
-:root{--ink:#193b56;--muted:#516672;--link:#8b293c;--line:#d6e0e4;--sans:Arial,system-ui,sans-serif;--paper:#fff;--dot:#315c9b;--commissioned:#edb928;--commissioned-ink:#765000;--u:7px;color:var(--ink);font:17px/1.45 Source,Georgia,serif;background:var(--paper)}
+:root{--ink:#193b56;--muted:#516672;--link:#8b293c;--line:#d6e0e4;--sans:Arial,system-ui,sans-serif;--paper:#fff;--dot:#2b6055;--commissioned:#edb928;--commissioned-ink:#765000;--u:7px;color:var(--ink);font:17px/1.45 Source,Georgia,serif;background:var(--paper)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{width:min(1040px,calc(100% - 72px));margin:0 auto;padding:24px 0 44px}
