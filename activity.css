@@ -50,8 +50,6 @@ details{scroll-margin-top:20px}
  .feature:nth-child(3) .info{margin-left:calc(-200% - 2 * var(--gap))}
  .feature:nth-child(4) .info{margin-left:calc(-300% - 3 * var(--gap))}
  .feature .caption{min-height:111px}
- .seminars{display:grid;grid-template-columns:1fr 1fr;gap:38px}
- .seminars>div+div{border-left:1px solid var(--line);padding-left:28px}
 }
 .entry{border-top:1px solid var(--line)}
 .entry>details,.entry>summary,.entry details{min-width:0}
@@ -111,10 +109,7 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  .feature .plus{margin-top:2px}
 }
 
-.scheduled{font:500 13px/1.45 var(--sans);color:var(--wine)}
-.scheduled time{white-space:nowrap}
 .seminars h3{color:var(--ink);margin:0 0 5px;line-height:1.4;font-weight:600;font-size:17px}
-#usitc-2027 h3{color:var(--wine)}
 @media(min-width:761px) and (max-width:979px){
  .lead{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:5px}
  .feature .info{width:calc(200% + var(--gap));margin:0 0 16px}
@@ -123,14 +118,12 @@ h2{font-size:26px;letter-spacing:-.6px;font-weight:500;line-height:1.25;margin:0
  .feature .caption{min-height:100px}
 }
 @media(max-width:760px){
- .seminars>div+div{margin-top:8px;padding-top:14px;border-top:1px solid var(--line)}
  .seminars{border-left:2px solid #cad7df;padding-left:14px}
  .seminars h3{font-size:16.5px}
  #usitc-2017 .label{gap:3px}
  #usitc-2017 .info{padding-top:18px;padding-bottom:8px}
 }
 @media(max-width:380px){
- .scheduled{font-size:12px}
  #usitc-2017 .meta{font-size:12px;gap:4px}
  #usitc-2017 .city:before{margin-right:4px}
 }
